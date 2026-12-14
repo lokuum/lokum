@@ -30,7 +30,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:50.928Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/27/41245c_bd1c_cover@2x-dom-sierpecki-mierzecin.webp",
     "isDirectOwner": true
   },
@@ -64,7 +64,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:52.738Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/45/4121f0_b9d0_cover@2x-dom-grojecki-budziszyn.webp",
     "isDirectOwner": true
   },
@@ -108,7 +108,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:38:52.738Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/3c/411a54_d956_cover@2x-dom-zwolenski-jadwinow.webp",
     "isDirectOwner": true,
     "previousPrice": 1000000
@@ -143,7 +143,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:52.738Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/2b/41118a_6d1f_cover@2x-dom-makowski-karniewo.webp",
     "isDirectOwner": true
   },
@@ -182,7 +182,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:38:52.738Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/54/41104c_cc8a_cover@2x-dom-makowski-glinki-rafaly.webp",
     "isDirectOwner": true,
     "previousPrice": 520000
@@ -217,7 +217,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:52.738Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3a/6e/40e252_71be_cover@2x-dom-ostrolecki-zaorze.webp",
     "isDirectOwner": true
   },
@@ -252,7 +252,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:55.227Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/4e/3f0d94_9d90_cover@2x-dom-sierpecki-zamosc.webp",
     "isDirectOwner": true
   },
@@ -286,7 +286,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:55.227Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/20/60/40f022_f2e9_cover@2x-dom-radomski-slupica.webp",
     "isDirectOwner": true
   },
@@ -320,43 +320,8 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:55.227Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/41/15/40eab2_2d91_cover@2x-dom-makowski-obludzin.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4251260",
-    "source": "adresowo",
-    "sourceId": "4251260",
-    "sourceUrl": "https://adresowo.pl/o/dom-kolbiel-rudzienko-ul-3-maja-x5j2w8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Rudzienko, ul. 3 Maja",
-    "voivodeship": "mazowieckie",
-    "county": "otwocki",
-    "city": "Rudzienko",
-    "street": "ul. 3 Maja",
-    "coordinates": {
-      "lat": 52.0993153340729,
-      "lng": 21.25703571411646
-    },
-    "isNearBorder": false,
-    "areaM2": 120,
-    "currentPrice": 600000,
-    "currentPricePerM2": 5000,
-    "initialPrice": 600000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 600000,
-        "pricePerM2": 5000
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:38:55.227Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/5c/7b/40de7c_8c82_cover@2x-dom-otwocki-rudzienko.webp",
     "isDirectOwner": true
   },
   {
@@ -389,7 +354,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:57.316Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/75/40cf6c_544c_cover@2x-dom-sierpecki-osiek.webp",
     "isDirectOwner": true
   },
@@ -438,7 +403,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:38:57.316Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/52/55/40bec8_e054_cover@2x-dom-przasnyski-lanieta.webp",
     "isDirectOwner": true,
     "previousPrice": 349000
@@ -473,7 +438,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:57.316Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/36/402c1c_dc1d_cover@2x-dom-plocki-garwacz.webp",
     "isDirectOwner": true
   },
@@ -507,7 +472,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:58.781Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7f/44/40ab22_b5bd_cover@2x-dom-zyrardowski-puszcza-marianska.webp",
     "isDirectOwner": true
   },
@@ -541,7 +506,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:38:58.781Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/27/77/40a96e_823a_cover@2x-dom-gostyninski-aleksandrow.webp",
     "isDirectOwner": true
   },
@@ -575,7 +540,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:01.101Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/1f/4081c0_d1ab_cover@2x-dom-plocki-milodroz.webp",
     "isDirectOwner": true
   },
@@ -609,7 +574,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:01.101Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/34/3f64e0_ffb1_cover@2x-dom-ciechanowski-sarnowa-gora.webp",
     "isDirectOwner": true
   },
@@ -648,7 +613,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:06.015Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/5f/4046de_947a_cover@2x-dom-radomski-wygnanow.webp",
     "isDirectOwner": true,
     "previousPrice": 300000
@@ -688,7 +653,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:07.473Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/53/401c8e_453d_cover@2x-dom-przasnyski-peczki-kozlowo.webp",
     "isDirectOwner": true,
     "previousPrice": 600000
@@ -723,7 +688,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:07.473Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/1b/401648_2a46_cover@2x-dom-mlawski-stara-slawogora.webp",
     "isDirectOwner": true
   },
@@ -757,7 +722,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:07.473Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/15/2f/400a3e_7530_cover@2x-dom-ostrolecki-zalas.webp",
     "isDirectOwner": true
   },
@@ -791,42 +756,8 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:10.412Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/40/66/3fba60_e785_cover@2x-dom-sierpecki-gozdy.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4170384",
-    "source": "adresowo",
-    "sourceId": "4170384",
-    "sourceUrl": "https://adresowo.pl/o/dom-szrensk-mostowo-70-m2-o2k8j0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Mostowo",
-    "voivodeship": "mazowieckie",
-    "county": "mlawski",
-    "city": "Mostowo",
-    "coordinates": {
-      "lat": 53.118763894663495,
-      "lng": 20.38823100673817
-    },
-    "isNearBorder": false,
-    "areaM2": 70,
-    "currentPrice": 950000,
-    "currentPricePerM2": 13571.43,
-    "initialPrice": 950000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 950000,
-        "pricePerM2": 13571.43
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:39:10.412Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/61/6e/3fa290_c063_cover@2x-dom-mlawski-mostowo.webp",
     "isDirectOwner": true
   },
   {
@@ -859,7 +790,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:12.282Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7d/7d/3f8ad2_f806_cover@2x-dom-plocki-chylin.webp",
     "isDirectOwner": true
   },
@@ -893,7 +824,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:12.282Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/61/46/3c05b0_36eb_cover@2x-dom-zyrardowski-budy-zaklasztorne.webp",
     "isDirectOwner": true
   },
@@ -927,7 +858,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:12.282Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/65/3f7666_6196_cover@2x-dom-plocki-kowalewo.webp",
     "isDirectOwner": true
   },
@@ -961,7 +892,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:12.282Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/41/3f73ec_3840_cover@2x-dom-wyszkowski-barcice.webp",
     "isDirectOwner": true
   },
@@ -995,7 +926,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:12.282Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/39/29/3bb43c_f54c_cover@2x-dom-minski-podciernie.webp",
     "isDirectOwner": true
   },
@@ -1034,7 +965,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:14.699Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2c/2f/3f45be_f738_cover@2x-dom-plocki-bolino.webp",
     "isDirectOwner": true,
     "previousPrice": 950000
@@ -1070,7 +1001,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:14.699Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7a/22/3f374e_6419_cover@2x-dom-sochaczewski-witoldow.webp",
     "isDirectOwner": true
   },
@@ -1105,7 +1036,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:16.987Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/70/2f/37bbf8_4306_cover@2x-dom-gostyninski-holendry-dobrowskie.webp",
     "isDirectOwner": true
   },
@@ -1144,7 +1075,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:18.443Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/16/62/3ed912_d5d3_cover@2x-dom-plocki-budy.webp",
     "isDirectOwner": true,
     "previousPrice": 510000
@@ -1189,7 +1120,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:18.443Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/6a/3ed41a_d1f3_cover@2x-dom-makowski-chrzanowo.webp",
     "isDirectOwner": true,
     "previousPrice": 1150000
@@ -1224,7 +1155,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:20.700Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/24/69/3ec428_884a_cover@2x-dom-sochaczewski-wszeliwy.webp",
     "isDirectOwner": true
   },
@@ -1258,7 +1189,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:20.700Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/33/3eae4c_a744_cover@2x-dom-wegrowski-proszew-a.webp",
     "isDirectOwner": true
   },
@@ -1292,7 +1223,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:23.081Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/40/63/3e3bc6_9050_cover@2x-dom-zwolenski-brzezinki-stare.webp",
     "isDirectOwner": true
   },
@@ -1326,7 +1257,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:23.081Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3c/53/3e2738_6b37_cover@2x-dom-radomski-slupica.webp",
     "isDirectOwner": true
   },
@@ -1366,7 +1297,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:24.773Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/19/4a/3e0cf6_641f_cover@2x-dom-plocki-kowalewo.webp",
     "isDirectOwner": true,
     "previousPrice": 1200000
@@ -1408,7 +1339,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:24.773Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/3a/3deea6_b5d8_cover@2x-dom-plocki-nowe-zochowo.webp",
     "isDirectOwner": true,
     "previousPrice": 130000
@@ -1443,7 +1374,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:24.773Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/48/59/3d9bc6_b57d_cover@2x-dom-sokolowski-ruciany.webp",
     "isDirectOwner": true
   },
@@ -1477,7 +1408,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:26.958Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/39/59/3d8ace_a6d2_cover@2x-dom-plocki-rebowo.webp",
     "isDirectOwner": true
   },
@@ -1511,7 +1442,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:26.958Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/6a/3d6afa_b9ff_cover@2x-dom-zyrardowski-stare-kozlowice.webp",
     "isDirectOwner": true
   },
@@ -1550,7 +1481,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:26.958Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4a/1f/3d38d4_5541_cover@2x-dom-ostrolecki-cierpieta.webp",
     "isDirectOwner": true,
     "previousPrice": 800000
@@ -1585,7 +1516,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:26.958Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/24/3b/3d3734_82f9_cover@2x-dom-sochaczewski-kepa-karolinska.webp",
     "isDirectOwner": true
   },
@@ -1624,7 +1555,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:28.502Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6e/4e/3cfd8e_6cd1_cover@2x-dom-siedlecki-lysow.webp",
     "isDirectOwner": true,
     "previousPrice": 358000
@@ -1664,7 +1595,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/44/3c34a4_ea3e_cover@2x-dom-minski-lipiny.webp",
     "isDirectOwner": true,
     "previousPrice": 500000
@@ -1704,7 +1635,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/44/6f/3c1750_4532_cover@2x-dom-sochaczewski-mikolajew.webp",
     "isDirectOwner": true,
     "previousPrice": 550000
@@ -1739,7 +1670,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/20/3c14e2_3979_cover@2x-dom-ciechanowski-halinin.webp",
     "isDirectOwner": true
   },
@@ -1778,7 +1709,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/1b/3bcf7a_e009_cover@2x-dom-kozienicki-markowola.webp",
     "isDirectOwner": true,
     "previousPrice": 450000
@@ -1814,7 +1745,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/15/3b9c5e_fd50_cover@2x-dom-zwolenski-kazanow.webp",
     "isDirectOwner": true
   },
@@ -1848,7 +1779,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/54/3b848e_b46b_cover@2x-dom-grodziski-krasnicza-wola.webp",
     "isDirectOwner": true
   },
@@ -1887,7 +1818,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7c/3c/3b8164_d6e9_cover@2x-dom-sochaczewski-lisice.webp",
     "isDirectOwner": true,
     "previousPrice": 1099000
@@ -1922,7 +1853,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5d/42/3b6ce6_873b_cover@2x-dom-radomski-siczki.webp",
     "isDirectOwner": true
   },
@@ -1956,7 +1887,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:30.704Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/2f/3b6644_30ec_cover@2x-dom-radomski-edwardow.webp",
     "isDirectOwner": true
   },
@@ -1990,7 +1921,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:32.804Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/78/3b15e0_d5b5_cover@2x-dom-wegrowski-wygledowek.webp",
     "isDirectOwner": true
   },
@@ -2029,7 +1960,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:32.804Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3c/59/3b0a24_6378_cover@2x-dom-ostrowski-gostkowo.webp",
     "isDirectOwner": true,
     "previousPrice": 400000
@@ -2064,7 +1995,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:32.804Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/2e/3ace00_71a0_cover@2x-dom-wyszkowski-bielino.webp",
     "isDirectOwner": true
   },
@@ -2098,7 +2029,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:35.458Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/55/68/39d7e2_3a93_cover@2x-dom-ciechanowski-ostaszewo.webp",
     "isDirectOwner": true
   },
@@ -2132,7 +2063,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:35.458Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/10/394dc0_8dcd_cover@2x-dom-grojecki-podole.webp",
     "isDirectOwner": true
   },
@@ -2166,7 +2097,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/52/4a/39238e_8989_cover@2x-dom-wyszkowski-dudowizna.webp",
     "isDirectOwner": true
   },
@@ -2200,7 +2131,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/47/16/39231a_9af2_cover@2x-dom-sokolowski-grzymaly.webp",
     "isDirectOwner": true
   },
@@ -2234,7 +2165,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/4c/386758_7c6e_cover@2x-dom-plonski-szpondowo.webp",
     "isDirectOwner": true
   },
@@ -2268,7 +2199,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/64/7d/3857ee_e937_cover@2x-dom-przasnyski-polon.webp",
     "isDirectOwner": true
   },
@@ -2303,7 +2234,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/2e/37a67a_5bc4_cover@2x-dom-wegrowski-zagrodniki.webp",
     "isDirectOwner": true
   },
@@ -2337,7 +2268,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1f/1f/37a4fe_d83f_cover@2x-dom-nowodworski-pomiechowek.webp",
     "isDirectOwner": true
   },
@@ -2371,7 +2302,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:37.300Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3b/5d/3798ba_beeb_cover@2x-dom-ostrowski-dabrowa.webp",
     "isDirectOwner": true
   },
@@ -2405,7 +2336,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:38.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/61/79/370ce6_e409_cover@2x-dom-gostyninski-bialotarsk.webp",
     "isDirectOwner": true
   },
@@ -2439,7 +2370,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:38.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5f/6c/36dd7c_5387_cover@2x-dom-grojecki-krzesniakow.webp",
     "isDirectOwner": true
   },
@@ -2473,7 +2404,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:38.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/71/37/36d992_8ec9_cover@2x-dom-plonski-stare-gralewo.webp",
     "isDirectOwner": true
   },
@@ -2508,7 +2439,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:38.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4b/5a/34b0e8_42b7_cover@2x-dom-sierpecki-gozdowo.webp",
     "isDirectOwner": true
   },
@@ -2542,7 +2473,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:38.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/54/35d4ce_59d2_cover@2x-dom-ostrolecki-laski-szlacheckie.webp",
     "isDirectOwner": true
   },
@@ -2576,7 +2507,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/28/55/357bb6_e521_cover@2x-dom-otwocki-osieck.webp",
     "isDirectOwner": true
   },
@@ -2610,7 +2541,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/61/3572c8_b9c5_cover@2x-dom-losicki-poplawy.webp",
     "isDirectOwner": true
   },
@@ -2644,7 +2575,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/3d/352e18_834b_cover@2x-dom-mlawski-unikowo.webp",
     "isDirectOwner": true
   },
@@ -2678,7 +2609,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/5e/352d1c_5978_cover@2x-dom-wegrowski-paplin.webp",
     "isDirectOwner": true
   },
@@ -2713,7 +2644,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/4b/3529ac_6a81_cover@2x-dom-garwolinski-sobolew.webp",
     "isDirectOwner": true
   },
@@ -2748,7 +2679,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:41.035Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7e/53/33ddc4_83a2_cover@2x-dom-zwolenski-wolka-lagowska.webp",
     "isDirectOwner": true
   },
@@ -2783,7 +2714,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/7f/331776_b204_cover@2x-dom-przysuski-komorow.webp",
     "isDirectOwner": true
   },
@@ -2818,7 +2749,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4f/36/330a40_975e_cover@2x-dom-minski-latowicz.webp",
     "isDirectOwner": true
   },
@@ -2857,7 +2788,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3d/3b/32bba8_4844_cover@2x-dom-kozienicki-staszow.webp",
     "isDirectOwner": true,
     "previousPrice": 399000
@@ -2892,7 +2823,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/74/32ad6e_584c_cover@2x-dom-garwolinski-kalen-drugi.webp",
     "isDirectOwner": true
   },
@@ -2926,7 +2857,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/29/7d/327a32_5b96_cover@2x-dom-plonski-czerwinsk-nad-wisla.webp",
     "isDirectOwner": true
   },
@@ -2960,7 +2891,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/15/3274ee_a9fe_cover@2x-dom-mlawski-liberadz.webp",
     "isDirectOwner": true
   },
@@ -2994,7 +2925,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/7f/3249c0_eef1_cover@2x-dom-garwolinski-lucin.webp",
     "isDirectOwner": true
   },
@@ -3028,7 +2959,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/36/4b/31ccec_6764_cover@2x-dom-sochaczewski-dachowa.webp",
     "isDirectOwner": true
   },
@@ -3063,7 +2994,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/56/31a30e_af0a_cover@2x-dom-warszawski-zachodni-strzyzew.webp",
     "isDirectOwner": true
   },
@@ -3102,7 +3033,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/26/65/313940_3d32_cover@2x-dom-makowski-rawy.webp",
     "isDirectOwner": true,
     "previousPrice": 400000
@@ -3137,7 +3068,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:43.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7e/67/3126d0_fd4e_cover@2x-dom-zyrardowski-zukow.webp",
     "isDirectOwner": true
   },
@@ -3171,7 +3102,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/30/300508_42b0_cover@2x-dom-ostrowski-ostrow-mazowiecka.webp",
     "isDirectOwner": true
   },
@@ -3205,7 +3136,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3d/1f/2fb9fa_b1b6_cover@2x-dom-gostyninski-gorki-drugie.webp",
     "isDirectOwner": true
   },
@@ -3239,7 +3170,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/4e/2ef012_76f8_cover@2x-dom-wegrowski-pogorzelec.webp",
     "isDirectOwner": true
   },
@@ -3273,7 +3204,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2c/6e/2ee85a_c539_cover@2x-dom-lipski-walentynow.webp",
     "isDirectOwner": true
   },
@@ -3309,7 +3240,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/21/2e8c26_9629_cover@2x-dom-wolominski-jadow.webp",
     "isDirectOwner": true
   },
@@ -3343,7 +3274,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/5f/2daaee_fd48_cover@2x-dom-zyrardowski-antoniew.webp",
     "isDirectOwner": true
   },
@@ -3377,7 +3308,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5e/16/2d89ea_f56d_cover@2x-dom-mlawski-radzimowice.webp",
     "isDirectOwner": true
   },
@@ -3411,7 +3342,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:45.890Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/64/6b/2d2b76_caee_cover@2x-dom-ostrolecki-zmijewek-mans.webp",
     "isDirectOwner": true
   },
@@ -3445,7 +3376,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/55/15/2b0f08_652b_cover@2x-dom-sokolowski-sterdyn.webp",
     "isDirectOwner": true
   },
@@ -3479,7 +3410,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/1e/2aef80_8724_cover@2x-dom-bialobrzeski-stromiec.webp",
     "isDirectOwner": true
   },
@@ -3513,7 +3444,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/47/2abd54_dbc0_cover@2x-dom-plocki-nowa-biala.webp",
     "isDirectOwner": true
   },
@@ -3547,7 +3478,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/16/10/2a8038_e083_cover@2x-dom-sokolowski-sawice-bronisze.webp",
     "isDirectOwner": true
   },
@@ -3581,7 +3512,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/6a/2a59c6_2fc6_cover@2x-dom-grojecki-belek.webp",
     "isDirectOwner": true
   },
@@ -3615,7 +3546,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/20/20/28f4d8_d754_cover@2x-dom-wyszkowski-obrab.webp",
     "isDirectOwner": true
   },
@@ -3649,7 +3580,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/4f/2864ac_bad6_cover@2x-dom-garwolinski-nowe-podole.webp",
     "isDirectOwner": true
   },
@@ -3684,7 +3615,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/48/281a38_7c0a_cover@2x-dom-ostrolecki-dlutowka.webp",
     "isDirectOwner": true
   },
@@ -3718,7 +3649,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/37/277920_be3b_cover@2x-dom-grojecki-pieczyska.webp",
     "isDirectOwner": true
   },
@@ -3752,7 +3683,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3c/50/276df8_f3c2_cover@2x-dom-minski-ladzyn.webp",
     "isDirectOwner": true
   },
@@ -3786,7 +3717,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/19/40/255ab4_bdc7_cover@2x-dom-kozienicki-mniszew.webp",
     "isDirectOwner": true
   },
@@ -3822,7 +3753,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/1c/241fbe_75ea_cover@2x-dom-plock.webp",
     "isDirectOwner": true
   },
@@ -3856,7 +3787,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4f/45/23a816_f7ae_cover@2x-dom-ostrolecki-chrusnice.webp",
     "isDirectOwner": true
   },
@@ -3890,7 +3821,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:48.417Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/79/7c/22a4e2_3375_cover@2x-dom-sochaczewski-koszajec.webp",
     "isDirectOwner": true
   },
@@ -3925,7 +3856,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1a/13/2288d6_bb4c_cover@2x-dom-makowski-las.webp",
     "isDirectOwner": true
   },
@@ -3960,7 +3891,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/6d/1e2288_6fc6_cover@2x-dom-zyrardowski-dworzno.webp",
     "isDirectOwner": true
   },
@@ -3994,7 +3925,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/38/67/159551_2d41_cover@2x-dom-sokolowski-kielpiniec.webp",
     "isDirectOwner": true
   },
@@ -4029,7 +3960,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2c/10/12a37d_ed07_cover@2x-dom-piaseczynski-siedliska.webp",
     "isDirectOwner": true
   },
@@ -4063,7 +3994,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/22/107a65_fde0_cover@2x-dom-plonski-raszewo-wloscianskie.webp",
     "isDirectOwner": true
   },
@@ -4097,7 +4028,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:50.182Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7d/16/5df67_e420_cover@2x-dom-gostyninski-jozefkow.webp",
     "isDirectOwner": true
   },
@@ -4131,7 +4062,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:04.328Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/16/412ffe_36a0_cover@2x-dzialka-rolna-piaseczynski-kedzierowka.webp",
     "isDirectOwner": true
   },
@@ -4165,7 +4096,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:05.771Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/61/36/412852_54a8_cover@2x-dzialka-rolna-sierpecki-mierzecin.webp",
     "isDirectOwner": true
   },
@@ -4200,7 +4131,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:05.771Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/5d/411c0c_d878_cover@2x-dzialka-rolno-budowlana-siedlecki-zelkow.webp",
     "isDirectOwner": true
   },
@@ -4234,7 +4165,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:08.197Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/20/4d/4116ce_8ef9_cover@2x-dzialka-siedliskowa-wyszkowski-stary-lubiel.webp",
     "isDirectOwner": true
   },
@@ -4268,7 +4199,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:08.197Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/3d/4114b8_dd7b_cover@2x-dzialka-siedliskowa-sierpecki-jazwiny.webp",
     "isDirectOwner": true
   },
@@ -4302,7 +4233,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:08.197Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/3c/41054e_5f72_cover@2x-dzialka-rolno-budowlana-pultuski-smogorzewo-wloscianskie.webp",
     "isDirectOwner": true
   },
@@ -4337,7 +4268,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:10.829Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/12/4102e8_7bb3_cover@2x-dzialka-siedliskowa-grodziski-cieple.webp",
     "isDirectOwner": true
   },
@@ -4371,7 +4302,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:10.829Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/18/40f364_5597_cover@2x-dzialka-rolna-grojecki-wola-kukalska.webp",
     "isDirectOwner": true
   },
@@ -4410,7 +4341,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:12.698Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/16/59/40eb54_29b4_cover@2x-dzialka-siedliskowa-plocki-badkowo-rochny.webp",
     "isDirectOwner": true,
     "previousPrice": 849000
@@ -4445,7 +4376,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:12.698Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/39/3f8c46_cfea_cover@2x-dzialka-siedliskowa-siedlecki-gory.webp",
     "isDirectOwner": true
   },
@@ -4479,7 +4410,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:14.573Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/4c/40de28_abb3_cover@2x-dzialka-siedliskowa-plocki-piotrowek.webp",
     "isDirectOwner": true
   },
@@ -4513,7 +4444,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:14.573Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/4c/40d5b8_fbb6_cover@2x-dzialka-siedliskowa-ciechanowski-rydzewo.webp",
     "isDirectOwner": true
   },
@@ -4547,7 +4478,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:14.573Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/45/22/3f06b4_eb73_cover@2x-dzialka-siedliskowa-wolominski-bialki.webp",
     "isDirectOwner": true
   },
@@ -4581,7 +4512,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:14.573Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/5b/3eed8e_95b7_cover@2x-dzialka-siedliskowa-minski-dabrowa.webp",
     "isDirectOwner": true
   },
@@ -4620,7 +4551,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:17.214Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/61/64/40c6fe_d59d_cover@2x-dzialka-siedliskowa-plonski-kraszewo-podborne.webp",
     "isDirectOwner": true,
     "previousPrice": 880000
@@ -4655,7 +4586,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:17.214Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/4c/3e81a6_f17e_cover@2x-dzialka-siedliskowa-grodziski-budy-michalowskie.webp",
     "isDirectOwner": true
   },
@@ -4688,7 +4619,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:17.214Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "isDirectOwner": true,
     "imageUrl": "https://s2.adresowa.pl/oi/43/3b/40c1e0_959b_cover@2x-dzialka-siedliskowa-lipski-dlugowola-pierwsza.webp",
     "county": "lipski"
@@ -4723,7 +4654,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:17.214Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/38/7d/3e64d0_eb65_cover@2x-dzialka-siedliskowa-grodziski-budy-michalowskie.webp",
     "isDirectOwner": true
   },
@@ -4757,7 +4688,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:18.855Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/61/40b516_9364_cover@2x-dzialka-siedliskowa-kozienicki-ignacowka-grabnowolska.webp",
     "isDirectOwner": true
   },
@@ -4791,7 +4722,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:18.855Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5d/50/40af00_d94d_cover@2x-dzialka-rolna-garwolinski-wola-starogrodzka.webp",
     "isDirectOwner": true
   },
@@ -4825,7 +4756,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:20.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/43/4b/3dbe9a_2e5a_cover@2x-dzialka-budowlana-wolominski-malopole.webp",
     "isDirectOwner": true
   },
@@ -4859,7 +4790,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:22.555Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/60/46/409552_88bb_cover@2x-dzialka-inwestycyjna-plonski-miaczyn.webp",
     "isDirectOwner": true
   },
@@ -4893,7 +4824,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:22.555Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/7b/409464_a962_cover@2x-dzialka-rolno-budowlana-kozienicki-przewoz-tarnowski.webp",
     "isDirectOwner": true
   },
@@ -4927,7 +4858,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:22.555Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/13/40861c_83fd_cover@2x-dzialka-rolno-budowlana-gostyninski-szczawin-borowy-wies.webp",
     "isDirectOwner": true
   },
@@ -4961,7 +4892,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:22.555Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/48/3d2d3a_79c1_cover@2x-dzialka-siedliskowa-minski-debe-wielkie.webp",
     "isDirectOwner": true
   },
@@ -4996,7 +4927,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:24.924Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/3f/3f07cc_84a4_cover@2x-dzialka-siedliskowa-grodziski-kaski.webp",
     "isDirectOwner": true
   },
@@ -5030,7 +4961,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:24.924Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6e/74/407c90_a958_cover@2x-dzialka-siedliskowa-zyrardowski-krze-duze.webp",
     "isDirectOwner": true
   },
@@ -5065,7 +4996,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:27.069Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/1c/406904_37a2_cover@2x-dzialka-siedliskowa-wyszkowski-losinno.webp",
     "isDirectOwner": true
   },
@@ -5100,7 +5031,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:27.069Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/40/5b/3bc3b2_c2cf_cover@2x-dzialka-budowlana-warszawski-zachodni-lipkow.webp",
     "isDirectOwner": true
   },
@@ -5139,7 +5070,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:27.069Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/48/4063b4_befa_cover@2x-dzialka-siedliskowa-zyrardowski-nowa-huta.webp",
     "isDirectOwner": true,
     "previousPrice": 800000
@@ -5175,7 +5106,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:29.655Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/46/77/404848_7505_cover@2x-dzialka-rolno-budowlana-nowodworski-jesionka.webp",
     "isDirectOwner": true
   },
@@ -5209,7 +5140,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:29.655Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/49/404772_3c3c_cover@2x-dzialka-rolna-grodziski-holendry-baranowskie.webp",
     "isDirectOwner": true
   },
@@ -5243,7 +5174,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:31.921Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/48/1a/403f3c_d71e_cover@2x-dzialka-siedliskowa-ostrowski-uscianek-debianka.webp",
     "isDirectOwner": true
   },
@@ -5278,7 +5209,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:31.921Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/65/7a/387af2_8043_cover@2x-dzialka-budowlana-grodziski-petrykozy.webp",
     "isDirectOwner": true
   },
@@ -5312,7 +5243,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:34.648Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/47/7a/360da8_734b_cover@2x-dzialka-inna-wolominski-sulejow.webp",
     "isDirectOwner": true
   },
@@ -5346,7 +5277,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:34.648Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1b/27/3559d4_c388_cover@2x-dzialka-siedliskowa-nowodworski-stanislawow.webp",
     "isDirectOwner": true
   },
@@ -5381,7 +5312,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:36.907Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/61/338a12_5bd1_cover@2x-dzialka-budowlana-warszawa.webp",
     "isDirectOwner": true
   },
@@ -5415,42 +5346,8 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:36.907Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/73/3d/400f3a_f305_cover@2x-dzialka-siedliskowa-przysuski-dabrowa-goszczewicka.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4196040",
-    "source": "adresowo",
-    "sourceId": "4196040",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-stoczek-mrozowa-wola-4-187-m2-j9e2n9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Mrozowa Wola",
-    "voivodeship": "mazowieckie",
-    "county": "wegrowski",
-    "city": "Mrozowa Wola",
-    "coordinates": {
-      "lat": 52.39360721139137,
-      "lng": 22.006743308120708
-    },
-    "isNearBorder": false,
-    "areaM2": 4187,
-    "currentPrice": 440000,
-    "currentPricePerM2": 105.09,
-    "initialPrice": 440000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 440000,
-        "pricePerM2": 105.09
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:42:36.907Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/26/10/4006c8_6247_cover@2x-dzialka-siedliskowa-wegrowski-mrozowa-wola.webp",
     "isDirectOwner": true
   },
   {
@@ -5484,7 +5381,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:38.922Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/59/3ff8ce_c09a_cover@2x-dzialka-siedliskowa-bialobrzeski-wysmierzyce.webp",
     "isDirectOwner": true
   },
@@ -5518,7 +5415,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:38.922Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/5b/1d2c48_ac23_cover@2x-dzialka-rolna-minski-strzebula.webp",
     "isDirectOwner": true
   },
@@ -5552,7 +5449,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/28/47/3fd232_71eb_cover@2x-dzialka-siedliskowa-plocki-trzebun.webp",
     "isDirectOwner": true
   },
@@ -5592,7 +5489,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/53/3fd1ce_39a4_cover@2x-dzialka-siedliskowa-siedlecki-pruszyn.webp",
     "isDirectOwner": true,
     "previousPrice": 1300000
@@ -5628,7 +5525,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4a/3c/3fc394_5960_cover@2x-dzialka-siedliskowa-wolominski-tluszcz.webp",
     "isDirectOwner": true
   },
@@ -5668,7 +5565,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5f/7b/3fbb16_fb70_cover@2x-dzialka-siedliskowa-zurominski-nowa-wies.webp",
     "isDirectOwner": true,
     "previousPrice": 465000
@@ -5703,7 +5600,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1a/10/3fbae8_85d3_cover@2x-dzialka-makowski-przeradowo.webp",
     "isDirectOwner": true
   },
@@ -5737,7 +5634,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:41.577Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/4f/3fb96e_b2ba_cover@2x-dzialka-siedliskowa-ostrowski-stara-osuchowa.webp",
     "isDirectOwner": true
   },
@@ -5777,7 +5674,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:42:44.311Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/54/3f9b96_877a_cover@2x-dzialka-rolno-budowlana-warszawski-zachodni-kielpin.webp",
     "isDirectOwner": true,
     "previousPrice": 1700000
@@ -5818,7 +5715,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:44.311Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1b/7b/3f97e0_fe00_cover@2x-dzialka-rolno-budowlana-zurominski-poniatowo.webp",
     "isDirectOwner": true,
     "previousPrice": 300000
@@ -5863,7 +5760,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:44.311Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/74/3f4638_3a8d_cover@2x-dzialka-siedliskowa-zyrardowski-studzieniec.webp",
     "isDirectOwner": true,
     "previousPrice": 330000
@@ -5898,7 +5795,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:44.311Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/79/3f8256_b592_cover@2x-dzialka-siedliskowa-mlawski-dabek.webp",
     "isDirectOwner": true
   },
@@ -5932,7 +5829,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:44.311Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/45/3e/3f80d2_8d1d_cover@2x-dzialka-siedliskowa-nowodworski-miekoszynek.webp",
     "isDirectOwner": true
   },
@@ -5976,7 +5873,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:46.225Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/3f/3f6864_af75_cover@2x-dzialka-rolno-budowlana-pultuski-golebie.webp",
     "isDirectOwner": true,
     "previousPrice": 420000
@@ -6012,7 +5909,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:48.264Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/45/71/3e9ba2_cc60_cover@2x-dzialka-siedliskowa-wolominski-pasek.webp",
     "isDirectOwner": true
   },
@@ -6052,7 +5949,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:42:48.264Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/52/15/3f3cd0_913d_cover@2x-dzialka-siedliskowa-grodziski-cieple-pierwsze.webp",
     "isDirectOwner": true,
     "previousPrice": 820000
@@ -6087,7 +5984,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:50.470Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/3f/3ef17e_6669_cover@2x-dzialka-rolno-budowlana-radomski-odechow.webp",
     "isDirectOwner": true
   },
@@ -6126,7 +6023,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:52.006Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/5d/3ed792_f8a3_cover@2x-dzialka-siedliskowa-lipski-dabrowa.webp",
     "isDirectOwner": true,
     "previousPrice": 220000
@@ -6162,7 +6059,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:54.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/34/10/3eb002_83f8_cover@2x-dzialka-siedliskowa-wyszkowski-leszczydol-nowiny.webp",
     "isDirectOwner": true
   },
@@ -6196,7 +6093,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:54.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/7f/3ea7c2_6337_cover@2x-dzialka-rolna-nowodworski-secymin-polski.webp",
     "isDirectOwner": true
   },
@@ -6230,7 +6127,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:54.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3f/63/3ea794_a0ce_cover@2x-dzialka-siedliskowa-kozienicki-helenow.webp",
     "isDirectOwner": true
   },
@@ -6269,7 +6166,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-26T09:28:43.252Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5c/68/4136a6_e093_cover@2x-dzialka-siedliskowa-kozienicki-mozolice-duze.webp",
     "isDirectOwner": true,
     "previousPrice": 399000
@@ -6304,7 +6201,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-29T10:48:48.951Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/7f/4147e6_af97_cover@2x-dzialka-siedliskowa-losicki-ploskow-kolonia.webp",
     "isDirectOwner": true
   },
@@ -6338,7 +6235,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-29T10:48:51.393Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/45/414408_42c7_cover@2x-dzialka-rolno-budowlana-plocki-kamionki.webp",
     "isDirectOwner": true
   },
@@ -6372,7 +6269,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-29T10:48:51.393Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/60/34/414282_3a7f_cover@2x-dzialka-siedliskowa-bialobrzeski-sielce.webp",
     "isDirectOwner": true
   },
@@ -6407,7 +6304,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-30T10:37:13.746Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/70/3f38ca_62a0_cover@2x-dom-minski-grzebowilk.webp",
     "isDirectOwner": true
   },
@@ -6441,7 +6338,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-30T10:39:28.397Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/32/40f35e_c7c1_cover@2x-dzialka-siedliskowa-zyrardowski-karnice.webp",
     "isDirectOwner": true
   },
@@ -6475,7 +6372,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-01T11:04:49.303Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/59/7e/415736_f104_cover@2x-dom-plocki-chmielewo.webp",
     "isDirectOwner": true
   },
@@ -6509,7 +6406,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-01T11:07:17.119Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/45/19/4155ac_6695_cover@2x-dzialka-siedliskowa-kozienicki-mozolice-duze.webp",
     "isDirectOwner": true
   },
@@ -6574,7 +6471,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-10-01T11:07:42.932Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/7e/408ac0_8540_cover@2x-dzialka-siedliskowa-grodziski-grady.webp",
     "isDirectOwner": true,
     "previousPrice": 334000
@@ -6614,7 +6511,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-02T10:40:22.265Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4c/28/415e1e_bcb8_cover@2x-dom-wyszkowski-nowy-branszczyk.webp",
     "isDirectOwner": true,
     "previousPrice": 550000
@@ -6649,7 +6546,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-04T10:50:32.927Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/18/49/4100e8_abf7_cover@2x-dzialka-rolno-budowlana-plonski-podsmardzewo.webp",
     "isDirectOwner": true
   },
@@ -6683,7 +6580,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-05T11:31:14.817Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/53/41693c_b360_cover@2x-dom-minski-kiczki-pierwsze.webp",
     "isDirectOwner": true
   },
@@ -6717,7 +6614,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-05T11:33:44.011Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/5f/416866_3f38_cover@2x-dzialka-siedliskowa-ostrowski-kunin-zamek.webp",
     "isDirectOwner": true
   },
@@ -6756,7 +6653,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-06T11:24:48.668Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/7a/4170ec_28c6_cover@2x-dom-gostyninski-kazmierkow.webp",
     "isDirectOwner": true,
     "previousPrice": 619000
@@ -6791,7 +6688,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-06T11:27:24.499Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/20/416ff0_3330_cover@2x-dzialka-rolna-siedlecki-buzyska.webp",
     "isDirectOwner": true
   },
@@ -6825,7 +6722,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:39:07.473Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/37/4e/3dfd52_71fa_cover@2x-dom-warszawski-zachodni-gawartowa-wola.webp",
     "isDirectOwner": true
   },
@@ -6864,7 +6761,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-09T11:30:22.070Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/1a/4185e0_a3d1_cover@2x-dom-ostrolecki-zabiele-wielkie.webp",
     "isDirectOwner": true,
     "previousPrice": 795000
@@ -6899,7 +6796,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-09T11:32:51.098Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/3c/417e72_9112_cover@2x-dzialka-siedliskowa-radomski-kuczki-wies.webp",
     "isDirectOwner": true
   },
@@ -6938,7 +6835,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-10T10:48:55.814Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/66/41896c_ef3c_cover@2x-dom-piaseczynski-siedliska.webp",
     "isDirectOwner": true,
     "previousPrice": 1620000
@@ -6974,7 +6871,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-10T10:51:26.591Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/29/41/416f10_c5e9_cover@2x-dzialka-budowlana-piaseczynski-sierzchow.webp",
     "isDirectOwner": true
   },
@@ -7009,7 +6906,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-11T10:55:59.380Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/22/24/418adc_99e4_cover@2x-dom-plocki-koszelew.webp",
     "isDirectOwner": true
   },
@@ -7048,7 +6945,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-13T11:48:56.540Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/13/35/419994_a8c9_cover@2x-dzialka-siedliskowa-ostrolecki-rabedy.webp",
     "isDirectOwner": true,
     "previousPrice": 620000
@@ -7083,7 +6980,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:20.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/12/29/3d7fc2_bc6c_cover@2x-dzialka-siedliskowa-grodziski-grzmiaca.webp",
     "isDirectOwner": true
   },
@@ -7122,7 +7019,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-18T08:57:44.824Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/26/53/41b3e2_3f48_cover@2x-dzialka-siedliskowa-grojecki-koziel.webp",
     "isDirectOwner": true,
     "previousPrice": 399000
@@ -7157,7 +7054,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-19T09:56:11.239Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/4e/41b6d6_9742_cover@2x-dom-wyszkowski-poreba-koceby.webp",
     "isDirectOwner": true
   },
@@ -7191,7 +7088,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-19T09:56:11.239Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/7b/41b6d2_d971_cover@2x-dom-makowski-bogdalec.webp",
     "isDirectOwner": true
   },
@@ -7225,7 +7122,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-21T09:31:56.667Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/3a/41c62a_2ea6_cover@2x-dzialka-siedliskowa-sierpecki-dobaczewo.webp",
     "isDirectOwner": true
   },
@@ -7259,7 +7156,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-21T09:31:56.667Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/74/41c7fe_a9ca_cover@2x-dzialka-rolna-gostyninski-sielce.webp",
     "isDirectOwner": true
   },
@@ -7294,7 +7191,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-21T09:31:56.667Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/38/71/41c4b0_e8a1_cover@2x-dzialka-siedliskowa-ostrolecki-baranowo.webp",
     "isDirectOwner": true
   },
@@ -7328,7 +7225,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-22T09:33:10.746Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/18/37/41cee2_d7b6_cover@2x-dzialka-siedliskowa-piaseczynski-debowka.webp",
     "isDirectOwner": true
   },
@@ -7362,7 +7259,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-27T09:56:47.909Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7d/5d/41f28c_f9b2_cover@2x-dom-radomski-augustow.webp",
     "isDirectOwner": true
   },
@@ -7406,7 +7303,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-30T11:07:12.964Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/57/4208d6_30ca_cover@2x-dom-ostrolecki-grodzisk-maly.webp",
     "isDirectOwner": true,
     "previousPrice": 449000
@@ -7441,7 +7338,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-31T10:34:47.276Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/1c/42134a_82ef_cover@2x-dzialka-siedliskowa-losicki-huszlew.webp",
     "isDirectOwner": true
   },
@@ -7480,7 +7377,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-11-02T12:23:30.614Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/49/42174c_6375_cover@2x-dzialka-siedliskowa-plocki-nowa-wies.webp",
     "isDirectOwner": true,
     "previousPrice": 300000
@@ -7515,7 +7412,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-02T12:23:30.614Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/10/1b/42168a_d15b_cover@2x-dzialka-siedliskowa-zurominski-wladyslawowo.webp",
     "isDirectOwner": true
   },
@@ -7549,7 +7446,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-02T12:23:35.247Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/55/3f/421726_cd2b_cover@2x-dzialka-rolna-wolominski-pawlow.webp",
     "isDirectOwner": true
   },
@@ -7583,7 +7480,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:42:05.771Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/43/15/40f108_3d80_cover@2x-dzialka-siedliskowa-grojecki-wierzchy.webp",
     "isDirectOwner": true
   },
@@ -7617,7 +7514,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-03T11:58:44.199Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/18/421ba2_e7aa_cover@2x-dom-zwolenski-linow.webp",
     "isDirectOwner": true
   },
@@ -7651,7 +7548,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-03T11:58:44.199Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3f/3b/421ac6_5a3e_cover@2x-dom-plonski-galomin.webp",
     "isDirectOwner": true
   },
@@ -7685,7 +7582,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-05T12:14:21.147Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/13/58/422a88_ae6f_cover@2x-dzialka-rolno-budowlana-otwocki-warszowka.webp",
     "isDirectOwner": true
   },
@@ -7719,7 +7616,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-05T12:14:23.361Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/34/2f/42270e_c890_cover@2x-dzialka-siedliskowa-plocki-rakowo.webp",
     "isDirectOwner": true
   },
@@ -7753,7 +7650,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-06T12:11:18.988Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/49/4230c8_b9eb_cover@2x-dzialka-siedliskowa-grojecki-kocerany.webp",
     "isDirectOwner": true
   },
@@ -7788,7 +7685,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-11T12:08:54.685Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/3b/4244c4_fc87_cover@2x-dzialka-siedliskowa-wegrowski-sewerynow.webp",
     "isDirectOwner": true
   },
@@ -7822,7 +7719,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-12T12:31:20.881Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5e/11/4248f0_6728_cover@2x-dzialka-rolna-zwolenski-atalin.webp",
     "isDirectOwner": true
   },
@@ -7856,7 +7753,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-13T12:16:00.997Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/68/424d70_31c5_cover@2x-dzialka-rolna-piaseczynski-siedliska.webp",
     "isDirectOwner": true
   },
@@ -7891,7 +7788,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-14T11:37:23.565Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/74/4253dc_a2b2_cover@2x-dzialka-budowlana-siedlecki-zeliszew-podkoscielny.webp",
     "isDirectOwner": true
   },
@@ -7926,7 +7823,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-15T12:08:42.064Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/14/4256aa_7638_cover@2x-dom-grodziski-kalen-towarzystwo.webp",
     "isDirectOwner": true
   },
@@ -7961,7 +7858,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-15T12:08:42.064Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/22/425670_e393_cover@2x-dom-garwolinski-oziemkowka.webp",
     "isDirectOwner": true
   },
@@ -7995,7 +7892,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-16T12:47:47.920Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/2c/4258ee_7588_cover@2x-dom-zwolenski-zamosc-nowy.webp",
     "isDirectOwner": true
   },
@@ -8030,7 +7927,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-16T12:50:15.569Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/7a/425ac4_fcb3_cover@2x-dzialka-rolno-budowlana-minski-osiny.webp",
     "isDirectOwner": true
   },
@@ -8065,7 +7962,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-17T13:09:17.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/26/426346_4479_cover@2x-dzialka-siedliskowa-warszawski-zachodni-lomianki-dolne.webp",
     "isDirectOwner": true
   },
@@ -8104,7 +8001,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-11-17T13:09:17.853Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/1e/42619e_7cd2_cover@2x-dzialka-siedliskowa-radomski-jedlanka-stara.webp",
     "isDirectOwner": true,
     "previousPrice": 500000
@@ -8139,7 +8036,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-18T12:57:43.816Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/65/31/426b2e_9386_cover@2x-dom-garwolinski-maciejowice.webp",
     "isDirectOwner": true
   },
@@ -8173,7 +8070,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-18T12:59:57.188Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/6a/426dc8_8e3e_cover@2x-dzialka-rolna-mlawski-brzozowo-dabrowka.webp",
     "isDirectOwner": true
   },
@@ -8207,7 +8104,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-18T12:59:57.188Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/17/39/426986_4717_cover@2x-dzialka-siedliskowa-grojecki-odrzywolek.webp",
     "isDirectOwner": true
   },
@@ -8241,7 +8138,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-19T12:51:08.757Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/49/3b/4271d6_48af_cover@2x-dzialka-plocki-ulaszewo.webp",
     "isDirectOwner": true
   },
@@ -8276,7 +8173,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-20T12:52:42.880Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/33/42780c_f226_cover@2x-dom-plonski-nowy-krysk.webp",
     "isDirectOwner": true
   },
@@ -8310,7 +8207,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-21T12:24:20.797Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/42/40f434_7f23_cover@2x-dom-grojecki-wilkow-drugi.webp",
     "isDirectOwner": true
   },
@@ -8344,7 +8241,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-22T12:38:31.373Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/69/52/428458_38fc_cover@2x-dom-zurominski-mleczowka.webp",
     "isDirectOwner": true
   },
@@ -8378,7 +8275,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-23T10:03:28.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "isDirectOwner": false
   },
   {
@@ -8416,7 +8313,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-11-23T14:24:50.383Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/63/428aa4_6cc4_cover@2x-dzialka-siedliskowa-makowski-zakliczewo.webp",
     "isDirectOwner": true,
     "previousPrice": 258500
@@ -8451,7 +8348,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-23T14:24:50.383Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3b/13/428906_3766_cover@2x-dzialka-rolna-kozienicki-wolka-bachanska.webp",
     "isDirectOwner": true
   },
@@ -8485,7 +8382,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-23T14:24:52.874Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/4e/4286d4_2be4_cover@2x-dzialka-siedliskowa-grojecki-wola-worowska.webp",
     "isDirectOwner": true
   },
@@ -8524,7 +8421,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-30T10:21:25.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Im5rOXh5eDdrOXRhMDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.x7ITDl08A8TZdr7VqWJq1BFXaH9ebZXLUyOSOtb5_j8/image;s=655x491;q=80",
     "isDirectOwner": false,
     "previousPrice": 1400000
@@ -8560,7 +8457,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-24T14:53:28.891Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/63/429822_dd00_cover@2x-dom-piaseczynski-siedliska.webp",
     "isDirectOwner": true
   },
@@ -8594,7 +8491,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-24T14:55:44.985Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/47/428f1c_3b65_cover@2x-dzialka-budowlana-siedlecki-jagodnia.webp",
     "isDirectOwner": true
   },
@@ -8639,7 +8536,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:54.592Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/36/44/3e9a1a_faac_cover@2x-dzialka-siedliskowa-ciechanowski-niestum.webp",
     "isDirectOwner": true,
     "previousPrice": 320000
@@ -8674,7 +8571,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-25T14:16:52.731Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/30/42993c_e839_cover@2x-dzialka-rolno-budowlana-sochaczewski-koszajec.webp",
     "isDirectOwner": true
   },
@@ -8708,7 +8605,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-26T13:54:37.654Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5e/27/42a216_3c2d_cover@2x-dzialka-siedliskowa-makowski-obludzin.webp",
     "isDirectOwner": true
   },
@@ -8742,7 +8639,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T10:25:28.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Imh4b3VtYnJzbWplOTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.8OywLBxQ5VJIF83LSLD5QgfjeYOTZCk_eyVEsB5CY1c/image;s=655x491;q=80",
     "isDirectOwner": true
   },
@@ -8776,7 +8673,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-27T13:51:00.152Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5f/7e/42ae3e_e39f_cover@2x-dzialka-siedliskowa-bialobrzeski-stary-kielbow.webp",
     "isDirectOwner": true
   },
@@ -8810,7 +8707,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-27T13:51:00.152Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/7f/42aa96_c640_cover@2x-dzialka-rolna-otwocki-sobienki.webp",
     "isDirectOwner": true
   },
@@ -8845,7 +8742,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-21T09:31:56.667Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/72/41c72a_afd6_cover@2x-dzialka-siedliskowa-grodziski-grzegorzewice.webp",
     "isDirectOwner": true
   },
@@ -8884,7 +8781,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:42:56.401Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/68/3e8d48_9090_cover@2x-dzialka-siedliskowa-zurominski-konopaty.webp",
     "isDirectOwner": true,
     "previousPrice": 96000
@@ -8924,10 +8821,1137 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-11-28T13:07:40.881Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/21/42b20e_e784_cover@2x-dzialka-budowlana-ostrowski-popielarnia.webp",
     "isDirectOwner": true,
     "previousPrice": 289000
+  },
+  {
+    "id": "adresowo-4372190",
+    "source": "adresowo",
+    "sourceId": "4372190",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-siemiatkowo-osowa-laszewska-2-ha-c3c8k9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Osowa Łaszewska",
+    "voivodeship": "mazowieckie",
+    "county": "zurominski",
+    "city": "Osowa Łaszewska",
+    "coordinates": {
+      "lat": 53.0701898710513,
+      "lng": 19.91639966704584
+    },
+    "isNearBorder": false,
+    "areaM2": 20900,
+    "currentPrice": 1999000,
+    "currentPricePerM2": 95.65,
+    "initialPrice": 1999000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 1999000,
+        "pricePerM2": 95.65
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-30T15:15:25.670Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/4e/47/42b6de_b9e0_cover@2x-dzialka-rolno-budowlana-zurominski-osowa-laszewska.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68695817",
+    "source": "otodom",
+    "sourceId": "68695817",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-w-calosci-grunty-budynki-bydlo-mleczne-sprzety-ID4EeW3",
+    "propertyType": "habitat",
+    "title": "Gospodarstwo rolne w całości - grunty, budynki, bydło mleczne, sprzęty",
+    "voivodeship": "mazowieckie",
+    "county": "płocki",
+    "city": "Płock",
+    "coordinates": {
+      "lat": 52.553695529986406,
+      "lng": 19.702415466652944
+    },
+    "isNearBorder": false,
+    "areaM2": 470000,
+    "currentPrice": 18950000,
+    "currentPricePerM2": 40.32,
+    "initialPrice": 18950000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-01",
+        "price": 18950000,
+        "pricePerM2": 40.32
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-01T20:03:59.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4288264",
+    "source": "adresowo",
+    "sourceId": "4288264",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-inwestycyjna-parysow-slup-1-695-m2-c5n1z6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Słup",
+    "voivodeship": "mazowieckie",
+    "county": "garwolinski",
+    "city": "Słup",
+    "coordinates": {
+      "lat": 51.90217201423721,
+      "lng": 21.61126961898051
+    },
+    "isNearBorder": false,
+    "areaM2": 1695,
+    "currentPrice": 169500,
+    "currentPricePerM2": 100,
+    "initialPrice": 169500,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-06",
+        "price": 169500,
+        "pricePerM2": 100
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-06T11:27:24.499Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/6b/37/416f08_a7b6_cover@2x-dzialka-inwestycyjna-garwolinski-slup.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4377520",
+    "source": "adresowo",
+    "sourceId": "4377520",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-plonsk-strachowko-1-ha-d9r4l0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Strachówko",
+    "voivodeship": "mazowieckie",
+    "county": "plonski",
+    "city": "Strachówko",
+    "coordinates": {
+      "lat": 52.625954948583434,
+      "lng": 20.369320509688606
+    },
+    "isNearBorder": false,
+    "areaM2": 12900,
+    "currentPrice": 99000,
+    "currentPricePerM2": 7.67,
+    "initialPrice": 99000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-03",
+        "price": 99000,
+        "pricePerM2": 7.67
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-03T03:50:30.563Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/26/75/42cbb0_8356_cover@2x-dzialka-siedliskowa-plonski-strachowko.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68562497",
+    "source": "otodom",
+    "sourceId": "68562497",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/klimatyczne-siedlisko-z-dusza-rzeczkow-kolonia-9-471-m-ID4DGeJ",
+    "propertyType": "habitat",
+    "title": "Klimatyczne siedlisko z duszą – Rzeczków Kolonia | 9 471 m²",
+    "voivodeship": "mazowieckie",
+    "county": "radomski",
+    "city": "Rzeczków-Kolonia",
+    "coordinates": {
+      "lat": 51.2730875269774,
+      "lng": 23.23345479054436
+    },
+    "isNearBorder": false,
+    "areaM2": 9471,
+    "currentPrice": 550000,
+    "currentPricePerM2": 58.07,
+    "initialPrice": 550000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-24",
+        "price": 550000,
+        "pricePerM2": 58.07
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-24T18:45:19.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR3dnJ2OG45MG95eDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U001991l4ANpDXtzT3amBJA892ozMk8sX2wgQzzzyrA/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4379066",
+    "source": "adresowo",
+    "sourceId": "4379066",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-lochow-nadkole-5-473-m2-i4c3e3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Nadkole",
+    "voivodeship": "mazowieckie",
+    "county": "wegrowski",
+    "city": "Nadkole",
+    "coordinates": {
+      "lat": 52.3958912641211,
+      "lng": 22.018531414788217
+    },
+    "isNearBorder": false,
+    "areaM2": 5473,
+    "currentPrice": 599000,
+    "currentPricePerM2": 109.45,
+    "initialPrice": 599000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-05",
+        "price": 599000,
+        "pricePerM2": 109.45
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-05T13:18:37.762Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/7a/27/42d1ba_b930_cover@2x-dzialka-siedliskowa-wegrowski-nadkole.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4381682",
+    "source": "adresowo",
+    "sourceId": "4381682",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-gabin-grabie-polskie-1-ha-n8g1d0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Grabie Polskie",
+    "voivodeship": "mazowieckie",
+    "county": "plocki",
+    "city": "Grabie Polskie",
+    "coordinates": {
+      "lat": 52.54011050641481,
+      "lng": 19.699850373448214
+    },
+    "isNearBorder": false,
+    "areaM2": 17000,
+    "currentPrice": 340000,
+    "currentPricePerM2": 20,
+    "initialPrice": 340000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "price": 340000,
+        "pricePerM2": 20
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-06T13:16:46.796Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/6b/63/42dbf2_d719_cover@2x-dzialka-siedliskowa-plocki-grabie-polskie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68412513",
+    "source": "otodom",
+    "sourceId": "68412513",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-1-01ha-z-linia-brzegowa-i-domkiem-ID4D3dD",
+    "propertyType": "habitat",
+    "title": "Siedlisko 1,01ha z linią brzegową i domkiem",
+    "voivodeship": "mazowieckie",
+    "county": "płocki",
+    "city": "Bądkowo-Rochny",
+    "coordinates": {
+      "lat": 52.546163829584195,
+      "lng": 19.701875015058462
+    },
+    "isNearBorder": false,
+    "areaM2": 10100,
+    "currentPrice": 799000,
+    "currentPricePerM2": 79.11,
+    "initialPrice": 849000,
+    "priceChangeAmount": -50000,
+    "priceChangePercent": -5.9,
+    "priceHistory": [
+      {
+        "date": "2026-09-13",
+        "price": 849000,
+        "pricePerM2": 84.06
+      },
+      {
+        "date": "2026-10-20",
+        "price": 799000,
+        "pricePerM2": 79.11
+      }
+    ],
+    "status": "price_drop",
+    "firstSeenAt": "2026-09-13T08:08:38.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6InVtM3VtZ2JuMzRleTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.N8oczGQpIxTZVoWVNLGJWJVjCS4DdgxupPGJDnJbp5Y/image;s=655x491;q=80",
+    "isDirectOwner": true,
+    "previousPrice": 849000
+  },
+  {
+    "id": "otodom-68713549",
+    "source": "otodom",
+    "sourceId": "68713549",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-brzozowce-1-95-ha-wlasnej-przestrzeni-ID4Ejx3",
+    "propertyType": "habitat",
+    "title": "Siedlisko w Brzozówce - 1,95 ha własnej przestrzeni",
+    "voivodeship": "mazowieckie",
+    "county": "nowodworski",
+    "city": "Brzozówka",
+    "street": "ul. Łasicy",
+    "coordinates": {
+      "lat": 52.42790271521435,
+      "lng": 20.72470687464182
+    },
+    "isNearBorder": false,
+    "areaM2": 19545,
+    "currentPrice": 495000,
+    "currentPricePerM2": 25.33,
+    "initialPrice": 495000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 495000,
+        "pricePerM2": 25.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:24:05.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68713543",
+    "source": "otodom",
+    "sourceId": "68713543",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-na-siedlisko-i-duzy-ogrod-ID4EjvX",
+    "propertyType": "habitat",
+    "title": "Działka na siedlisko i duży ogród",
+    "voivodeship": "mazowieckie",
+    "county": "nowodworski",
+    "city": "Brzozówka",
+    "street": "ul. Łasicy",
+    "coordinates": {
+      "lat": 52.424453876065975,
+      "lng": 20.725096720909796
+    },
+    "isNearBorder": false,
+    "areaM2": 3544,
+    "currentPrice": 190000,
+    "currentPricePerM2": 53.61,
+    "initialPrice": 190000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 190000,
+        "pricePerM2": 53.61
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:23:27.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68712813",
+    "source": "otodom",
+    "sourceId": "68712813",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/slawecin-udzial-w-siedlisku-3-300-m2-i-gruntach-orny-ID4Ejlb",
+    "propertyType": "habitat",
+    "title": "Sławęcin, udział w siedlisku 3 300 m2 i gruntach orny",
+    "voivodeship": "mazowieckie",
+    "county": "żuromiński",
+    "city": "Karniszyn",
+    "coordinates": {
+      "lat": 53.07039636996986,
+      "lng": 19.902221349625478
+    },
+    "isNearBorder": false,
+    "areaM2": 39100,
+    "currentPrice": 28333.5,
+    "currentPricePerM2": 0.72,
+    "initialPrice": 28333.5,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 28333.5,
+        "pricePerM2": 0.72
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T13:09:07.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68709902",
+    "source": "otodom",
+    "sourceId": "68709902",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/najlepsza-w-miescie-dla-dewelopera-do-podzialu-lub-piekne-siedlisko-ID4EiAe",
+    "propertyType": "habitat",
+    "title": "Najlepsza w mieście, dla dewelopera, do podziału lub piękne siedlisko",
+    "voivodeship": "mazowieckie",
+    "county": "siemiatycki",
+    "city": "Drohiczyn",
+    "coordinates": {
+      "lat": 52.42511356576219,
+      "lng": 22.86596628462258
+    },
+    "isNearBorder": false,
+    "areaM2": 2797,
+    "currentPrice": 440000,
+    "currentPricePerM2": 157.31,
+    "initialPrice": 440000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "price": 440000,
+        "pricePerM2": 157.31
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-06T13:28:10.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4374102",
+    "source": "adresowo",
+    "sourceId": "4374102",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-przylek-grabow-nad-wisla-5-400-m2-x9t4f4",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Grabów nad Wisłą, Stary Grabów",
+    "voivodeship": "mazowieckie",
+    "county": "zwolenski",
+    "city": "Grabów nad Wisłą",
+    "street": "Stary Grabów",
+    "coordinates": {
+      "lat": 51.36030418501195,
+      "lng": 21.573741418650044
+    },
+    "isNearBorder": false,
+    "areaM2": 5400,
+    "currentPrice": 200000,
+    "currentPricePerM2": 37.04,
+    "initialPrice": 200000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 200000,
+        "pricePerM2": 37.04
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:59:29.938Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/63/3a/42be56_4cf8_cover@2x-dzialka-rolno-budowlana-zwolenski-grabow-nad-wisla.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4382084",
+    "source": "adresowo",
+    "sourceId": "4382084",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-halinow-desno-2-931-m2-v0r6c3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Desno",
+    "voivodeship": "mazowieckie",
+    "county": "minski",
+    "city": "Desno",
+    "coordinates": {
+      "lat": 52.177145742583036,
+      "lng": 21.566292303299548
+    },
+    "isNearBorder": false,
+    "areaM2": 2931,
+    "currentPrice": 860000,
+    "currentPricePerM2": 293.42,
+    "initialPrice": 860000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 860000,
+        "pricePerM2": 293.42
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:59:31.732Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/63/2c/42dd84_2b9e_cover@2x-dzialka-siedliskowa-minski-desno.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4383324",
+    "source": "adresowo",
+    "sourceId": "4383324",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-wilga-trzcianka-9-200-m2-o0s8p7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Trzcianka",
+    "voivodeship": "mazowieckie",
+    "county": "garwolinski",
+    "city": "Trzcianka",
+    "coordinates": {
+      "lat": 53.047665164363735,
+      "lng": 16.4639952844274
+    },
+    "isNearBorder": false,
+    "areaM2": 9200,
+    "currentPrice": 644000,
+    "currentPricePerM2": 70,
+    "initialPrice": 644000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 644000,
+        "pricePerM2": 70
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:59:31.732Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/6c/2b/42e25c_a1e3_cover@2x-dzialka-budowlana-garwolinski-trzcianka.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4098658",
+    "source": "adresowo",
+    "sourceId": "4098658",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-slubice-laziska-1-ha-r5d8s3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Łaziska",
+    "voivodeship": "mazowieckie",
+    "county": "plocki",
+    "city": "Łaziska",
+    "coordinates": {
+      "lat": 51.15428972763833,
+      "lng": 21.879986184489873
+    },
+    "isNearBorder": false,
+    "areaM2": 18000,
+    "currentPrice": 499000,
+    "currentPricePerM2": 27.72,
+    "initialPrice": 499000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 499000,
+        "pricePerM2": 27.72
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:42:56.401Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/55/51/3e8a62_8293_cover@2x-dzialka-siedliskowa-plocki-laziska.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4384420",
+    "source": "adresowo",
+    "sourceId": "4384420",
+    "sourceUrl": "https://adresowo.pl/o/dom-mordy-wielgorz-60-m2-m3f5t9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Wielgorz",
+    "voivodeship": "mazowieckie",
+    "county": "siedlecki",
+    "city": "Wielgorz",
+    "coordinates": {
+      "lat": 52.16004588047962,
+      "lng": 22.27766625617798
+    },
+    "isNearBorder": false,
+    "areaM2": 60,
+    "currentPrice": 490000,
+    "currentPricePerM2": 8166.67,
+    "initialPrice": 490000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-08",
+        "price": 490000,
+        "pricePerM2": 8166.67
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-08T15:31:46.655Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/3d/6f/42e6a4_72c3_cover@2x-dom-siedlecki-wielgorz.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4384654",
+    "source": "adresowo",
+    "sourceId": "4384654",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-pniewy-aleksandrow-2-ha-i0t1i1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Aleksandrów",
+    "voivodeship": "mazowieckie",
+    "county": "grojecki",
+    "city": "Aleksandrów",
+    "coordinates": {
+      "lat": 51.8597972714934,
+      "lng": 20.862449341606574
+    },
+    "isNearBorder": false,
+    "areaM2": 21000,
+    "currentPrice": 450000,
+    "currentPricePerM2": 21.43,
+    "initialPrice": 450000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-08",
+        "price": 450000,
+        "pricePerM2": 21.43
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-08T15:34:12.672Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/3e/30/42e78e_ab17_cover@2x-dzialka-rolno-budowlana-grojecki-aleksandrow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68722057",
+    "source": "otodom",
+    "sourceId": "68722057",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-w-pustelniku-ID4ElKh",
+    "propertyType": "habitat",
+    "title": "Działka siedliskowa w Pustelniku",
+    "voivodeship": "mazowieckie",
+    "county": "miński",
+    "city": "Pustelnik",
+    "street": "Graniczna",
+    "coordinates": {
+      "lat": 52.188694452387075,
+      "lng": 21.56471887184544
+    },
+    "isNearBorder": false,
+    "areaM2": 3554,
+    "currentPrice": 259000,
+    "currentPricePerM2": 72.88,
+    "initialPrice": 259000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 259000,
+        "pricePerM2": 72.88
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T14:22:27.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68721894",
+    "source": "otodom",
+    "sourceId": "68721894",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-0-9-ha-z-domem-280-m-swidno-gm-mogielnica-ID4ElHE",
+    "propertyType": "habitat",
+    "title": "Siedlisko 0,9 ha z domem 280 m² – Świdno, gm. Mogielnica",
+    "voivodeship": "mazowieckie",
+    "county": "grójecki",
+    "city": "Świdno",
+    "coordinates": {
+      "lat": 49.97906629332461,
+      "lng": 21.89702552191472
+    },
+    "isNearBorder": false,
+    "areaM2": 9000,
+    "currentPrice": 598000,
+    "currentPricePerM2": 66.44,
+    "initialPrice": 598000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 598000,
+        "pricePerM2": 66.44
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T13:55:44.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68720373",
+    "source": "otodom",
+    "sourceId": "68720373",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-dom-siedlisko-las-ID4Elj7",
+    "propertyType": "habitat",
+    "title": "Działka pod zabudowę, dom, siedlisko, las!",
+    "voivodeship": "mazowieckie",
+    "county": "żyrardowski",
+    "city": "Gąba",
+    "coordinates": {
+      "lat": 52.056069785131605,
+      "lng": 20.44640275013349
+    },
+    "isNearBorder": false,
+    "areaM2": 70558,
+    "currentPrice": 4900000,
+    "currentPricePerM2": 69.45,
+    "initialPrice": 4900000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 4900000,
+        "pricePerM2": 69.45
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T10:59:57.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4386888",
+    "source": "adresowo",
+    "sourceId": "4386888",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-radzanowo-chometowo-1-ha-y3w0f6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Chomętowo",
+    "voivodeship": "mazowieckie",
+    "county": "plocki",
+    "city": "Chomętowo",
+    "coordinates": {
+      "lat": 52.546297384098395,
+      "lng": 19.708887799373194
+    },
+    "isNearBorder": false,
+    "areaM2": 14000,
+    "currentPrice": 399999,
+    "currentPricePerM2": 28.57,
+    "initialPrice": 399999,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 399999,
+        "pricePerM2": 28.57
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T18:02:44.223Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/42/2e/42f048_ebf3_cover@2x-dzialka-siedliskowa-plocki-chometowo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4125796",
+    "source": "adresowo",
+    "sourceId": "4125796",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-wieliszew-sikory-ul-wilgi-b2p5g6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Sikory, ul. Wilgi",
+    "voivodeship": "mazowieckie",
+    "county": "legionowski",
+    "city": "Sikory",
+    "street": "ul. Wilgi",
+    "coordinates": {
+      "lat": 52.399936277440496,
+      "lng": 20.938483073823008
+    },
+    "isNearBorder": false,
+    "areaM2": 2241,
+    "currentPrice": 800000,
+    "currentPricePerM2": 356.98,
+    "initialPrice": 800000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 800000,
+        "pricePerM2": 356.98
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T18:03:10.661Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/51/7d/3ef464_c41e_cover@2x-dzialka-siedliskowa-legionowski-sikory.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4389814",
+    "source": "adresowo",
+    "sourceId": "4389814",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-ploniawy-bramura-jaciazek-500-m2-d5i0d0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Jaciążek",
+    "voivodeship": "mazowieckie",
+    "county": "makowski",
+    "city": "Jaciążek",
+    "coordinates": {
+      "lat": 52.85894802624777,
+      "lng": 21.0939672523608
+    },
+    "isNearBorder": false,
+    "areaM2": 500,
+    "currentPrice": 20000,
+    "currentPricePerM2": 40,
+    "initialPrice": 20000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-10",
+        "price": 20000,
+        "pricePerM2": 40
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-10T19:35:23.574Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/3e/55/42fbb6_6810_cover@2x-dzialka-budowlana-makowski-jaciazek.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4390144",
+    "source": "adresowo",
+    "sourceId": "4390144",
+    "sourceUrl": "https://adresowo.pl/o/dom-troszyn-kleczkowo-ul-janusza-korczaka-f1e0c0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Kleczkowo, ul. Janusza Korczaka",
+    "voivodeship": "mazowieckie",
+    "county": "ostrolecki",
+    "city": "Kleczkowo",
+    "street": "ul. Janusza Korczaka",
+    "coordinates": {
+      "lat": 53.083620874166236,
+      "lng": 21.556991560026976
+    },
+    "isNearBorder": false,
+    "areaM2": 70,
+    "currentPrice": 240000,
+    "currentPricePerM2": 3428.57,
+    "initialPrice": 240000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-11",
+        "price": 240000,
+        "pricePerM2": 3428.57
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-11T20:48:31.692Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/40/28/42fd00_c52e_cover@2x-dom-ostrolecki-kleczkowo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68651120",
+    "source": "otodom",
+    "sourceId": "68651120",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-razem-6-48ha-grunt-orne-siedlisko-i-las-ID4E3i8",
+    "propertyType": "habitat",
+    "title": "Gospodarstwo rolne, razem 6,48ha: grunt orne, siedlisko i las",
+    "voivodeship": "mazowieckie",
+    "county": "sokołowski",
+    "city": "Wymysły",
+    "coordinates": {
+      "lat": 52.40480995142699,
+      "lng": 22.24960656184974
+    },
+    "isNearBorder": false,
+    "areaM2": 6.48,
+    "currentPrice": 590000,
+    "currentPricePerM2": 91049.38,
+    "initialPrice": 590000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-19",
+        "price": 590000,
+        "pricePerM2": 91049.38
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-19T08:33:31.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN6emxzYXF0MDVzbzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.yabTW0f0ckyRXkK1TZ5mArHd-nJXM7nQYP2ywQLtnQc/image;s=655x491;q=80",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68260994",
+    "source": "otodom",
+    "sourceId": "68260994",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-z-historia-i-ogrodem-staw-siedlisko-1-2-ha-ID4CpNM",
+    "propertyType": "habitat",
+    "title": "Dom z historią i ogrodem | Staw | Siedlisko 1,2 ha",
+    "voivodeship": "mazowieckie",
+    "county": "płoński",
+    "city": "Kroczewo",
+    "street": "Strubińska",
+    "coordinates": {
+      "lat": 52.630657749882154,
+      "lng": 20.374792163753696
+    },
+    "isNearBorder": false,
+    "areaM2": 125,
+    "currentPrice": 1590000,
+    "currentPricePerM2": 12720,
+    "initialPrice": 1590000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-07-29",
+        "price": 1590000,
+        "pricePerM2": 12720
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-07-29T07:04:20.000Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4107040",
+    "source": "adresowo",
+    "sourceId": "4107040",
+    "sourceUrl": "https://adresowo.pl/o/dom-wierzbno-filipy-100-m2-a3g9s8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Filipy",
+    "voivodeship": "mazowieckie",
+    "county": "wegrowski",
+    "city": "Filipy",
+    "coordinates": {
+      "lat": 52.402257313658964,
+      "lng": 22.021073228643576
+    },
+    "isNearBorder": false,
+    "areaM2": 100,
+    "currentPrice": 499000,
+    "currentPricePerM2": 4990,
+    "initialPrice": 499000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 499000,
+        "pricePerM2": 4990
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:39:06.015Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/4b/50/3eab20_6db9_cover@2x-dom-wegrowski-filipy.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4393854",
+    "source": "adresowo",
+    "sourceId": "4393854",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-slubice-juliszew-7-ha-e8h7u7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Juliszew",
+    "voivodeship": "mazowieckie",
+    "county": "plocki",
+    "city": "Juliszew",
+    "coordinates": {
+      "lat": 52.5531806838965,
+      "lng": 19.70661884041392
+    },
+    "isNearBorder": false,
+    "areaM2": 79000,
+    "currentPrice": 800000,
+    "currentPricePerM2": 10.13,
+    "initialPrice": 800000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "price": 800000,
+        "pricePerM2": 10.13
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-14T20:45:45.262Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/24/3e/430b7e_b339_cover@2x-dzialka-rolna-plocki-juliszew.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4393402",
+    "source": "adresowo",
+    "sourceId": "4393402",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-sarnaki-rzewuszki-7-ha-i3t4p8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Rzewuszki",
+    "voivodeship": "mazowieckie",
+    "county": "losicki",
+    "city": "Rzewuszki",
+    "coordinates": {
+      "lat": 52.21814977957478,
+      "lng": 22.721781063565356
+    },
+    "isNearBorder": true,
+    "areaM2": 70000,
+    "currentPrice": 800000,
+    "currentPricePerM2": 11.43,
+    "initialPrice": 800000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "price": 800000,
+        "pricePerM2": 11.43
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-14T20:45:45.262Z",
+    "lastSeenAt": "2026-12-14T20:47:01.262Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/5b/7a/4309ba_a63e_cover@2x-dzialka-rolna-losicki-rzewuszki.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4251260",
+    "source": "adresowo",
+    "sourceId": "4251260",
+    "sourceUrl": "https://adresowo.pl/o/dom-kolbiel-rudzienko-ul-3-maja-x5j2w8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Rudzienko, ul. 3 Maja",
+    "voivodeship": "mazowieckie",
+    "county": "otwocki",
+    "city": "Rudzienko",
+    "street": "ul. 3 Maja",
+    "coordinates": {
+      "lat": 52.0993153340729,
+      "lng": 21.25703571411646
+    },
+    "isNearBorder": false,
+    "areaM2": 120,
+    "currentPrice": 600000,
+    "currentPricePerM2": 5000,
+    "initialPrice": 600000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 600000,
+        "pricePerM2": 5000
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:38:55.227Z",
+    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/5c/7b/40de7c_8c82_cover@2x-dom-otwocki-rudzienko.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4170384",
+    "source": "adresowo",
+    "sourceId": "4170384",
+    "sourceUrl": "https://adresowo.pl/o/dom-szrensk-mostowo-70-m2-o2k8j0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Mostowo",
+    "voivodeship": "mazowieckie",
+    "county": "mlawski",
+    "city": "Mostowo",
+    "coordinates": {
+      "lat": 53.118763894663495,
+      "lng": 20.38823100673817
+    },
+    "isNearBorder": false,
+    "areaM2": 70,
+    "currentPrice": 950000,
+    "currentPricePerM2": 13571.43,
+    "initialPrice": 950000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 950000,
+        "pricePerM2": 13571.43
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:39:10.412Z",
+    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/61/6e/3fa290_c063_cover@2x-dom-mlawski-mostowo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4196040",
+    "source": "adresowo",
+    "sourceId": "4196040",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-stoczek-mrozowa-wola-4-187-m2-j9e2n9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Mrozowa Wola",
+    "voivodeship": "mazowieckie",
+    "county": "wegrowski",
+    "city": "Mrozowa Wola",
+    "coordinates": {
+      "lat": 52.39360721139137,
+      "lng": 22.006743308120708
+    },
+    "isNearBorder": false,
+    "areaM2": 4187,
+    "currentPrice": 440000,
+    "currentPricePerM2": 105.09,
+    "initialPrice": 440000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 440000,
+        "pricePerM2": 105.09
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:42:36.907Z",
+    "lastSeenAt": "2026-12-13T19:13:13.137Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/26/10/4006c8_6247_cover@2x-dzialka-siedliskowa-wegrowski-mrozowa-wola.webp",
+    "isDirectOwner": true
   },
   {
     "id": "otodom-67763494",
@@ -8962,141 +9986,6 @@
     "lastSeenAt": "2026-12-13T19:13:13.137Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6InV5Y3A4NmlmeG44ODEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.Dmp_VPh33zK7xAAvvHLbqLRQMOOuaQUTsueTXOx_DW8/image;s=655x491;q=80",
     "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4372190",
-    "source": "adresowo",
-    "sourceId": "4372190",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-siemiatkowo-osowa-laszewska-2-ha-c3c8k9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Osowa Łaszewska",
-    "voivodeship": "mazowieckie",
-    "county": "zurominski",
-    "city": "Osowa Łaszewska",
-    "coordinates": {
-      "lat": 53.0701898710513,
-      "lng": 19.91639966704584
-    },
-    "isNearBorder": false,
-    "areaM2": 20900,
-    "currentPrice": 1999000,
-    "currentPricePerM2": 95.65,
-    "initialPrice": 1999000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-30",
-        "price": 1999000,
-        "pricePerM2": 95.65
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-30T15:15:25.670Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/4e/47/42b6de_b9e0_cover@2x-dzialka-rolno-budowlana-zurominski-osowa-laszewska.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68695817",
-    "source": "otodom",
-    "sourceId": "68695817",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-w-calosci-grunty-budynki-bydlo-mleczne-sprzety-ID4EeW3",
-    "propertyType": "habitat",
-    "title": "Gospodarstwo rolne w całości - grunty, budynki, bydło mleczne, sprzęty",
-    "voivodeship": "mazowieckie",
-    "county": "płocki",
-    "city": "Płock",
-    "coordinates": {
-      "lat": 52.553695529986406,
-      "lng": 19.702415466652944
-    },
-    "isNearBorder": false,
-    "areaM2": 470000,
-    "currentPrice": 18950000,
-    "currentPricePerM2": 40.32,
-    "initialPrice": 18950000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-01",
-        "price": 18950000,
-        "pricePerM2": 40.32
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-01T20:03:59.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4288264",
-    "source": "adresowo",
-    "sourceId": "4288264",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-inwestycyjna-parysow-slup-1-695-m2-c5n1z6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Słup",
-    "voivodeship": "mazowieckie",
-    "county": "garwolinski",
-    "city": "Słup",
-    "coordinates": {
-      "lat": 51.90217201423721,
-      "lng": 21.61126961898051
-    },
-    "isNearBorder": false,
-    "areaM2": 1695,
-    "currentPrice": 169500,
-    "currentPricePerM2": 100,
-    "initialPrice": 169500,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-06",
-        "price": 169500,
-        "pricePerM2": 100
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-06T11:27:24.499Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/6b/37/416f08_a7b6_cover@2x-dzialka-inwestycyjna-garwolinski-slup.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4377520",
-    "source": "adresowo",
-    "sourceId": "4377520",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-plonsk-strachowko-1-ha-d9r4l0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Strachówko",
-    "voivodeship": "mazowieckie",
-    "county": "plonski",
-    "city": "Strachówko",
-    "coordinates": {
-      "lat": 52.625954948583434,
-      "lng": 20.369320509688606
-    },
-    "isNearBorder": false,
-    "areaM2": 12900,
-    "currentPrice": 99000,
-    "currentPricePerM2": 7.67,
-    "initialPrice": 99000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-03",
-        "price": 99000,
-        "pricePerM2": 7.67
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-03T03:50:30.563Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/26/75/42cbb0_8356_cover@2x-dzialka-siedliskowa-plonski-strachowko.webp",
-    "isDirectOwner": true
   },
   {
     "id": "otodom-68589158",
@@ -9200,690 +10089,6 @@
     "isDirectOwner": false
   },
   {
-    "id": "otodom-68562497",
-    "source": "otodom",
-    "sourceId": "68562497",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/klimatyczne-siedlisko-z-dusza-rzeczkow-kolonia-9-471-m-ID4DGeJ",
-    "propertyType": "habitat",
-    "title": "Klimatyczne siedlisko z duszą – Rzeczków Kolonia | 9 471 m²",
-    "voivodeship": "mazowieckie",
-    "county": "radomski",
-    "city": "Rzeczków-Kolonia",
-    "coordinates": {
-      "lat": 51.2730875269774,
-      "lng": 23.23345479054436
-    },
-    "isNearBorder": false,
-    "areaM2": 9471,
-    "currentPrice": 550000,
-    "currentPricePerM2": 58.07,
-    "initialPrice": 550000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-24",
-        "price": 550000,
-        "pricePerM2": 58.07
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-24T18:45:19.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR3dnJ2OG45MG95eDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U001991l4ANpDXtzT3amBJA892ozMk8sX2wgQzzzyrA/image;s=655x491;q=80",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4379066",
-    "source": "adresowo",
-    "sourceId": "4379066",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-lochow-nadkole-5-473-m2-i4c3e3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Nadkole",
-    "voivodeship": "mazowieckie",
-    "county": "wegrowski",
-    "city": "Nadkole",
-    "coordinates": {
-      "lat": 52.3958912641211,
-      "lng": 22.018531414788217
-    },
-    "isNearBorder": false,
-    "areaM2": 5473,
-    "currentPrice": 599000,
-    "currentPricePerM2": 109.45,
-    "initialPrice": 599000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-05",
-        "price": 599000,
-        "pricePerM2": 109.45
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-05T13:18:37.762Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/7a/27/42d1ba_b930_cover@2x-dzialka-siedliskowa-wegrowski-nadkole.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4381682",
-    "source": "adresowo",
-    "sourceId": "4381682",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-gabin-grabie-polskie-1-ha-n8g1d0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Grabie Polskie",
-    "voivodeship": "mazowieckie",
-    "county": "plocki",
-    "city": "Grabie Polskie",
-    "coordinates": {
-      "lat": 52.54011050641481,
-      "lng": 19.699850373448214
-    },
-    "isNearBorder": false,
-    "areaM2": 17000,
-    "currentPrice": 340000,
-    "currentPricePerM2": 20,
-    "initialPrice": 340000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-06",
-        "price": 340000,
-        "pricePerM2": 20
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-06T13:16:46.796Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/6b/63/42dbf2_d719_cover@2x-dzialka-siedliskowa-plocki-grabie-polskie.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68412513",
-    "source": "otodom",
-    "sourceId": "68412513",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-1-01ha-z-linia-brzegowa-i-domkiem-ID4D3dD",
-    "propertyType": "habitat",
-    "title": "Siedlisko 1,01ha z linią brzegową i domkiem",
-    "voivodeship": "mazowieckie",
-    "county": "płocki",
-    "city": "Bądkowo-Rochny",
-    "coordinates": {
-      "lat": 52.546163829584195,
-      "lng": 19.701875015058462
-    },
-    "isNearBorder": false,
-    "areaM2": 10100,
-    "currentPrice": 799000,
-    "currentPricePerM2": 79.11,
-    "initialPrice": 849000,
-    "priceChangeAmount": -50000,
-    "priceChangePercent": -5.9,
-    "priceHistory": [
-      {
-        "date": "2026-09-13",
-        "price": 849000,
-        "pricePerM2": 84.06
-      },
-      {
-        "date": "2026-10-20",
-        "price": 799000,
-        "pricePerM2": 79.11
-      }
-    ],
-    "status": "price_drop",
-    "firstSeenAt": "2026-09-13T08:08:38.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6InVtM3VtZ2JuMzRleTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.N8oczGQpIxTZVoWVNLGJWJVjCS4DdgxupPGJDnJbp5Y/image;s=655x491;q=80",
-    "isDirectOwner": true,
-    "previousPrice": 849000
-  },
-  {
-    "id": "otodom-68713549",
-    "source": "otodom",
-    "sourceId": "68713549",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-brzozowce-1-95-ha-wlasnej-przestrzeni-ID4Ejx3",
-    "propertyType": "habitat",
-    "title": "Siedlisko w Brzozówce - 1,95 ha własnej przestrzeni",
-    "voivodeship": "mazowieckie",
-    "county": "nowodworski",
-    "city": "Brzozówka",
-    "street": "ul. Łasicy",
-    "coordinates": {
-      "lat": 52.42790271521435,
-      "lng": 20.72470687464182
-    },
-    "isNearBorder": false,
-    "areaM2": 19545,
-    "currentPrice": 495000,
-    "currentPricePerM2": 25.33,
-    "initialPrice": 495000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 495000,
-        "pricePerM2": 25.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:24:05.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68713543",
-    "source": "otodom",
-    "sourceId": "68713543",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-na-siedlisko-i-duzy-ogrod-ID4EjvX",
-    "propertyType": "habitat",
-    "title": "Działka na siedlisko i duży ogród",
-    "voivodeship": "mazowieckie",
-    "county": "nowodworski",
-    "city": "Brzozówka",
-    "street": "ul. Łasicy",
-    "coordinates": {
-      "lat": 52.424453876065975,
-      "lng": 20.725096720909796
-    },
-    "isNearBorder": false,
-    "areaM2": 3544,
-    "currentPrice": 190000,
-    "currentPricePerM2": 53.61,
-    "initialPrice": 190000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 190000,
-        "pricePerM2": 53.61
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:23:27.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68712813",
-    "source": "otodom",
-    "sourceId": "68712813",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/slawecin-udzial-w-siedlisku-3-300-m2-i-gruntach-orny-ID4Ejlb",
-    "propertyType": "habitat",
-    "title": "Sławęcin, udział w siedlisku 3 300 m2 i gruntach orny",
-    "voivodeship": "mazowieckie",
-    "county": "żuromiński",
-    "city": "Karniszyn",
-    "coordinates": {
-      "lat": 53.07039636996986,
-      "lng": 19.902221349625478
-    },
-    "isNearBorder": false,
-    "areaM2": 39100,
-    "currentPrice": 28333.5,
-    "currentPricePerM2": 0.72,
-    "initialPrice": 28333.5,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 28333.5,
-        "pricePerM2": 0.72
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T13:09:07.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68709902",
-    "source": "otodom",
-    "sourceId": "68709902",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/najlepsza-w-miescie-dla-dewelopera-do-podzialu-lub-piekne-siedlisko-ID4EiAe",
-    "propertyType": "habitat",
-    "title": "Najlepsza w mieście, dla dewelopera, do podziału lub piękne siedlisko",
-    "voivodeship": "mazowieckie",
-    "county": "siemiatycki",
-    "city": "Drohiczyn",
-    "coordinates": {
-      "lat": 52.42511356576219,
-      "lng": 22.86596628462258
-    },
-    "isNearBorder": false,
-    "areaM2": 2797,
-    "currentPrice": 440000,
-    "currentPricePerM2": 157.31,
-    "initialPrice": 440000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-06",
-        "price": 440000,
-        "pricePerM2": 157.31
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-06T13:28:10.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4374102",
-    "source": "adresowo",
-    "sourceId": "4374102",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-przylek-grabow-nad-wisla-5-400-m2-x9t4f4",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Grabów nad Wisłą, Stary Grabów",
-    "voivodeship": "mazowieckie",
-    "county": "zwolenski",
-    "city": "Grabów nad Wisłą",
-    "street": "Stary Grabów",
-    "coordinates": {
-      "lat": 51.36030418501195,
-      "lng": 21.573741418650044
-    },
-    "isNearBorder": false,
-    "areaM2": 5400,
-    "currentPrice": 200000,
-    "currentPricePerM2": 37.04,
-    "initialPrice": 200000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 200000,
-        "pricePerM2": 37.04
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:59:29.938Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/63/3a/42be56_4cf8_cover@2x-dzialka-rolno-budowlana-zwolenski-grabow-nad-wisla.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4382084",
-    "source": "adresowo",
-    "sourceId": "4382084",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-halinow-desno-2-931-m2-v0r6c3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Desno",
-    "voivodeship": "mazowieckie",
-    "county": "minski",
-    "city": "Desno",
-    "coordinates": {
-      "lat": 52.177145742583036,
-      "lng": 21.566292303299548
-    },
-    "isNearBorder": false,
-    "areaM2": 2931,
-    "currentPrice": 860000,
-    "currentPricePerM2": 293.42,
-    "initialPrice": 860000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 860000,
-        "pricePerM2": 293.42
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:59:31.732Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/63/2c/42dd84_2b9e_cover@2x-dzialka-siedliskowa-minski-desno.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4383324",
-    "source": "adresowo",
-    "sourceId": "4383324",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-wilga-trzcianka-9-200-m2-o0s8p7",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Trzcianka",
-    "voivodeship": "mazowieckie",
-    "county": "garwolinski",
-    "city": "Trzcianka",
-    "coordinates": {
-      "lat": 53.047665164363735,
-      "lng": 16.4639952844274
-    },
-    "isNearBorder": false,
-    "areaM2": 9200,
-    "currentPrice": 644000,
-    "currentPricePerM2": 70,
-    "initialPrice": 644000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 644000,
-        "pricePerM2": 70
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:59:31.732Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/6c/2b/42e25c_a1e3_cover@2x-dzialka-budowlana-garwolinski-trzcianka.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4098658",
-    "source": "adresowo",
-    "sourceId": "4098658",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-slubice-laziska-1-ha-r5d8s3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Łaziska",
-    "voivodeship": "mazowieckie",
-    "county": "plocki",
-    "city": "Łaziska",
-    "coordinates": {
-      "lat": 51.15428972763833,
-      "lng": 21.879986184489873
-    },
-    "isNearBorder": false,
-    "areaM2": 18000,
-    "currentPrice": 499000,
-    "currentPricePerM2": 27.72,
-    "initialPrice": 499000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 499000,
-        "pricePerM2": 27.72
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:42:56.401Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/55/51/3e8a62_8293_cover@2x-dzialka-siedliskowa-plocki-laziska.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4384420",
-    "source": "adresowo",
-    "sourceId": "4384420",
-    "sourceUrl": "https://adresowo.pl/o/dom-mordy-wielgorz-60-m2-m3f5t9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Wielgorz",
-    "voivodeship": "mazowieckie",
-    "county": "siedlecki",
-    "city": "Wielgorz",
-    "coordinates": {
-      "lat": 52.16004588047962,
-      "lng": 22.27766625617798
-    },
-    "isNearBorder": false,
-    "areaM2": 60,
-    "currentPrice": 490000,
-    "currentPricePerM2": 8166.67,
-    "initialPrice": 490000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-08",
-        "price": 490000,
-        "pricePerM2": 8166.67
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-08T15:31:46.655Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/3d/6f/42e6a4_72c3_cover@2x-dom-siedlecki-wielgorz.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4384654",
-    "source": "adresowo",
-    "sourceId": "4384654",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-pniewy-aleksandrow-2-ha-i0t1i1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Aleksandrów",
-    "voivodeship": "mazowieckie",
-    "county": "grojecki",
-    "city": "Aleksandrów",
-    "coordinates": {
-      "lat": 51.8597972714934,
-      "lng": 20.862449341606574
-    },
-    "isNearBorder": false,
-    "areaM2": 21000,
-    "currentPrice": 450000,
-    "currentPricePerM2": 21.43,
-    "initialPrice": 450000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-08",
-        "price": 450000,
-        "pricePerM2": 21.43
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-08T15:34:12.672Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/3e/30/42e78e_ab17_cover@2x-dzialka-rolno-budowlana-grojecki-aleksandrow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68722057",
-    "source": "otodom",
-    "sourceId": "68722057",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-w-pustelniku-ID4ElKh",
-    "propertyType": "habitat",
-    "title": "Działka siedliskowa w Pustelniku",
-    "voivodeship": "mazowieckie",
-    "county": "miński",
-    "city": "Pustelnik",
-    "street": "Graniczna",
-    "coordinates": {
-      "lat": 52.188694452387075,
-      "lng": 21.56471887184544
-    },
-    "isNearBorder": false,
-    "areaM2": 3554,
-    "currentPrice": 259000,
-    "currentPricePerM2": 72.88,
-    "initialPrice": 259000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 259000,
-        "pricePerM2": 72.88
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T14:22:27.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68721894",
-    "source": "otodom",
-    "sourceId": "68721894",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-0-9-ha-z-domem-280-m-swidno-gm-mogielnica-ID4ElHE",
-    "propertyType": "habitat",
-    "title": "Siedlisko 0,9 ha z domem 280 m² – Świdno, gm. Mogielnica",
-    "voivodeship": "mazowieckie",
-    "county": "grójecki",
-    "city": "Świdno",
-    "coordinates": {
-      "lat": 49.97906629332461,
-      "lng": 21.89702552191472
-    },
-    "isNearBorder": false,
-    "areaM2": 9000,
-    "currentPrice": 598000,
-    "currentPricePerM2": 66.44,
-    "initialPrice": 598000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 598000,
-        "pricePerM2": 66.44
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T13:55:44.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68720373",
-    "source": "otodom",
-    "sourceId": "68720373",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-dom-siedlisko-las-ID4Elj7",
-    "propertyType": "habitat",
-    "title": "Działka pod zabudowę, dom, siedlisko, las!",
-    "voivodeship": "mazowieckie",
-    "county": "żyrardowski",
-    "city": "Gąba",
-    "coordinates": {
-      "lat": 52.056069785131605,
-      "lng": 20.44640275013349
-    },
-    "isNearBorder": false,
-    "areaM2": 70558,
-    "currentPrice": 4900000,
-    "currentPricePerM2": 69.45,
-    "initialPrice": 4900000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 4900000,
-        "pricePerM2": 69.45
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T10:59:57.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4386888",
-    "source": "adresowo",
-    "sourceId": "4386888",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-radzanowo-chometowo-1-ha-y3w0f6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Chomętowo",
-    "voivodeship": "mazowieckie",
-    "county": "plocki",
-    "city": "Chomętowo",
-    "coordinates": {
-      "lat": 52.546297384098395,
-      "lng": 19.708887799373194
-    },
-    "isNearBorder": false,
-    "areaM2": 14000,
-    "currentPrice": 399999,
-    "currentPricePerM2": 28.57,
-    "initialPrice": 399999,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 399999,
-        "pricePerM2": 28.57
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T18:02:44.223Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/42/2e/42f048_ebf3_cover@2x-dzialka-siedliskowa-plocki-chometowo.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4125796",
-    "source": "adresowo",
-    "sourceId": "4125796",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-wieliszew-sikory-ul-wilgi-b2p5g6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Sikory, ul. Wilgi",
-    "voivodeship": "mazowieckie",
-    "county": "legionowski",
-    "city": "Sikory",
-    "street": "ul. Wilgi",
-    "coordinates": {
-      "lat": 52.399936277440496,
-      "lng": 20.938483073823008
-    },
-    "isNearBorder": false,
-    "areaM2": 2241,
-    "currentPrice": 800000,
-    "currentPricePerM2": 356.98,
-    "initialPrice": 800000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 800000,
-        "pricePerM2": 356.98
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T18:03:10.661Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/51/7d/3ef464_c41e_cover@2x-dzialka-siedliskowa-legionowski-sikory.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4389814",
-    "source": "adresowo",
-    "sourceId": "4389814",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-ploniawy-bramura-jaciazek-500-m2-d5i0d0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Jaciążek",
-    "voivodeship": "mazowieckie",
-    "county": "makowski",
-    "city": "Jaciążek",
-    "coordinates": {
-      "lat": 52.85894802624777,
-      "lng": 21.0939672523608
-    },
-    "isNearBorder": false,
-    "areaM2": 500,
-    "currentPrice": 20000,
-    "currentPricePerM2": 40,
-    "initialPrice": 20000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-10",
-        "price": 20000,
-        "pricePerM2": 40
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-10T19:35:23.574Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/3e/55/42fbb6_6810_cover@2x-dzialka-budowlana-makowski-jaciazek.webp",
-    "isDirectOwner": true
-  },
-  {
     "id": "adresowo-4093164",
     "source": "adresowo",
     "sourceId": "4093164",
@@ -9951,109 +10156,6 @@
     "isDirectOwner": false
   },
   {
-    "id": "adresowo-4390144",
-    "source": "adresowo",
-    "sourceId": "4390144",
-    "sourceUrl": "https://adresowo.pl/o/dom-troszyn-kleczkowo-ul-janusza-korczaka-f1e0c0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Kleczkowo, ul. Janusza Korczaka",
-    "voivodeship": "mazowieckie",
-    "county": "ostrolecki",
-    "city": "Kleczkowo",
-    "street": "ul. Janusza Korczaka",
-    "coordinates": {
-      "lat": 53.083620874166236,
-      "lng": 21.556991560026976
-    },
-    "isNearBorder": false,
-    "areaM2": 70,
-    "currentPrice": 240000,
-    "currentPricePerM2": 3428.57,
-    "initialPrice": 240000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-11",
-        "price": 240000,
-        "pricePerM2": 3428.57
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-11T20:48:31.692Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/40/28/42fd00_c52e_cover@2x-dom-ostrolecki-kleczkowo.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68651120",
-    "source": "otodom",
-    "sourceId": "68651120",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-razem-6-48ha-grunt-orne-siedlisko-i-las-ID4E3i8",
-    "propertyType": "habitat",
-    "title": "Gospodarstwo rolne, razem 6,48ha: grunt orne, siedlisko i las",
-    "voivodeship": "mazowieckie",
-    "county": "sokołowski",
-    "city": "Wymysły",
-    "coordinates": {
-      "lat": 52.40480995142699,
-      "lng": 22.24960656184974
-    },
-    "isNearBorder": false,
-    "areaM2": 6.48,
-    "currentPrice": 590000,
-    "currentPricePerM2": 91049.38,
-    "initialPrice": 590000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-19",
-        "price": 590000,
-        "pricePerM2": 91049.38
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-19T08:33:31.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN6emxzYXF0MDVzbzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.yabTW0f0ckyRXkK1TZ5mArHd-nJXM7nQYP2ywQLtnQc/image;s=655x491;q=80",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68260994",
-    "source": "otodom",
-    "sourceId": "68260994",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-z-historia-i-ogrodem-staw-siedlisko-1-2-ha-ID4CpNM",
-    "propertyType": "habitat",
-    "title": "Dom z historią i ogrodem | Staw | Siedlisko 1,2 ha",
-    "voivodeship": "mazowieckie",
-    "county": "płoński",
-    "city": "Kroczewo",
-    "street": "Strubińska",
-    "coordinates": {
-      "lat": 52.630657749882154,
-      "lng": 20.374792163753696
-    },
-    "isNearBorder": false,
-    "areaM2": 125,
-    "currentPrice": 1590000,
-    "currentPricePerM2": 12720,
-    "initialPrice": 1590000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-07-29",
-        "price": 1590000,
-        "pricePerM2": 12720
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-07-29T07:04:20.000Z",
-    "lastSeenAt": "2026-12-13T19:13:13.137Z",
-    "isDirectOwner": false
-  },
-  {
     "id": "otodom-9000062402",
     "source": "otodom",
     "sourceId": "9000062402",
@@ -10091,40 +10193,6 @@
     "lastSeenAt": "2026-12-13T19:13:13.137Z",
     "isDirectOwner": false,
     "previousPrice": 1200000
-  },
-  {
-    "id": "adresowo-4107040",
-    "source": "adresowo",
-    "sourceId": "4107040",
-    "sourceUrl": "https://adresowo.pl/o/dom-wierzbno-filipy-100-m2-a3g9s8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Filipy",
-    "voivodeship": "mazowieckie",
-    "county": "wegrowski",
-    "city": "Filipy",
-    "coordinates": {
-      "lat": 52.402257313658964,
-      "lng": 22.021073228643576
-    },
-    "isNearBorder": false,
-    "areaM2": 100,
-    "currentPrice": 499000,
-    "currentPricePerM2": 4990,
-    "initialPrice": 499000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 499000,
-        "pricePerM2": 4990
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:39:06.015Z",
-    "lastSeenAt": "2026-12-12T19:39:27.061Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/4b/50/3eab20_6db9_cover@2x-dom-wegrowski-filipy.webp",
-    "isDirectOwner": true
   },
   {
     "id": "otodom-68609800",
@@ -11031,11 +11099,12 @@
         "pricePerM2": 5.2
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "2026-09-24T20:42:24.924Z",
     "lastSeenAt": "2026-12-07T15:00:43.736Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/3e/408058_73ae_cover@2x-dzialka-rolna-siedlecki-wodynie.webp",
-    "isDirectOwner": true
+    "isDirectOwner": true,
+    "removedAt": "2026-12-14T20:47:01.262Z"
   },
   {
     "id": "otodom-68583340",
@@ -11065,11 +11134,12 @@
         "pricePerM2": 12435.23
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "2026-10-30T14:08:40.000Z",
     "lastSeenAt": "2026-12-07T15:00:43.736Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJrejM1b3JwYXM4djMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4RIJf_HivLELMMcpDAFIrnG7cF7JYIhvIHztHkSf2ZE/image;s=655x491;q=80",
-    "isDirectOwner": true
+    "isDirectOwner": true,
+    "removedAt": "2026-12-14T20:47:01.262Z"
   },
   {
     "id": "adresowo-4275674",

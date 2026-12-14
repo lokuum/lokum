@@ -1,12 +1,12 @@
 {
-  "totalHouses": 39545,
-  "totalPlots": 62663,
+  "totalHouses": 39510,
+  "totalPlots": 62759,
   "totalHabitats": 3585,
-  "totalPriceDrops": 13714,
-  "avgHousePricePerM2": 7055,
+  "totalPriceDrops": 13792,
+  "avgHousePricePerM2": 7053,
   "avgPlotPricePerM2": 246,
-  "avgHabitatPricePerM2": 1954,
-  "lastUpdated": "2026-12-13T19:47:02.032Z",
+  "avgHabitatPricePerM2": 1944,
+  "lastUpdated": "2026-12-14T21:21:26.343Z",
   "topPriceDrops": [
     {
       "id": "otodom-68295635",
@@ -43,7 +43,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-08-09T08:29:59.000Z",
-      "lastSeenAt": "2026-12-13T19:46:58.717Z",
+      "lastSeenAt": "2026-12-14T21:21:20.665Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNmNHlxbmQyM3ltZjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.AKNkM98v_BWAmtu4G0wKwjzutm7waFrSwS-UnPCTjEY/image;s=655x491;q=80",
       "isDirectOwner": true,
       "previousPrice": 4099000
@@ -83,7 +83,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-25T09:12:42.823Z",
-      "lastSeenAt": "2026-12-13T19:03:53.724Z",
+      "lastSeenAt": "2026-12-14T20:37:29.618Z",
       "imageUrl": "https://s2.adresowa.pl/oi/71/5e/41e5d8_81dc_cover@2x-dzialka-budowlana-lodzki-wschodni-nowe-skoszewy.webp",
       "isDirectOwner": true,
       "previousPrice": 24120065
@@ -123,7 +123,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-23T09:16:41.632Z",
-      "lastSeenAt": "2026-12-13T19:42:46.057Z",
+      "lastSeenAt": "2026-12-14T21:17:09.969Z",
       "imageUrl": "https://s2.adresowa.pl/oi/2d/75/40beb4_d441_cover@2x-dzialka-rolna-kepinski-czermin.webp",
       "isDirectOwner": true,
       "previousPrice": 250000
@@ -163,7 +163,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:29:27.806Z",
-      "lastSeenAt": "2026-12-13T19:46:58.717Z",
+      "lastSeenAt": "2026-12-14T21:21:20.665Z",
       "imageUrl": "https://s2.adresowa.pl/oi/49/39/131bef_4970_cover@2x-dzialka-inwestycyjna-kolobrzeski-sarbia.webp",
       "isDirectOwner": true,
       "previousPrice": 1450000
@@ -203,7 +203,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-06-12T18:09:15.000Z",
-      "lastSeenAt": "2026-12-13T19:19:21.315Z",
+      "lastSeenAt": "2026-12-14T20:53:29.081Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Im94eTZva2JhOGNkdjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.2B-K1R4Ifb9K7YlSmcuMBtGA0LYwm7UAx8nq3CZqRu8/image;s=655x491;q=80",
       "isDirectOwner": false,
       "previousPrice": 88836
@@ -328,7 +328,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:07:54.511Z",
-      "lastSeenAt": "2026-12-13T18:47:50.930Z",
+      "lastSeenAt": "2026-12-14T20:21:20.552Z",
       "imageUrl": "https://s2.adresowa.pl/oi/28/7a/3e9d44_8dc9_cover@2x-dzialka-budowlana-karkonoski-radomierz.webp",
       "isDirectOwner": true,
       "previousPrice": 4521000
@@ -451,83 +451,44 @@
       "previousPrice": 18950000
     },
     {
-      "id": "otodom-9000062383",
+      "id": "otodom-9000062405",
       "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-pod-hale-biura-magazyny-ID4CtHi",
+      "sourceId": "9000062405",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-z-prawomocnym-pnb-rozpoczeta-budowa-122-mieszkania-ID4EdTh",
       "propertyType": "plot",
-      "title": "Działka pod halę / biura/ magazyny",
-      "voivodeship": "podlaskie",
-      "county": "białostocki",
-      "city": "Białystok",
-      "street": "ul. Zabłudowska",
+      "title": "Działka z prawomocnym PnB | Rozpoczęta budowa | 122 mieszkania",
+      "voivodeship": "slaskie",
+      "county": "bielski",
+      "city": "Bielsko-Biała",
+      "street": "spółdzielców 60",
       "coordinates": {
-        "lat": 53.13910793046372,
-        "lng": 23.176228677383282
-      },
-      "isNearBorder": true,
-      "areaM2": 5110,
-      "currentPrice": 79000,
-      "currentPricePerM2": 31.6,
-      "initialPrice": 2295000,
-      "priceChangeAmount": -2216000,
-      "priceChangePercent": -96.6,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 2295000,
-          "pricePerM2": 449.12
-        },
-        {
-          "date": "2026-12-07",
-          "price": 79000,
-          "pricePerM2": 31.6
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:10:48.488Z",
-      "isDirectOwner": true,
-      "previousPrice": 350000
-    },
-    {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/grunt-inwestycyjny-w-boryszewie-68-lokali-z-pozwoleniem-na-budowe-ID4E3PD",
-      "propertyType": "plot",
-      "title": "Grunt inwestycyjny w Boryszewie | 68 lokali z pozwoleniem na budowę",
-      "voivodeship": "mazowieckie",
-      "county": "warszawski zachodni",
-      "city": "Warszawa",
-      "coordinates": {
-        "lat": 52.2328700444263,
-        "lng": 21.01236446469821
+        "lat": 49.817152714264374,
+        "lng": 19.03566054755545
       },
       "isNearBorder": false,
-      "areaM2": 17707,
-      "currentPrice": 450000,
-      "currentPricePerM2": 21.43,
-      "initialPrice": 10624200,
-      "priceChangeAmount": -10174200,
-      "priceChangePercent": -95.8,
+      "areaM2": 4049,
+      "currentPrice": 330000,
+      "currentPricePerM2": 35.86,
+      "initialPrice": 9900000,
+      "priceChangeAmount": -9570000,
+      "priceChangePercent": -96.7,
       "priceHistory": [
         {
           "date": "1999-03-01",
-          "price": 10624200,
-          "pricePerM2": 600
+          "price": 9900000,
+          "pricePerM2": 2445.05
         },
         {
-          "date": "2026-12-07",
-          "price": 450000,
-          "pricePerM2": 21.43
+          "date": "2026-12-14",
+          "price": 330000,
+          "pricePerM2": 35.86
         }
       ],
       "status": "price_increase",
       "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:00:43.530Z",
+      "lastSeenAt": "2026-12-14T21:05:28.904Z",
       "isDirectOwner": false,
-      "previousPrice": 175000
+      "previousPrice": 95000
     },
     {
       "id": "otodom-9000062393",
@@ -608,45 +569,6 @@
       "previousPrice": 89900
     },
     {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-na-sprzedaz-krakow-ID4EjzK",
-      "propertyType": "plot",
-      "title": "Działka na sprzedaż, Kraków",
-      "voivodeship": "malopolskie",
-      "county": "krakowski",
-      "city": "Kraków",
-      "coordinates": {
-        "lat": 50.061974872514384,
-        "lng": 19.944884127647054
-      },
-      "isNearBorder": false,
-      "areaM2": 5030,
-      "currentPrice": 299000,
-      "currentPricePerM2": 33.45,
-      "initialPrice": 5533000,
-      "priceChangeAmount": -5234000,
-      "priceChangePercent": -94.6,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 5533000,
-          "pricePerM2": 1100
-        },
-        {
-          "date": "2026-12-07",
-          "price": 299000,
-          "pricePerM2": 33.45
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T14:55:55.952Z",
-      "isDirectOwner": false,
-      "previousPrice": 575000
-    },
-    {
       "id": "otodom-9000062402",
       "source": "otodom",
       "sourceId": "9000062402",
@@ -722,7 +644,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-09T12:03:03.205Z",
-      "lastSeenAt": "2026-12-13T19:42:46.057Z",
+      "lastSeenAt": "2026-12-14T21:17:09.969Z",
       "imageUrl": "https://s2.adresowa.pl/oi/4c/4f/418624_cadd_cover@2x-dzialka-budowlana-ostrowski-przygodzice.webp",
       "isDirectOwner": true,
       "previousPrice": 1200000
@@ -766,45 +688,6 @@
       "lastSeenAt": "2026-12-13T19:31:18.008Z",
       "isDirectOwner": true,
       "previousPrice": 649000
-    },
-    {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/nowa-nizsza-cena-linia-brzegowa-na-szlaku-wielkich-jezior-ID4DDNB",
-      "propertyType": "plot",
-      "title": "NOWA NIŻSZA CENA - LINIA BRZEGOWA NA SZLAKU WIELKICH JEZIOR",
-      "voivodeship": "warminsko-mazurskie",
-      "county": "giżycki",
-      "city": "Szymonka",
-      "coordinates": {
-        "lat": 54.04326449688966,
-        "lng": 21.755821820682804
-      },
-      "isNearBorder": false,
-      "areaM2": 2639,
-      "currentPrice": 80000,
-      "currentPricePerM2": 26.66,
-      "initialPrice": 1169000,
-      "priceChangeAmount": -1089000,
-      "priceChangePercent": -93.2,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 1169000,
-          "pricePerM2": 442.97
-        },
-        {
-          "date": "2026-12-07",
-          "price": 80000,
-          "pricePerM2": 26.66
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:26:04.334Z",
-      "isDirectOwner": false,
-      "previousPrice": 2999000
     },
     {
       "id": "otodom-68528284",
@@ -921,7 +804,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-29T11:16:49.078Z",
-      "lastSeenAt": "2026-12-13T19:38:28.255Z",
+      "lastSeenAt": "2026-12-14T21:12:44.016Z",
       "imageUrl": "https://s2.adresowa.pl/oi/57/79/413d3c_852e_cover@2x-dzialka-budowlana-szczycienski-stare-czajki.webp",
       "isDirectOwner": true,
       "previousPrice": 80000
@@ -1010,50 +893,11 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-17T22:17:41.977Z",
-      "lastSeenAt": "2026-12-13T19:23:00.865Z",
+      "lastSeenAt": "2026-12-14T20:56:59.383Z",
       "imageUrl": "https://s2.adresowa.pl/oi/4c/4e/1b2410_f146_cover@2x-dzialka-budowlana-bielski-augustowo.webp",
       "isDirectOwner": true,
       "county": "bielski",
       "previousPrice": 74560
-    },
-    {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowe-siedlisko-4-ha-prywatnego-swiata-galezinowo-k-ustki-ID4C4O9",
-      "propertyType": "habitat",
-      "title": "Wyjątkowe siedlisko | 4 ha prywatnego świata | Gałęzinowo k. Ustki",
-      "voivodeship": "pomorskie",
-      "county": "słupski",
-      "city": "Gałęzinowo",
-      "coordinates": {
-        "lat": 54.47124993019518,
-        "lng": 17.034553969255448
-      },
-      "isNearBorder": false,
-      "areaM2": 594.1,
-      "currentPrice": 350000,
-      "currentPricePerM2": 2393.16,
-      "initialPrice": 3550000,
-      "priceChangeAmount": -3200000,
-      "priceChangePercent": -90.1,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 3550000,
-          "pricePerM2": 5975.43
-        },
-        {
-          "date": "2026-12-07",
-          "price": 350000,
-          "pricePerM2": 2393.16
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:15:03.378Z",
-      "isDirectOwner": false,
-      "previousPrice": 3550000
     },
     {
       "id": "adresowo-4335574",
@@ -1091,7 +935,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-05T11:48:15.352Z",
-      "lastSeenAt": "2026-12-13T18:47:50.930Z",
+      "lastSeenAt": "2026-12-14T20:21:20.552Z",
       "imageUrl": "https://s2.adresowa.pl/oi/7c/20/4227d6_c4d4_cover@2x-dzialka-rod-dzierzoniowski-bielawa.webp",
       "isDirectOwner": true,
       "previousPrice": 75000
@@ -1131,7 +975,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-17T22:12:15.011Z",
-      "lastSeenAt": "2026-12-13T18:56:12.185Z",
+      "lastSeenAt": "2026-12-14T20:29:38.232Z",
       "imageUrl": "https://s2.adresowa.pl/oi/12/7c/3d9d3a_6795_cover@2x-dzialka-rolno-budowlana-chelmski-aleksandria-krzywowolska.webp",
       "isDirectOwner": true,
       "county": "chelmski",
@@ -1172,7 +1016,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:26:37.927Z",
-      "lastSeenAt": "2026-12-13T19:03:53.627Z",
+      "lastSeenAt": "2026-12-14T20:37:29.526Z",
       "imageUrl": "https://s2.adresowa.pl/oi/51/29/317c6c_ceb8_cover@2x-dom-sieradzki-inczew.webp",
       "isDirectOwner": true,
       "previousPrice": 1900000
@@ -1212,7 +1056,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:30:17.307Z",
-      "lastSeenAt": "2026-12-13T19:03:53.724Z",
+      "lastSeenAt": "2026-12-14T20:37:29.618Z",
       "imageUrl": "https://s2.adresowa.pl/oi/44/75/1fb042_4424_cover@2x-dzialka-budowlana-wielunski-emanuelina.webp",
       "isDirectOwner": true,
       "previousPrice": 999000
@@ -1252,7 +1096,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-09T07:51:37.000Z",
-      "lastSeenAt": "2026-12-13T19:23:00.951Z",
+      "lastSeenAt": "2026-12-14T20:56:59.460Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhrZXhiOTJnZGFtbzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aZgFAInh0YeFnbFOs6dU4yAcB4bXUArxEDjCwq14F1A/image;s=655x491;q=80",
       "isDirectOwner": false,
       "previousPrice": 10500000
@@ -1293,7 +1137,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-28T13:50:36.000Z",
-      "lastSeenAt": "2026-12-13T19:34:25.511Z",
+      "lastSeenAt": "2026-12-14T21:08:38.385Z",
       "isDirectOwner": false,
       "previousPrice": 9800000
     },
@@ -1332,7 +1176,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:28:57.814Z",
-      "lastSeenAt": "2026-12-13T19:46:58.717Z",
+      "lastSeenAt": "2026-12-14T21:21:20.665Z",
       "imageUrl": "https://s2.adresowa.pl/oi/39/29/3b8ff4_2bd1_cover@2x-dzialka-rolna-bialogardzki-redlino.webp",
       "isDirectOwner": true,
       "previousPrice": 300000
@@ -1378,6 +1222,45 @@
       "previousPrice": 275600
     },
     {
+      "id": "otodom-9000062405",
+      "source": "otodom",
+      "sourceId": "9000062405",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-rolna-laka-doplaty-srodowiskowe-29ha-ID4DbLu",
+      "propertyType": "plot",
+      "title": "Działka rolna- łąka- dopłaty środowiskowe 29ha",
+      "voivodeship": "lubelskie",
+      "county": "łukowski",
+      "city": "Radoryż Smolany",
+      "coordinates": {
+        "lat": 51.9237842239308,
+        "lng": 22.384496498167476
+      },
+      "isNearBorder": false,
+      "areaM2": 291500,
+      "currentPrice": 150000,
+      "currentPricePerM2": 68.49,
+      "initialPrice": 1449000,
+      "priceChangeAmount": -1299000,
+      "priceChangePercent": -89.6,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 1449000,
+          "pricePerM2": 4.97
+        },
+        {
+          "date": "2026-12-14",
+          "price": 150000,
+          "pricePerM2": 68.49
+        }
+      ],
+      "status": "price_increase",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-14T20:29:38.232Z",
+      "isDirectOwner": true,
+      "previousPrice": 79000
+    },
+    {
       "id": "otodom-68612014",
       "source": "otodom",
       "sourceId": "68612014",
@@ -1412,7 +1295,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-07T20:53:01.000Z",
-      "lastSeenAt": "2026-12-13T19:42:46.057Z",
+      "lastSeenAt": "2026-12-14T21:17:09.969Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVkMHR6Y2h2emNrZDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KOAir8rUd6OvQzh9apWQ1nPMymt9p_8kc5knKmI6yOU/image;s=655x491;q=80",
       "isDirectOwner": true,
       "previousPrice": 1631108
@@ -1458,45 +1341,6 @@
       "previousPrice": 240000
     },
     {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-dom-stodola-bud-gosp-pole-ID4Egki",
-      "propertyType": "habitat",
-      "title": "Gospodarstwo Rolne, Dom, Stodoła, Bud.Gosp., Pole",
-      "voivodeship": "lubelskie",
-      "county": "lubelski",
-      "city": "Panieńszczyzna",
-      "coordinates": {
-        "lat": 51.30914713575128,
-        "lng": 22.442750382108752
-      },
-      "isNearBorder": false,
-      "areaM2": 120,
-      "currentPrice": 330000,
-      "currentPricePerM2": 1.04,
-      "initialPrice": 3000000,
-      "priceChangeAmount": -2670000,
-      "priceChangePercent": -89,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 3000000,
-          "pricePerM2": 25000
-        },
-        {
-          "date": "2026-12-07",
-          "price": 330000,
-          "pricePerM2": 1.04
-        }
-      ],
-      "status": "price_increase",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T14:43:59.595Z",
-      "isDirectOwner": false,
-      "previousPrice": 269000
-    },
-    {
       "id": "otodom-68582046",
       "source": "otodom",
       "sourceId": "68582046",
@@ -1532,7 +1376,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-30T11:22:10.000Z",
-      "lastSeenAt": "2026-12-13T19:13:12.941Z",
+      "lastSeenAt": "2026-12-14T20:47:01.082Z",
       "isDirectOwner": true,
       "previousPrice": 2000000
     },
@@ -1576,44 +1420,43 @@
       "previousPrice": 1091700
     },
     {
-      "id": "otodom-9000062383",
+      "id": "otodom-9000062405",
       "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/osow-dzialka-budowlana-z-mediami-i-planem-miejscowym-ID4EjyP",
-      "propertyType": "plot",
-      "title": "Osów działka budowlana z mediami i Planem Miejscowym",
-      "voivodeship": "zachodniopomorskie",
-      "county": "policki",
-      "city": "Szczecin",
-      "street": "ul. Zaczarowana",
+      "sourceId": "9000062405",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/ekskluzywna-willa-z-basenem-i-winda-w-centrum-ID4qnKX",
+      "propertyType": "house",
+      "title": "Ekskluzywna willa z basenem i windą w Centrum",
+      "voivodeship": "kujawsko-pomorskie",
+      "county": "bydgoski",
+      "city": "Bydgoszcz",
       "coordinates": {
-        "lat": 53.43575111070883,
-        "lng": 14.552962355779128
+        "lat": 53.12239361275361,
+        "lng": 18.015321608100244
       },
-      "isNearBorder": true,
-      "areaM2": 1079,
-      "currentPrice": 144900,
-      "currentPricePerM2": 127.67,
-      "initialPrice": 1240000,
-      "priceChangeAmount": -1095100,
-      "priceChangePercent": -88.3,
+      "isNearBorder": false,
+      "areaM2": 550,
+      "currentPrice": 1050000,
+      "currentPricePerM2": 9210.53,
+      "initialPrice": 9400000,
+      "priceChangeAmount": -8350000,
+      "priceChangePercent": -88.8,
       "priceHistory": [
         {
           "date": "1999-03-01",
-          "price": 1240000,
-          "pricePerM2": 1149.21
+          "price": 9400000,
+          "pricePerM2": 17090.91
         },
         {
-          "date": "2026-12-07",
-          "price": 144900,
-          "pricePerM2": 127.67
+          "date": "2026-12-14",
+          "price": 1050000,
+          "pricePerM2": 9210.53
         }
       ],
       "status": "price_increase",
       "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:34:30.333Z",
+      "lastSeenAt": "2026-12-14T20:25:24.226Z",
       "isDirectOwner": false,
-      "previousPrice": 136000
+      "previousPrice": 915000
     },
     {
       "id": "otodom-9000062399",
@@ -1691,7 +1534,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:35:34.243Z",
-      "lastSeenAt": "2026-12-13T19:08:18.841Z",
+      "lastSeenAt": "2026-12-14T20:41:57.613Z",
       "imageUrl": "https://s2.adresowa.pl/oi/39/6d/3f92ae_acb4_cover@2x-dzialka-suski-zawoja.webp",
       "isDirectOwner": true,
       "previousPrice": 1497060
@@ -1771,7 +1614,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:08:26.289Z",
-      "lastSeenAt": "2026-12-13T18:47:50.930Z",
+      "lastSeenAt": "2026-12-14T20:21:20.552Z",
       "imageUrl": "https://s2.adresowa.pl/oi/78/35/2fd1be_d9ae_cover@2x-dzialka-budowlana-wroclawski-swieta-katarzyna.webp",
       "isDirectOwner": true,
       "previousPrice": 5000000
@@ -1817,86 +1660,6 @@
       "previousPrice": 569000
     },
     {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-z-4-niezaleznymi-lokalami-na-dzialce-2135-m2-kup-dobrzen-wielki-ID4Ejzg",
-      "propertyType": "house",
-      "title": "Dom z 4 niezależnymi lokalami na działce 2135 m2 | Kup, Dobrzeń Wielki",
-      "voivodeship": "opolskie",
-      "county": "opolski",
-      "city": "Kup",
-      "street": "Szpitalna",
-      "coordinates": {
-        "lat": 51.15299815467768,
-        "lng": 21.962900271600002
-      },
-      "isNearBorder": false,
-      "areaM2": 190,
-      "currentPrice": 199000,
-      "currentPricePerM2": 805.67,
-      "initialPrice": 1500000,
-      "priceChangeAmount": -1301000,
-      "priceChangePercent": -86.7,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 1500000,
-          "pricePerM2": 7894.74
-        },
-        {
-          "date": "2026-12-07",
-          "price": 199000,
-          "pricePerM2": 805.67
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:03:03.676Z",
-      "isDirectOwner": false,
-      "previousPrice": 1550000
-    },
-    {
-      "id": "otodom-9000062383",
-      "source": "otodom",
-      "sourceId": "9000062383",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/obiekt-miedzyzdroje-200m-od-plazy-ID4EjBH",
-      "propertyType": "house",
-      "title": "Obiekt Międzyzdroje 200m od plaży",
-      "voivodeship": "zachodniopomorskie",
-      "county": "kamieński",
-      "city": "Międzyzdroje",
-      "street": "ul. Pomorska",
-      "coordinates": {
-        "lat": 53.923750678237134,
-        "lng": 14.447291130637142
-      },
-      "isNearBorder": true,
-      "areaM2": 1030,
-      "currentPrice": 1450000,
-      "currentPricePerM2": 4507.02,
-      "initialPrice": 10870000,
-      "priceChangeAmount": -9420000,
-      "priceChangePercent": -86.7,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 10870000,
-          "pricePerM2": 10553.4
-        },
-        {
-          "date": "2026-12-07",
-          "price": 1450000,
-          "pricePerM2": 4507.02
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-07T15:34:30.235Z",
-      "isDirectOwner": false,
-      "previousPrice": 1690000
-    },
-    {
       "id": "adresowo-4106570",
       "source": "adresowo",
       "sourceId": "4106570",
@@ -1931,7 +1694,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:28:47.881Z",
-      "lastSeenAt": "2026-12-13T19:46:58.717Z",
+      "lastSeenAt": "2026-12-14T21:21:20.665Z",
       "imageUrl": "https://s2.adresowa.pl/oi/6e/6f/3ea94a_7956_cover@2x-dzialka-rolna-gryficki-wytok.webp",
       "isDirectOwner": true,
       "previousPrice": 299900
@@ -2013,6 +1776,246 @@
       "lastSeenAt": "2026-12-10T19:23:11.795Z",
       "isDirectOwner": false,
       "previousPrice": 320000
+    },
+    {
+      "id": "otodom-9000062399",
+      "source": "otodom",
+      "sourceId": "9000062399",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-z-wielkim-ogrodem-ID4CJJC",
+      "propertyType": "house",
+      "title": "DOM Z WIELKIM OGRODEM",
+      "voivodeship": "podlaskie",
+      "county": "suwalski",
+      "city": "Słupie",
+      "coordinates": {
+        "lat": 54.09141359919616,
+        "lng": 22.655947427723692
+      },
+      "isNearBorder": true,
+      "areaM2": 305.3,
+      "currentPrice": 179000,
+      "currentPricePerM2": 2557.14,
+      "initialPrice": 1299000,
+      "priceChangeAmount": -1120000,
+      "priceChangePercent": -86.2,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 1299000,
+          "pricePerM2": 4254.83
+        },
+        {
+          "date": "2026-12-12",
+          "price": 179000,
+          "pricePerM2": 2557.14
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-12T19:48:57.431Z",
+      "isDirectOwner": false,
+      "previousPrice": 299000
+    },
+    {
+      "id": "otodom-9000062399",
+      "source": "otodom",
+      "sourceId": "9000062399",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialki-z-warunkami-zabudowy-z-bezposrednim-dostepem-do-jeziora-ID4Eo50",
+      "propertyType": "plot",
+      "title": "Działki z warunkami zabudowy z bezpośrednim dostępem do jeziora",
+      "voivodeship": "kujawsko-pomorskie",
+      "county": "lipnowski",
+      "city": "Łąkie",
+      "street": "ul. Główna",
+      "coordinates": {
+        "lat": 52.847102303514596,
+        "lng": 19.18543437956404
+      },
+      "isNearBorder": false,
+      "areaM2": 3023,
+      "currentPrice": 29500,
+      "currentPricePerM2": 95.78,
+      "initialPrice": 212000,
+      "priceChangeAmount": -182500,
+      "priceChangePercent": -86.1,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 212000,
+          "pricePerM2": 70.13
+        },
+        {
+          "date": "2026-12-12",
+          "price": 29500,
+          "pricePerM2": 95.78
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-12T19:18:32.256Z",
+      "isDirectOwner": true,
+      "previousPrice": 60000
+    },
+    {
+      "id": "otodom-9000062386",
+      "source": "otodom",
+      "sourceId": "9000062386",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-nad-jeziorem-garbicz-wlasna-linia-brzegowa-prywatny-pomost-ID4DexM",
+      "propertyType": "house",
+      "title": "DOM NAD JEZIOREM GARBICZ | WŁASNA LINIA BRZEGOWA | PRYWATNY POMOST",
+      "voivodeship": "lubuskie",
+      "county": "sulęciński",
+      "city": "Góry",
+      "coordinates": {
+        "lat": 52.44670220360005,
+        "lng": 15.114917270931649
+      },
+      "isNearBorder": true,
+      "areaM2": 350,
+      "currentPrice": 390000,
+      "currentPricePerM2": 7800,
+      "initialPrice": 2750000,
+      "priceChangeAmount": -2360000,
+      "priceChangePercent": -85.8,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 2750000,
+          "pricePerM2": 7857.14
+        },
+        {
+          "date": "2026-12-08",
+          "price": 390000,
+          "pricePerM2": 7800
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-08T15:21:27.092Z",
+      "isDirectOwner": false,
+      "previousPrice": 659000
+    },
+    {
+      "id": "adresowo-1597477",
+      "source": "adresowo",
+      "sourceId": "1597477",
+      "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-przystajn-kaminsko-5-346-m2-y7h6t3",
+      "propertyType": "plot",
+      "title": "Działka — Kamińsko",
+      "voivodeship": "slaskie",
+      "county": "klobucki",
+      "city": "Kamińsko",
+      "coordinates": {
+        "lat": 50.90879271600047,
+        "lng": 18.940575025518086
+      },
+      "isNearBorder": false,
+      "areaM2": 5346,
+      "currentPrice": 50000,
+      "currentPricePerM2": 9.35,
+      "initialPrice": 350000,
+      "priceChangeAmount": -300000,
+      "priceChangePercent": -85.7,
+      "priceHistory": [
+        {
+          "date": "2026-09-24",
+          "price": 350000,
+          "pricePerM2": 65.47
+        },
+        {
+          "date": "2026-10-25",
+          "price": 50000,
+          "pricePerM2": 9.35
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "2026-09-24T21:08:07.884Z",
+      "lastSeenAt": "2026-12-14T21:05:28.904Z",
+      "imageUrl": "https://s2.adresowa.pl/oi/78/35/186025_e16b_cover@2x-dzialka-rolna-klobucki-kaminsko.webp",
+      "isDirectOwner": true,
+      "previousPrice": 350000
+    },
+    {
+      "id": "adresowo-4109640",
+      "source": "adresowo",
+      "sourceId": "4109640",
+      "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-warka-ul-krotka-f8q2d1",
+      "propertyType": "plot",
+      "title": "Działka — Warka, ul. Krótka",
+      "voivodeship": "mazowieckie",
+      "county": "grojecki",
+      "city": "Warka",
+      "street": "ul. Krótka",
+      "coordinates": {
+        "lat": 51.77838353209955,
+        "lng": 21.203019678065004
+      },
+      "isNearBorder": false,
+      "areaM2": 5700,
+      "currentPrice": 288960,
+      "currentPricePerM2": 320,
+      "initialPrice": 1995000,
+      "priceChangeAmount": -1706040,
+      "priceChangePercent": -85.5,
+      "priceHistory": [
+        {
+          "date": "2026-09-24",
+          "price": 1995000,
+          "pricePerM2": 350
+        },
+        {
+          "date": "2026-10-11",
+          "price": 288960,
+          "pricePerM2": 320
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "2026-09-24T20:42:54.592Z",
+      "lastSeenAt": "2026-12-14T20:47:01.082Z",
+      "imageUrl": "https://s2.adresowa.pl/oi/52/19/3eb548_e2eb_cover@2x-dzialka-budowlana-grojecki-warka.webp",
+      "isDirectOwner": true,
+      "previousPrice": 1995000
+    },
+    {
+      "id": "otodom-67981768",
+      "source": "otodom",
+      "sourceId": "67981768",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/gdynia-dabrowa-dzialka-budowlana-mpzp-ID4Bfa8",
+      "propertyType": "plot",
+      "title": "Gdynia Dąbrowa | Działka Budowlana| Mpzp",
+      "voivodeship": "pomorskie",
+      "county": "gdański",
+      "city": "Gdynia",
+      "street": "Kolonia",
+      "coordinates": {
+        "lat": 54.52416543419075,
+        "lng": 18.53027262156837
+      },
+      "isNearBorder": false,
+      "areaM2": 7473,
+      "currentPrice": 769000,
+      "currentPricePerM2": 709.41,
+      "initialPrice": 5230000,
+      "priceChangeAmount": -4461000,
+      "priceChangePercent": -85.3,
+      "priceHistory": [
+        {
+          "date": "2026-09-04",
+          "price": 5230000,
+          "pricePerM2": 699.85
+        },
+        {
+          "date": "2026-11-16",
+          "price": 769000,
+          "pricePerM2": 709.41
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "2026-09-04T11:32:45.000Z",
+      "lastSeenAt": "2026-12-14T21:01:08.524Z",
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjB1Z3JiMzl1MGw1aDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.U_XdDvaE6BW_EJKoFrJq_7kHe7P8RpuBueJXSzf5Pa4/image;s=655x491;q=80",
+      "isDirectOwner": false,
+      "previousPrice": 5230000
     }
   ]
 }
