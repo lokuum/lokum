@@ -29,7 +29,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:38.629Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/77/12/40dea4_2f23_cover@2x-dom-koscierski-glodowo.webp",
     "isDirectOwner": true
   },
@@ -49,11 +49,11 @@
     },
     "isNearBorder": false,
     "areaM2": 100,
-    "currentPrice": 699000,
-    "currentPricePerM2": 6990,
+    "currentPrice": 799000,
+    "currentPricePerM2": 7990,
     "initialPrice": 799000,
-    "priceChangeAmount": -100000,
-    "priceChangePercent": -12.5,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
     "priceHistory": [
       {
         "date": "2026-09-24",
@@ -64,14 +64,19 @@
         "date": "2026-11-05",
         "price": 699000,
         "pricePerM2": 6990
+      },
+      {
+        "date": "2026-12-16",
+        "price": 799000,
+        "pricePerM2": 7990
       }
     ],
-    "status": "price_drop",
+    "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:58:40.856Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/39/40a93c_8e30_cover@2x-dom-slupski-strzelinko.webp",
     "isDirectOwner": true,
-    "previousPrice": 799000
+    "previousPrice": 699000
   },
   {
     "id": "adresowo-4213316",
@@ -103,7 +108,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:40.856Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2b/59/404a44_ef1d_cover@2x-dom-chojnicki-glowczewice.webp",
     "isDirectOwner": true
   },
@@ -138,7 +143,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:40.856Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4a/56/406f96_c0ea_cover@2x-dom-wejherowski-strzepcz.webp",
     "isDirectOwner": true
   },
@@ -177,7 +182,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:58:40.856Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/47/2b/4063b2_e4ef_cover@2x-dom-nowodworski-kepiny-male.webp",
     "isDirectOwner": true,
     "previousPrice": 550000
@@ -212,7 +217,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:42.590Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/15/60/402476_7761_cover@2x-dom-kartuski-lezno.webp",
     "isDirectOwner": true
   },
@@ -251,7 +256,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:58:42.590Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/65/6d/3fd5b0_339b_cover@2x-dom-malborski-nidowo.webp",
     "isDirectOwner": true,
     "previousPrice": 695000
@@ -292,7 +297,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:58:42.590Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/6d/3fc766_e508_cover@2x-dom-wejherowski-niepoczolowice.webp",
     "isDirectOwner": true,
     "previousPrice": 1299000
@@ -327,7 +332,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:44.350Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4b/68/3f87a2_e692_cover@2x-dom-starogardzki-sumin.webp",
     "isDirectOwner": true
   },
@@ -362,7 +367,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:44.350Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/38/3f7864_784b_cover@2x-dom-starogardzki-skarszewy.webp",
     "isDirectOwner": true
   },
@@ -397,7 +402,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:48.622Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/69/3e1dd0_76d0_cover@2x-dom-nowodworski-ostaszewo.webp",
     "isDirectOwner": true
   },
@@ -437,7 +442,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:58:50.682Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/21/3d4162_479c_cover@2x-dom-gdanski-suchy-dab.webp",
     "isDirectOwner": true,
     "previousPrice": 840000
@@ -472,7 +477,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:50.682Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/58/3d1540_3c43_cover@2x-dom-koscierski-sobacz.webp",
     "isDirectOwner": true
   },
@@ -506,7 +511,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:53.345Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/73/3cb8f2_6995_cover@2x-dom-gdanski-bielkowko.webp",
     "isDirectOwner": true
   },
@@ -540,7 +545,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:53.345Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/16/16/3c5f08_d405_cover@2x-dom-kartuski-lysniewo-sierakowickie.webp",
     "isDirectOwner": true
   },
@@ -575,7 +580,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:55.038Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/48/29/2b2918_a0df_cover@2x-dom-slupski-debnica-kaszubska.webp",
     "isDirectOwner": true
   },
@@ -609,7 +614,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:56.907Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/5b/3532da_7c13_cover@2x-dom-kwidzynski-obrzynowo.webp",
     "isDirectOwner": true
   },
@@ -643,7 +648,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:56.907Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/11/326b1a_2b2e_cover@2x-dom-tczewski-mala-slonca.webp",
     "isDirectOwner": true
   },
@@ -682,7 +687,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:58:56.907Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/2f/31b88c_571d_cover@2x-dom-slupski-dalimierz-przewlocki.webp",
     "isDirectOwner": true,
     "previousPrice": 4200000
@@ -717,7 +722,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:59.595Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4f/4d/2c0d7e_66f7_cover@2x-dom-slupski-barcino.webp",
     "isDirectOwner": true
   },
@@ -751,7 +756,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:59.595Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/59/70/287da8_ed0e_cover@2x-dom-gdanski-trzcinisko.webp",
     "isDirectOwner": true
   },
@@ -785,7 +790,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:58:59.595Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/3c/1394d3_8b73_cover@2x-dom-nowodworski-tujsk.webp",
     "isDirectOwner": true
   },
@@ -819,7 +824,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:23.017Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/54/40936e_acb5_cover@2x-dzialka-siedliskowa-starogardzki-ocypel.webp",
     "isDirectOwner": true
   },
@@ -853,7 +858,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:24.919Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/78/40cdec_b04c_cover@2x-dzialka-rolno-budowlana-leborski-karlikowo-leborskie.webp",
     "isDirectOwner": true
   },
@@ -892,7 +897,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:26.444Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/70/64/409d04_8d36_cover@2x-dzialka-rolna-gdanski-suchy-dab.webp",
     "isDirectOwner": true,
     "previousPrice": 2500000
@@ -927,7 +932,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:28.566Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/46/43/406d3a_ed91_cover@2x-dzialka-siedliskowa-chojnicki-nowe-prusy.webp",
     "isDirectOwner": true
   },
@@ -962,7 +967,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:28.566Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/70/3f96fa_9fc0_cover@2x-dzialka-siedliskowa-kartuski-brodnica-gorna.webp",
     "isDirectOwner": true
   },
@@ -996,7 +1001,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:31.138Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/39/49/401968_c7e2_cover@2x-dzialka-siedliskowa-leborski-chocielewko.webp",
     "isDirectOwner": true
   },
@@ -1030,7 +1035,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:31.138Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/18/44/3fa5e0_b3c4_cover@2x-dzialka-siedliskowa-bytowski-kleszczyniec.webp",
     "isDirectOwner": true
   },
@@ -1065,7 +1070,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:33.605Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/3a/3e5ca8_f1e2_cover@2x-dzialka-siedliskowa-bytowski-parchowo.webp",
     "isDirectOwner": true
   },
@@ -1099,7 +1104,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:33.605Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/35/3e2cc8_7469_cover@2x-dzialka-siedliskowa-koscierski-liniewko-koscierskie.webp",
     "isDirectOwner": true
   },
@@ -1133,7 +1138,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:36.071Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5d/68/3d29e0_4a7c_cover@2x-dzialka-siedliskowa-wejherowski-chrzanowo.webp",
     "isDirectOwner": true
   },
@@ -1172,7 +1177,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/15/3f7680_c747_cover@2x-dzialka-siedliskowa-slupski-machowino.webp",
     "isDirectOwner": true,
     "previousPrice": 350000
@@ -1208,7 +1213,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/17/6e/3b102c_f3de_cover@2x-dzialka-siedliskowa-gdansk.webp",
     "isDirectOwner": true
   },
@@ -1268,7 +1273,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/56/3f6bec_cc19_cover@2x-dzialka-siedliskowa-pucki-polczyno.webp",
     "isDirectOwner": true,
     "previousPrice": 499000
@@ -1303,7 +1308,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/26/3af07c_bb22_cover@2x-dzialka-siedliskowa-nowodworski-stegienka.webp",
     "isDirectOwner": true
   },
@@ -1337,7 +1342,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/10/60/3f4b08_7240_cover@2x-dzialka-budowlana-starogardzki-kazub.webp",
     "isDirectOwner": true
   },
@@ -1371,7 +1376,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:40.178Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/71/7e/39f6c2_a835_cover@2x-dzialka-rolna-slupski-grapice.webp",
     "isDirectOwner": true
   },
@@ -1415,7 +1420,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:42.469Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/64/3ee542_f7d1_cover@2x-dzialka-bytowski-kleszczyniec.webp",
     "isDirectOwner": true,
     "previousPrice": 100000
@@ -1460,7 +1465,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:42.469Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/5d/36ebf6_f3a2_cover@2x-dzialka-siedliskowa-chojnicki-ciechocin.webp",
     "isDirectOwner": true,
     "previousPrice": 149000
@@ -1495,7 +1500,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:42.469Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/27/3ecfc6_5980_cover@2x-dzialka-siedliskowa-bytowski-kleszczyniec.webp",
     "isDirectOwner": true
   },
@@ -1529,7 +1534,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:42.469Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/59/3ec2d6_ed0d_cover@2x-dzialka-siedliskowa-chojnicki-rudziny.webp",
     "isDirectOwner": true
   },
@@ -1569,7 +1574,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:42.469Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/38/79/343102_4407_cover@2x-dzialka-inwestycyjna-gdansk.webp",
     "isDirectOwner": true,
     "previousPrice": 296225
@@ -1605,7 +1610,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:44.207Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3a/48/3e9894_3706_cover@2x-dzialka-siedliskowa-gdansk.webp",
     "isDirectOwner": true
   },
@@ -1639,7 +1644,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:44.207Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/59/281664_88e0_cover@2x-dzialka-siedliskowa-slupski-labiszewo.webp",
     "isDirectOwner": true
   },
@@ -1673,7 +1678,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:45.824Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/44/6b/3e25f0_e724_cover@2x-dzialka-siedliskowa-leborski-szczenurze.webp",
     "isDirectOwner": true
   },
@@ -1708,7 +1713,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:45.824Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/76/3e16ca_aa27_cover@2x-dzialka-siedliskowa-wejherowski-gniewino.webp",
     "isDirectOwner": true
   },
@@ -1748,7 +1753,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:45.824Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/13/62/3dfa1c_37c5_cover@2x-dzialka-rolna-slupski-smoldzino.webp",
     "isDirectOwner": true,
     "previousPrice": 650000
@@ -1788,7 +1793,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:47.621Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/44/58/3d61a8_819a_cover@2x-dzialka-inna-pucki-slawoszyno.webp",
     "isDirectOwner": true,
     "previousPrice": 300000
@@ -1823,7 +1828,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:49.255Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/5a/3d531a_337f_cover@2x-dzialka-budowlana-gdanski-klonowo-gorne.webp",
     "isDirectOwner": true
   },
@@ -1857,7 +1862,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:49.255Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6e/44/3d3858_f20c_cover@2x-dzialka-siedliskowa-sztumski-nowy-targ.webp",
     "isDirectOwner": true
   },
@@ -1892,7 +1897,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:49.255Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/14/3d207e_e74e_cover@2x-dzialka-rolna-gdanski-radunica.webp",
     "isDirectOwner": true
   },
@@ -1927,7 +1932,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:49.255Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/72/3d135a_82ae_cover@2x-dzialka-rolna-bytowski-otnoga.webp",
     "isDirectOwner": true
   },
@@ -1961,7 +1966,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:49.255Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/46/22/3d0cde_f279_cover@2x-dzialka-budowlana-koscierski-garczyn.webp",
     "isDirectOwner": true
   },
@@ -1995,7 +2000,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:51.568Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5d/6e/3c90aa_fac2_cover@2x-dzialka-rekreacyjna-kartuski-klodno.webp",
     "isDirectOwner": true
   },
@@ -2030,7 +2035,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:51.568Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3a/34/3c87be_4afd_cover@2x-dzialka-siedliskowa-gdansk.webp",
     "isDirectOwner": true
   },
@@ -2064,7 +2069,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:51.568Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/52/39/3c5be6_cc44_cover@2x-dzialka-siedliskowa-gdanski-krepiec.webp",
     "isDirectOwner": true
   },
@@ -2104,7 +2109,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:01:51.568Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/79/5f/3bed6c_ef8e_cover@2x-dzialka-siedliskowa-tczewski-tczewskie-laki.webp",
     "isDirectOwner": true,
     "previousPrice": 799000
@@ -2140,7 +2145,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/1b/3badbe_d559_cover@2x-dzialka-rolno-budowlana-wejherowski-bedargowo.webp",
     "isDirectOwner": true
   },
@@ -2174,7 +2179,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7f/31/3ba994_a06b_cover@2x-dzialka-siedliskowa-wejherowski-leczyce.webp",
     "isDirectOwner": true
   },
@@ -2208,7 +2213,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/21/3b9ed2_ed77_cover@2x-dzialka-siedliskowa-leborski-chocielewko.webp",
     "isDirectOwner": true
   },
@@ -2242,7 +2247,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/20/13/3b34d2_e1b7_cover@2x-dzialka-rolna-kartuski-zukowo.webp",
     "isDirectOwner": true
   },
@@ -2276,7 +2281,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/22/57/3b34ce_62f3_cover@2x-dzialka-budowlana-kartuski-zukowo.webp",
     "isDirectOwner": true
   },
@@ -2310,7 +2315,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4e/16/3b2b02_b2ef_cover@2x-dzialka-czluchowski-koldowo.webp",
     "isDirectOwner": true
   },
@@ -2344,7 +2349,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6e/36/3b23be_3306_cover@2x-dzialka-rolna-kartuski-gowidlino.webp",
     "isDirectOwner": true
   },
@@ -2378,7 +2383,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:53.576Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/29/27/3aee46_a0e3_cover@2x-dzialka-siedliskowa-kartuski-borzestowska-huta.webp",
     "isDirectOwner": true
   },
@@ -2412,7 +2417,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:55.896Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7a/26/3ae072_ae41_cover@2x-dzialka-rolna-sztumski-pietrzwald.webp",
     "isDirectOwner": true
   },
@@ -2446,7 +2451,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:55.896Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/57/13/3aad3c_d1a5_cover@2x-dzialka-siedliskowa-sztumski-grzepa.webp",
     "isDirectOwner": true
   },
@@ -2481,7 +2486,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:55.896Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/31/3a3bba_9e40_cover@2x-dzialka-siedliskowa-wejherowski-strzepcz.webp",
     "isDirectOwner": true
   },
@@ -2516,7 +2521,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:55.896Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2b/10/39c6d8_eb48_cover@2x-dzialka-siedliskowa-leborski-bukowina.webp",
     "isDirectOwner": true
   },
@@ -2550,7 +2555,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:57.598Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/79/395f3a_cbc4_cover@2x-dzialka-budowlana-tczewski-jelen.webp",
     "isDirectOwner": true
   },
@@ -2585,7 +2590,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:57.598Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/2c/38ab3a_4b05_cover@2x-dzialka-budowlana-gdanski-straszyn.webp",
     "isDirectOwner": true
   },
@@ -2619,7 +2624,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/65/6d/384c4e_acf0_cover@2x-dzialka-rolna-wejherowski-glazica.webp",
     "isDirectOwner": true
   },
@@ -2653,7 +2658,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/48/383d2c_8bb5_cover@2x-dzialka-siedliskowa-wejherowski-strzepcz.webp",
     "isDirectOwner": true
   },
@@ -2688,7 +2693,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2a/6d/381620_e09e_cover@2x-dzialka-siedliskowa-gdanski-olszanka.webp",
     "isDirectOwner": true
   },
@@ -2722,7 +2727,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/62/5a/37db12_40da_cover@2x-dzialka-siedliskowa-chojnicki-kesza.webp",
     "isDirectOwner": true
   },
@@ -2756,7 +2761,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3f/3c/37beb2_920a_cover@2x-dzialka-siedliskowa-bytowski-lubkowo.webp",
     "isDirectOwner": true
   },
@@ -2791,7 +2796,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/33/378ebc_fd48_cover@2x-dzialka-siedliskowa-koscierski-gostomko.webp",
     "isDirectOwner": true
   },
@@ -2826,7 +2831,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/1c/37800c_9d90_cover@2x-dzialka-siedliskowa-wejherowski-warzno.webp",
     "isDirectOwner": true
   },
@@ -2860,7 +2865,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/73/58/376266_ea2e_cover@2x-dzialka-budowlana-bytowski-soszyce.webp",
     "isDirectOwner": true
   },
@@ -2894,7 +2899,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:59.303Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/58/18/37421c_893a_cover@2x-dzialka-siedliskowa-czluchowski-pietrzykowo.webp",
     "isDirectOwner": true
   },
@@ -2928,7 +2933,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:01.960Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1f/24/372582_9f7f_cover@2x-dzialka-budowlana-leborski-wojciechowo.webp",
     "isDirectOwner": true
   },
@@ -2962,7 +2967,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:01.960Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/12/36ed72_86ea_cover@2x-dzialka-siedliskowa-gdanski-milowo.webp",
     "isDirectOwner": true
   },
@@ -2997,7 +3002,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:01.960Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/1c/3691e8_475c_cover@2x-dzialka-siedliskowa-wejherowski-kielno.webp",
     "isDirectOwner": true
   },
@@ -3031,7 +3036,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:01.960Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/71/5a/361962_72f9_cover@2x-dzialka-siedliskowa-leborski-rekowo-leborskie.webp",
     "isDirectOwner": true
   },
@@ -3066,7 +3071,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:01.960Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/39/36016c_33c8_cover@2x-dzialka-rolno-budowlana-gdanski-graniczna-wies.webp",
     "isDirectOwner": true
   },
@@ -3100,7 +3105,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/73/356d68_5624_cover@2x-dzialka-rolna-bytowski-glisnica.webp",
     "isDirectOwner": true
   },
@@ -3134,7 +3139,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/5c/34ea38_710e_cover@2x-dzialka-rolna-bytowski-cetyn.webp",
     "isDirectOwner": true
   },
@@ -3168,7 +3173,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/3a/34dcfa_8745_cover@2x-dzialka-siedliskowa-leborski-karlikowo-leborskie.webp",
     "isDirectOwner": true
   },
@@ -3202,7 +3207,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/42/34cd9c_e986_cover@2x-dzialka-rolna-pucki-ostrowo.webp",
     "isDirectOwner": true
   },
@@ -3236,7 +3241,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/49/7c/34cb44_f5fe_cover@2x-dzialka-siedliskowa-leborski-chocielewko.webp",
     "isDirectOwner": true
   },
@@ -3270,7 +3275,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/10/349b94_fcbf_cover@2x-dzialka-siedliskowa-wejherowski-kaczkowo.webp",
     "isDirectOwner": true
   },
@@ -3305,7 +3310,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:04.047Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/32/347d5e_5a66_cover@2x-dzialka-budowlana-kartuski-szymbark.webp",
     "isDirectOwner": true
   },
@@ -3340,7 +3345,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:06.094Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/30/346a6a_8bc0_cover@2x-dzialka-rolna-koscierski-wielki-klincz.webp",
     "isDirectOwner": true
   },
@@ -3374,7 +3379,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:06.094Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4a/6d/3450f0_cedb_cover@2x-dzialka-siedliskowa-leborski-garczegorze.webp",
     "isDirectOwner": true
   },
@@ -3408,7 +3413,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:06.094Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/59/340908_588f_cover@2x-dzialka-rolna-slupski-objazda.webp",
     "isDirectOwner": true
   },
@@ -3442,7 +3447,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:06.094Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7c/70/32bbec_3f36_cover@2x-dzialka-inwestycyjna-gdanski-roszkowo.webp",
     "isDirectOwner": true
   },
@@ -3477,7 +3482,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/34/46/31774e_dba4_cover@2x-dzialka-rekreacyjna-pucki-slawutowo.webp",
     "isDirectOwner": true
   },
@@ -3511,7 +3516,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/57/31615c_421e_cover@2x-dzialka-siedliskowa-wejherowski-zelewo.webp",
     "isDirectOwner": true
   },
@@ -3546,7 +3551,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/60/30c242_df42_cover@2x-dzialka-siedliskowa-wejherowski-barlomino.webp",
     "isDirectOwner": true
   },
@@ -3586,7 +3591,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/29/6a/30742e_3bcf_cover@2x-dzialka-budowlana-gdanski-golebiewo-wielkie.webp",
     "isDirectOwner": true,
     "previousPrice": 460000
@@ -3621,7 +3626,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/19/18/2f71ac_ec59_cover@2x-dzialka-siedliskowa-bytowski-rokity.webp",
     "isDirectOwner": true
   },
@@ -3655,7 +3660,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:08.210Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/18/55/2f5e20_ed4a_cover@2x-dzialka-rekreacyjna-wejherowski-slajkowo.webp",
     "isDirectOwner": true
   },
@@ -3689,7 +3694,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:09.794Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/69/21/2d6ac0_65d2_cover@2x-dzialka-siedliskowa-starogardzki-ocypel.webp",
     "isDirectOwner": true
   },
@@ -3724,7 +3729,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:09.794Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/58/28/2c6238_f000_cover@2x-dzialka-siedliskowa-wejherowski-luzino.webp",
     "isDirectOwner": true
   },
@@ -3758,7 +3763,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:09.794Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/71/20/2bd0fe_b110_cover@2x-dzialka-siedliskowa-koscierski-dziemiany.webp",
     "isDirectOwner": true
   },
@@ -3792,7 +3797,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:09.794Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/4b/2ba338_6be3_cover@2x-dzialka-siedliskowa-wejherowski-tadzino.webp",
     "isDirectOwner": true
   },
@@ -3826,7 +3831,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:11.380Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7f/70/293bf8_58cf_cover@2x-dzialka-siedliskowa-malborski-krasniewo.webp",
     "isDirectOwner": true
   },
@@ -3860,7 +3865,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:11.380Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/73/292bf8_dd34_cover@2x-dzialka-rolna-bytowski-plotowo.webp",
     "isDirectOwner": true
   },
@@ -3894,7 +3899,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:13.743Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/58/27ca4c_289c_cover@2x-dzialka-siedliskowa-pucki-karlikowo.webp",
     "isDirectOwner": true
   },
@@ -3929,7 +3934,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:13.743Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/49/1b/273ee0_7c2e_cover@2x-dzialka-siedliskowa-gdansk.webp",
     "isDirectOwner": true
   },
@@ -3963,7 +3968,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:13.743Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/47/5f/265250_a159_cover@2x-dzialka-rolna-slupski-poblocie.webp",
     "isDirectOwner": true
   },
@@ -3997,7 +4002,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:13.743Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/57/25f010_88d6_cover@2x-dzialka-rolna-nowodworski-jantar.webp",
     "isDirectOwner": true
   },
@@ -4031,7 +4036,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:13.743Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/55/24/24c462_4694_cover@2x-dzialka-siedliskowa-slupski-smoldzinski-las.webp",
     "isDirectOwner": true
   },
@@ -4066,7 +4071,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/68/2035d8_af2c_cover@2x-dzialka-siedliskowa-kartuski-kamienica-krolewska.webp",
     "isDirectOwner": true
   },
@@ -4100,7 +4105,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2a/76/200df2_609d_cover@2x-dzialka-siedliskowa-leborski-wojciechowo.webp",
     "isDirectOwner": true
   },
@@ -4139,7 +4144,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/6c/1fe192_7a37_cover@2x-dzialka-rolno-budowlana-bytowski-rokity.webp",
     "isDirectOwner": true,
     "previousPrice": 1790000
@@ -4174,7 +4179,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1c/5f/1eb2d4_50a1_cover@2x-dzialka-rolno-budowlana-bytowski-zadry.webp",
     "isDirectOwner": true
   },
@@ -4208,7 +4213,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/65/30/1965bd_fee5_cover@2x-dzialka-siedliskowa-starogardzki-czarne.webp",
     "isDirectOwner": true
   },
@@ -4242,7 +4247,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/32/67/188b91_7606_cover@2x-dzialka-siedliskowa-leborski-bialogarda.webp",
     "isDirectOwner": true
   },
@@ -4276,7 +4281,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/5c/180943_553c_cover@2x-dzialka-siedliskowa-wejherowski-tepcz.webp",
     "isDirectOwner": true
   },
@@ -4310,7 +4315,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7c/60/171193_302b_cover@2x-dzialka-siedliskowa-nowodworski-stegienka.webp",
     "isDirectOwner": true
   },
@@ -4345,7 +4350,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:15.948Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/73/153b47_7ab3_cover@2x-dzialka-rolno-budowlana-leborski-bukowina.webp",
     "isDirectOwner": true
   },
@@ -4379,7 +4384,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:18.281Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/41/24/3167b_afc0_cover@2x-dzialka-siedliskowa-slupski-kobylnica.webp",
     "isDirectOwner": true
   },
@@ -4414,7 +4419,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:02:18.281Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/5d/c509_f482_cover@2x-dzialka-budowlana-gdanski-otomin.webp",
     "isDirectOwner": true
   },
@@ -4448,7 +4453,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-26T09:42:01.601Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/46/15/413940_46d2_cover@2x-dom-kwidzynski-obrzynowo.webp",
     "isDirectOwner": true
   },
@@ -4482,7 +4487,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-26T09:43:55.786Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/68/2f/41394e_9477_cover@2x-dzialka-siedliskowa-kwidzynski-obrzynowo.webp",
     "isDirectOwner": true
   },
@@ -4521,7 +4526,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-27T10:27:23.007Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5f/39/413b0e_e7a4_cover@2x-dom-starogardzki-bobowo.webp",
     "isDirectOwner": true,
     "previousPrice": 590000
@@ -4556,7 +4561,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-27T10:29:16.478Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2a/6f/413bc4_81ef_cover@2x-dzialka-siedliskowa-koscierski-struga.webp",
     "isDirectOwner": true
   },
@@ -4590,7 +4595,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-29T11:04:08.705Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/40/414936_57f2_cover@2x-dzialka-siedliskowa-gdanski-trabki-male.webp",
     "isDirectOwner": true
   },
@@ -4639,7 +4644,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-01T11:21:49.484Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/62/41575c_d286_cover@2x-dzialka-rolna-bytowski-karwno.webp",
     "isDirectOwner": true,
     "previousPrice": 79000
@@ -4675,7 +4680,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:37.718Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/53/4b/3a6a60_66be_cover@2x-dzialka-siedliskowa-wejherowski-wejherowo.webp",
     "isDirectOwner": true
   },
@@ -4710,7 +4715,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:40.178Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/62/33/38580c_a24c_cover@2x-dzialka-inwestycyjna-wejherowski-milwino.webp",
     "isDirectOwner": true
   },
@@ -4745,7 +4750,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-09T11:47:11.669Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/22/4185ec_d894_cover@2x-dzialka-siedliskowa-bytowski-ugoszcz.webp",
     "isDirectOwner": true
   },
@@ -4779,7 +4784,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-09T11:47:11.669Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/7d/4184a0_c36a_cover@2x-dzialka-kartuski-miechucino.webp",
     "isDirectOwner": true
   },
@@ -4813,7 +4818,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-11T11:13:32.183Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/63/3d8d14_6d13_cover@2x-dzialka-siedliskowa-leborski-zdrzewno.webp",
     "isDirectOwner": true
   },
@@ -4852,7 +4857,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-10-13T12:03:35.637Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/28/4198d2_6199_cover@2x-dzialka-rolna-slupski-niepogledzie.webp",
     "isDirectOwner": true,
     "previousPrice": 38000
@@ -4888,7 +4893,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-14T09:53:54.406Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/64/41a062_8063_cover@2x-dzialka-budowlana-wejherowski-gniewino.webp",
     "isDirectOwner": true
   },
@@ -4922,7 +4927,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-18T09:11:11.630Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/41/6f/41b404_d8cc_cover@2x-dom-chojnicki-odry.webp",
     "isDirectOwner": true
   },
@@ -4956,7 +4961,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-18T09:13:07.082Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/15/41b40c_d8a7_cover@2x-dzialka-siedliskowa-tczewski-opalenie.webp",
     "isDirectOwner": true
   },
@@ -4990,7 +4995,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-18T09:13:07.082Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/22/41b408_6b7b_cover@2x-dzialka-siedliskowa-koscierski-skorzewo.webp",
     "isDirectOwner": true
   },
@@ -5029,7 +5034,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-11-01T11:41:05.476Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3c/44/4214c0_f423_cover@2x-dzialka-siedliskowa-chojnicki-huta.webp",
     "isDirectOwner": true,
     "previousPrice": 129000
@@ -5064,7 +5069,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-03T12:16:11.049Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/1d/421e3a_9703_cover@2x-dzialka-rolna-gdanski-suchy-dab.webp",
     "isDirectOwner": true
   },
@@ -5098,7 +5103,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:26.444Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/6b/3fe100_4158_cover@2x-dzialka-siedliskowa-kartuski-sierakowice.webp",
     "isDirectOwner": true
   },
@@ -5133,7 +5138,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-04T12:30:52.845Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/40/24/3fdff4_65cc_cover@2x-dzialka-siedliskowa-bytowski-jutrzenka.webp",
     "isDirectOwner": true
   },
@@ -5168,7 +5173,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-09T13:10:07.187Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/6b/4237ae_412b_cover@2x-dzialka-siedliskowa-wejherowski-koleczkowo.webp",
     "isDirectOwner": true
   },
@@ -5202,7 +5207,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T21:01:33.605Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7f/73/3db018_3434_cover@2x-dzialka-siedliskowa-kwidzynski-czarne-dolne.webp",
     "isDirectOwner": true
   },
@@ -5236,7 +5241,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-10T12:40:56.905Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2f/29/423f32_bc24_cover@2x-dom-sztumski-nowa-wies.webp",
     "isDirectOwner": true
   },
@@ -5270,7 +5275,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-12T12:46:07.085Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/17/4249bc_7578_cover@2x-dzialka-siedliskowa-nowodworski-drewnica.webp",
     "isDirectOwner": true
   },
@@ -5304,7 +5309,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-12T08:40:35.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjAwNTg4ZXpybTB5NTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.X_D7tE14cPKYI54MZJnVdY4Pit9ib4tDBrSErjuHGvw/image;s=655x491;q=80",
     "isDirectOwner": false
   },
@@ -5339,7 +5344,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-15T12:25:55.100Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6e/52/4256d6_4875_cover@2x-dzialka-siedliskowa-starogardzki-lipinki-krolewskie.webp",
     "isDirectOwner": true
   },
@@ -5373,7 +5378,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-16T13:05:30.760Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7e/21/42589c_8ddb_cover@2x-dzialka-siedliskowa-czluchowski-raciniewo.webp",
     "isDirectOwner": true
   },
@@ -5407,7 +5412,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-05-19T13:29:40.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5hcWYwOGh1dnh3eTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.56ZqzDihaYnRF3O7-BIK1kVHp__Z5bAmKsMCv4aJtBM/image;s=655x491;q=80",
     "isDirectOwner": false
   },
@@ -5442,7 +5447,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-02T17:40:01.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNmN2VxcHEwNTYzdDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.bzZ-HDTcU1SFIivHmo3pGBGr9_RSlFgPcuK6G9xdapQ/image;s=655x491;q=80",
     "isDirectOwner": false
   },
@@ -5476,7 +5481,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-23T14:40:25.369Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/33/4286f4_f722_cover@2x-dzialka-siedliskowa-wejherowski-kobylasz.webp",
     "isDirectOwner": true
   },
@@ -5510,7 +5515,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-02T12:16:06.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6InVoZ2dpaWp5NDhpODItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.mhcmVHeutTaMGBaqUWehIW_jICizSgFRvC0GOdHcusY/image;s=655x491;q=80",
     "isDirectOwner": false
   },
@@ -5545,7 +5550,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-11-25T14:31:28.017Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/33/429e48_8fc5_cover@2x-dzialka-siedliskowa-wejherowski-reda.webp",
     "isDirectOwner": true
   },
@@ -5580,8 +5585,801 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-16T13:13:21.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6ImFvZ2JhMDd3MnE4MDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.SNkMezahbIq3nP3Zum1RUB-5m8qhFdMn3nDyYbHNJ9g/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-60821544",
+    "source": "otodom",
+    "sourceId": "60821544",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-karwienskie-blota-inwestycja-pod-camping-siedlisko-przy-plazy-ID47csE",
+    "propertyType": "habitat",
+    "title": "Działka Karwieńskie Błota Inwestycja pod Camping/Siedlisko przy plaży",
+    "voivodeship": "pomorskie",
+    "county": "pucki",
+    "city": "Karwieńskie Błoto Drugie",
+    "street": "Karwińskie Błota",
+    "coordinates": {
+      "lat": 54.72063280832652,
+      "lng": 18.4038687003784
+    },
+    "isNearBorder": false,
+    "areaM2": 41366,
+    "currentPrice": 6204900,
+    "currentPricePerM2": 150,
+    "initialPrice": 6204900,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-22",
+        "price": 6204900,
+        "pricePerM2": 150
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-22T16:05:24.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjlwcnA0ODZkbDh5dTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.4Fz1QIxEuZ3joPFX6k1rKP5ULaD0dSnjWcWf6upC1UE/image;s=655x491;q=80",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4371652",
+    "source": "adresowo",
+    "sourceId": "4371652",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-suleczyno-msciszewice-1-ha-g9o0a5",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Mściszewice",
+    "voivodeship": "pomorskie",
+    "county": "kartuski",
+    "city": "Mściszewice",
+    "coordinates": {
+      "lat": 54.340897038385286,
+      "lng": 18.190677793217652
+    },
+    "isNearBorder": false,
+    "areaM2": 17900,
+    "currentPrice": 650000,
+    "currentPricePerM2": 36.31,
+    "initialPrice": 650000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 650000,
+        "pricePerM2": 36.31
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-30T15:29:56.199Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/12/26/42b4c4_4d42_cover@2x-dzialka-budowlana-kartuski-msciszewice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68694820",
+    "source": "otodom",
+    "sourceId": "68694820",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-graniczaca-z-lasem-plan-miejscowy-ID4EeEY",
+    "propertyType": "habitat",
+    "title": "Działka granicząca z lasem, plan miejscowy",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Strzebielino",
+    "street": "Zagrodowa",
+    "coordinates": {
+      "lat": 54.61105235393131,
+      "lng": 18.225179665564838
+    },
+    "isNearBorder": false,
+    "areaM2": 2016,
+    "currentPrice": 170000,
+    "currentPricePerM2": 84.33,
+    "initialPrice": 170000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-01",
+        "price": 170000,
+        "pricePerM2": 84.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-01T15:13:14.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4374312",
+    "source": "adresowo",
+    "sourceId": "4374312",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-pruszcz-gdanski-zulawka-1-015-m2-t5c7g1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Żuławka",
+    "voivodeship": "pomorskie",
+    "county": "gdanski",
+    "city": "Żuławka",
+    "coordinates": {
+      "lat": 54.2681874019021,
+      "lng": 18.648158599209
+    },
+    "isNearBorder": false,
+    "areaM2": 1015,
+    "currentPrice": 199000,
+    "currentPricePerM2": 196.06,
+    "initialPrice": 199000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-01",
+        "price": 199000,
+        "pricePerM2": 196.06
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-01T22:51:00.661Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/55/65/42bf28_af30_cover@2x-dzialka-budowlana-gdanski-zulawka.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68558084",
+    "source": "otodom",
+    "sourceId": "68558084",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-nad-strumieniem-blisko-lasu-i-a1-ID4DF5y",
+    "propertyType": "habitat",
+    "title": "Siedlisko nad strumieniem blisko lasu i A1",
+    "voivodeship": "pomorskie",
+    "county": "starogardzki",
+    "city": "Smoląg",
+    "coordinates": {
+      "lat": 53.96591279090339,
+      "lng": 18.525284567787445
+    },
+    "isNearBorder": false,
+    "areaM2": 10968,
+    "currentPrice": 249000,
+    "currentPricePerM2": 22.7,
+    "initialPrice": 249000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-23",
+        "price": 249000,
+        "pricePerM2": 22.7
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-23T09:35:29.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJyaGxubTVqMHE3ZTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HT2BAwtT54roPrWcemW9ednNfdMp-AGB11Q2Dk6lEc8/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4376326",
+    "source": "adresowo",
+    "sourceId": "4376326",
+    "sourceUrl": "https://adresowo.pl/o/dom-debrzno-rozwory-163-m2-p7j0z3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Rozwory, Pędziszewo",
+    "voivodeship": "pomorskie",
+    "county": "czluchowski",
+    "city": "Rozwory",
+    "street": "Pędziszewo",
+    "coordinates": {
+      "lat": 53.66337062352607,
+      "lng": 17.36082038747021
+    },
+    "isNearBorder": false,
+    "areaM2": 163,
+    "currentPrice": 149000,
+    "currentPricePerM2": 914.11,
+    "initialPrice": 149000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-03",
+        "price": 149000,
+        "pricePerM2": 914.11
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-03T04:03:51.033Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/7e/73/42c706_777b_cover@2x-dom-czluchowski-rozwory.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68698563",
+    "source": "otodom",
+    "sourceId": "68698563",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-w-spokojnym-otoczeniu-ID4EfDl",
+    "propertyType": "habitat",
+    "title": "Działka siedliskowa w spokojnym otoczeniu",
+    "voivodeship": "pomorskie",
+    "county": "bytowski",
+    "city": "Gumieniec",
+    "coordinates": {
+      "lat": 54.16616059062889,
+      "lng": 17.49413631836585
+    },
+    "isNearBorder": false,
+    "areaM2": 12500,
+    "currentPrice": 129000,
+    "currentPricePerM2": 10.32,
+    "initialPrice": 129000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-02",
+        "price": 129000,
+        "pricePerM2": 10.32
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-02T13:30:45.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4377560",
+    "source": "adresowo",
+    "sourceId": "4377560",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-skarszewy-mirowo-duze-5-ha-s3r3p3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Mirowo Duże",
+    "voivodeship": "pomorskie",
+    "county": "starogardzki",
+    "city": "Mirowo Duże",
+    "coordinates": {
+      "lat": 53.962181549090694,
+      "lng": 18.520794645889797
+    },
+    "isNearBorder": false,
+    "areaM2": 56700,
+    "currentPrice": 4000000,
+    "currentPricePerM2": 70.55,
+    "initialPrice": 4000000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-03",
+        "price": 4000000,
+        "pricePerM2": 70.55
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-03T04:05:44.578Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/77/73/42cbd8_a263_cover@2x-dzialka-siedliskowa-starogardzki-mirowo-duze.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68702737",
+    "source": "otodom",
+    "sourceId": "68702737",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-las-siedlisko-cena-do-negocjacji-ID4EgIF",
+    "propertyType": "habitat",
+    "title": "Działka, Las, Siedlisko Cena DO Negocjacji",
+    "voivodeship": "pomorskie",
+    "county": "starogardzki",
+    "city": "Przerębska Huta",
+    "coordinates": {
+      "lat": 53.95786252355347,
+      "lng": 18.51806560215828
+    },
+    "isNearBorder": false,
+    "areaM2": 9977,
+    "currentPrice": 120000,
+    "currentPricePerM2": 12.03,
+    "initialPrice": 120000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-03",
+        "price": 120000,
+        "pricePerM2": 12.03
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-03T14:57:35.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68657971",
+    "source": "otodom",
+    "sourceId": "68657971",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/piekne-siedlisko-bezposrednio-przy-raduni-wlasna-linia-brzegowa-ID4E54D",
+    "propertyType": "habitat",
+    "title": "Piękne siedlisko bezpośrednio przy Raduni / własna linia brzegowa",
+    "voivodeship": "pomorskie",
+    "county": "kartuski",
+    "city": "Kiełpino",
+    "street": "ul. Leśna",
+    "coordinates": {
+      "lat": 54.33457107918518,
+      "lng": 18.20099548931502
+    },
+    "isNearBorder": false,
+    "areaM2": 30000,
+    "currentPrice": 999000,
+    "currentPricePerM2": 33.3,
+    "initialPrice": 999000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-20",
+        "price": 999000,
+        "pricePerM2": 33.3
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-20T15:37:36.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4382990",
+    "source": "adresowo",
+    "sourceId": "4382990",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-koscierzyna-koscierzyna-wybudowanie-2-206-m2-z0a0x8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Kościerzyna-Wybudowanie",
+    "voivodeship": "pomorskie",
+    "county": "koscierski",
+    "city": "Kościerzyna-Wybudowanie",
+    "coordinates": {
+      "lat": 54.12797215567207,
+      "lng": 17.978881670582112
+    },
+    "isNearBorder": false,
+    "areaM2": 2206,
+    "currentPrice": 155000,
+    "currentPricePerM2": 70.26,
+    "initialPrice": 155000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 155000,
+        "pricePerM2": 70.26
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T15:13:58.745Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/1d/2e/42e10e_77dd_cover@2x-dzialka-siedliskowa-koscierski-koscierzyna-wybudowanie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4383328",
+    "source": "adresowo",
+    "sourceId": "4383328",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-gniewino-sluszewo-3-526-m2-k2i3k9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Słuszewo",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Słuszewo",
+    "coordinates": {
+      "lat": 54.60664791506802,
+      "lng": 18.239842077599288
+    },
+    "isNearBorder": false,
+    "areaM2": 3526,
+    "currentPrice": 176300,
+    "currentPricePerM2": 50,
+    "initialPrice": 176300,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 176300,
+        "pricePerM2": 50
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T15:14:01.021Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/13/6f/42e260_5bc3_cover@2x-dzialka-budowlana-wejherowski-sluszewo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4383318",
+    "source": "adresowo",
+    "sourceId": "4383318",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-gniewino-sluszewo-3-498-m2-o9z0o1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Słuszewo",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Słuszewo",
+    "coordinates": {
+      "lat": 54.612827082330746,
+      "lng": 18.243806664367256
+    },
+    "isNearBorder": false,
+    "areaM2": 3498,
+    "currentPrice": 157410,
+    "currentPricePerM2": 45,
+    "initialPrice": 157410,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 157410,
+        "pricePerM2": 45
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T15:14:01.021Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/72/45/42e256_692f_cover@2x-dzialka-budowlana-wejherowski-sluszewo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4383312",
+    "source": "adresowo",
+    "sourceId": "4383312",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-gniewino-tadzino-9-092-m2-f6o1q8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Tadzino",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Tadzino",
+    "coordinates": {
+      "lat": 54.60004001534046,
+      "lng": 18.23390069734964
+    },
+    "isNearBorder": false,
+    "areaM2": 9092,
+    "currentPrice": 319000,
+    "currentPricePerM2": 35.09,
+    "initialPrice": 319000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 319000,
+        "pricePerM2": 35.09
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T15:14:01.021Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/75/2b/42e250_fee1_cover@2x-dzialka-siedliskowa-wejherowski-tadzino.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68717406",
+    "source": "otodom",
+    "sourceId": "68717406",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-zagrodowa-z-lasem-ID4Ekxg",
+    "propertyType": "habitat",
+    "title": "Działka pod zabudowę zagrodową z lasem",
+    "voivodeship": "pomorskie",
+    "county": "kartuski",
+    "city": "Kamienica Szlachecka",
+    "coordinates": {
+      "lat": 51.58320020582949,
+      "lng": 21.77826685831563
+    },
+    "isNearBorder": false,
+    "areaM2": 10100,
+    "currentPrice": 249000,
+    "currentPricePerM2": 24.65,
+    "initialPrice": 249000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-08",
+        "price": 249000,
+        "pricePerM2": 24.65
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-08T13:46:19.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68714725",
+    "source": "otodom",
+    "sourceId": "68714725",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowa-duza-dzialka-siedliskowa-na-kaszubach-ID4EjQ1",
+    "propertyType": "habitat",
+    "title": "Wyjątkowa | Duża Działka Siedliskowa Na Kaszubach",
+    "voivodeship": "pomorskie",
+    "county": "bytowski",
+    "city": "Czarna Dąbrówka",
+    "coordinates": {
+      "lat": 54.17031631502249,
+      "lng": 17.495565250184143
+    },
+    "isNearBorder": false,
+    "areaM2": 156538,
+    "currentPrice": 2290000,
+    "currentPricePerM2": 14.63,
+    "initialPrice": 2290000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 2290000,
+        "pricePerM2": 14.63
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T19:05:07.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68714724",
+    "source": "otodom",
+    "sourceId": "68714724",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/duza-dzialka-siedliskowa-na-kaszubach-ID4EjQ0",
+    "propertyType": "habitat",
+    "title": "Duża działka siedliskowa na Kaszubach",
+    "voivodeship": "pomorskie",
+    "county": "bytowski",
+    "city": "Czarna Dąbrówka",
+    "coordinates": {
+      "lat": 54.17661314456766,
+      "lng": 17.49603084220193
+    },
+    "isNearBorder": false,
+    "areaM2": 14500,
+    "currentPrice": 390000,
+    "currentPricePerM2": 26.9,
+    "initialPrice": 390000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 390000,
+        "pricePerM2": 26.9
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T19:05:04.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4049406",
+    "source": "adresowo",
+    "sourceId": "4049406",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-pruszcz-gdanski-radunica-ul-klewrowa-u6i8j3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Radunica, ul. Klewrowa",
+    "voivodeship": "pomorskie",
+    "county": "gdanski",
+    "city": "Radunica",
+    "street": "ul. Klewrowa",
+    "coordinates": {
+      "lat": 54.25655091902241,
+      "lng": 18.64034279585586
+    },
+    "isNearBorder": false,
+    "areaM2": 3310,
+    "currentPrice": 430000,
+    "currentPricePerM2": 129.91,
+    "initialPrice": 430000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-11",
+        "price": 430000,
+        "pricePerM2": 129.91
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-11T21:06:11.021Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/5e/5c/3dc9fe_e40d_cover@2x-dzialka-siedliskowa-gdanski-radunica.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4392186",
+    "source": "adresowo",
+    "sourceId": "4392186",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-reda-ul-wiklinowa-j6q7m6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Reda, ul. Wiklinowa",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Reda",
+    "street": "ul. Wiklinowa",
+    "coordinates": {
+      "lat": 54.60981513212892,
+      "lng": 18.347439706226346
+    },
+    "isNearBorder": false,
+    "areaM2": 15800,
+    "currentPrice": 599000,
+    "currentPricePerM2": 37.91,
+    "initialPrice": 599000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "price": 599000,
+        "pricePerM2": 37.91
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-12T19:52:02.837Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/3f/74/4304fa_a2b0_cover@2x-dzialka-siedliskowa-wejherowski-reda.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4393818",
+    "source": "adresowo",
+    "sourceId": "4393818",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-leczyce-godetowo-2-ha-j2w6d6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Godętowo",
+    "voivodeship": "pomorskie",
+    "county": "wejherowski",
+    "city": "Godętowo",
+    "coordinates": {
+      "lat": 54.600438666603104,
+      "lng": 18.235564926101688
+    },
+    "isNearBorder": false,
+    "areaM2": 23000,
+    "currentPrice": 345000,
+    "currentPricePerM2": 15,
+    "initialPrice": 345000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "price": 345000,
+        "pricePerM2": 15
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-14T21:00:00.475Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/39/40/430b5a_5361_cover@2x-dzialka-siedliskowa-wejherowski-godetowo.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-67235365",
+    "source": "otodom",
+    "sourceId": "67235365",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-sasiedztwie-lasu-ID4y6Zn",
+    "propertyType": "habitat",
+    "title": "Siedlisko w sąsiedztwie lasu",
+    "voivodeship": "pomorskie",
+    "county": "chojnicki",
+    "city": "Będźmierowice",
+    "coordinates": {
+      "lat": 53.69067655202484,
+      "lng": 17.565014966037808
+    },
+    "isNearBorder": false,
+    "areaM2": 80,
+    "plotAreaM2": 2078,
+    "currentPrice": 156000,
+    "currentPricePerM2": 1950,
+    "initialPrice": 149000,
+    "priceChangeAmount": 7000,
+    "priceChangePercent": 4.7,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 149000,
+        "pricePerM2": 1862.5
+      },
+      {
+        "date": "2026-11-05",
+        "price": 156000,
+        "pricePerM2": 1950
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T10:56:45.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjNyYmY1M28yYTNudS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.gyoOxDEFt8Mcsq6GfrLr8t045ZkisyAKEuwbz_QwR8s/image;s=655x491;q=80",
+    "isDirectOwner": false,
+    "previousPrice": 149000
+  },
+  {
+    "id": "otodom-9000062409",
+    "source": "otodom",
+    "sourceId": "9000062409",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-sasiedztwie-lasu-ID4y6Zn",
+    "propertyType": "habitat",
+    "title": "Siedlisko w sąsiedztwie lasu",
+    "voivodeship": "pomorskie",
+    "county": "chojnicki",
+    "city": "Będźmierowice",
+    "coordinates": {
+      "lat": 53.693925809578985,
+      "lng": 17.557429257565524
+    },
+    "isNearBorder": false,
+    "areaM2": 80,
+    "currentPrice": 390000,
+    "currentPricePerM2": 26.9,
+    "initialPrice": 156000,
+    "priceChangeAmount": 234000,
+    "priceChangePercent": 150,
+    "priceHistory": [
+      {
+        "date": "1999-03-01",
+        "price": 156000,
+        "pricePerM2": 1950
+      },
+      {
+        "date": "2026-12-16",
+        "price": 390000,
+        "pricePerM2": 26.9
+      }
+    ],
+    "status": "price_increase",
+    "firstSeenAt": "1999-03-01T00:00:01.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
+    "isDirectOwner": false,
+    "previousPrice": 156000
+  },
+  {
+    "id": "otodom-68738428",
+    "source": "otodom",
+    "sourceId": "68738428",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-w-okolicy-nowej-karczmy-ID4Eq0k",
+    "propertyType": "habitat",
+    "title": "Gospodarstwo rolne w okolicy Nowej Karczmy",
+    "voivodeship": "pomorskie",
+    "county": "tczewski",
+    "city": "Liniewko",
+    "street": "ul. Kolejowa",
+    "coordinates": {
+      "lat": 54.087587103606054,
+      "lng": 18.783283170401656
+    },
+    "isNearBorder": false,
+    "areaM2": 105,
+    "currentPrice": 890000,
+    "currentPricePerM2": 8476.19,
+    "initialPrice": 890000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-15",
+        "price": 890000,
+        "pricePerM2": 8476.19
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-15T12:28:17.000Z",
+    "lastSeenAt": "2026-12-16T00:42:09.769Z",
     "isDirectOwner": false
   },
   {
@@ -5626,279 +6424,6 @@
     "previousPrice": 180000
   },
   {
-    "id": "otodom-60821544",
-    "source": "otodom",
-    "sourceId": "60821544",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-karwienskie-blota-inwestycja-pod-camping-siedlisko-przy-plazy-ID47csE",
-    "propertyType": "habitat",
-    "title": "Działka Karwieńskie Błota Inwestycja pod Camping/Siedlisko przy plaży",
-    "voivodeship": "pomorskie",
-    "county": "pucki",
-    "city": "Karwieńskie Błoto Drugie",
-    "street": "Karwińskie Błota",
-    "coordinates": {
-      "lat": 54.72063280832652,
-      "lng": 18.4038687003784
-    },
-    "isNearBorder": false,
-    "areaM2": 41366,
-    "currentPrice": 6204900,
-    "currentPricePerM2": 150,
-    "initialPrice": 6204900,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-22",
-        "price": 6204900,
-        "pricePerM2": 150
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-22T16:05:24.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjlwcnA0ODZkbDh5dTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.4Fz1QIxEuZ3joPFX6k1rKP5ULaD0dSnjWcWf6upC1UE/image;s=655x491;q=80",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4371652",
-    "source": "adresowo",
-    "sourceId": "4371652",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-suleczyno-msciszewice-1-ha-g9o0a5",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Mściszewice",
-    "voivodeship": "pomorskie",
-    "county": "kartuski",
-    "city": "Mściszewice",
-    "coordinates": {
-      "lat": 54.340897038385286,
-      "lng": 18.190677793217652
-    },
-    "isNearBorder": false,
-    "areaM2": 17900,
-    "currentPrice": 650000,
-    "currentPricePerM2": 36.31,
-    "initialPrice": 650000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-30",
-        "price": 650000,
-        "pricePerM2": 36.31
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-30T15:29:56.199Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/12/26/42b4c4_4d42_cover@2x-dzialka-budowlana-kartuski-msciszewice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68694820",
-    "source": "otodom",
-    "sourceId": "68694820",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-graniczaca-z-lasem-plan-miejscowy-ID4EeEY",
-    "propertyType": "habitat",
-    "title": "Działka granicząca z lasem, plan miejscowy",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Strzebielino",
-    "street": "Zagrodowa",
-    "coordinates": {
-      "lat": 54.61105235393131,
-      "lng": 18.225179665564838
-    },
-    "isNearBorder": false,
-    "areaM2": 2016,
-    "currentPrice": 170000,
-    "currentPricePerM2": 84.33,
-    "initialPrice": 170000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-01",
-        "price": 170000,
-        "pricePerM2": 84.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-01T15:13:14.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4374312",
-    "source": "adresowo",
-    "sourceId": "4374312",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-pruszcz-gdanski-zulawka-1-015-m2-t5c7g1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Żuławka",
-    "voivodeship": "pomorskie",
-    "county": "gdanski",
-    "city": "Żuławka",
-    "coordinates": {
-      "lat": 54.2681874019021,
-      "lng": 18.648158599209
-    },
-    "isNearBorder": false,
-    "areaM2": 1015,
-    "currentPrice": 199000,
-    "currentPricePerM2": 196.06,
-    "initialPrice": 199000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-01",
-        "price": 199000,
-        "pricePerM2": 196.06
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-01T22:51:00.661Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/55/65/42bf28_af30_cover@2x-dzialka-budowlana-gdanski-zulawka.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68558084",
-    "source": "otodom",
-    "sourceId": "68558084",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-nad-strumieniem-blisko-lasu-i-a1-ID4DF5y",
-    "propertyType": "habitat",
-    "title": "Siedlisko nad strumieniem blisko lasu i A1",
-    "voivodeship": "pomorskie",
-    "county": "starogardzki",
-    "city": "Smoląg",
-    "coordinates": {
-      "lat": 53.96591279090339,
-      "lng": 18.525284567787445
-    },
-    "isNearBorder": false,
-    "areaM2": 10968,
-    "currentPrice": 249000,
-    "currentPricePerM2": 22.7,
-    "initialPrice": 249000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-23",
-        "price": 249000,
-        "pricePerM2": 22.7
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-23T09:35:29.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJyaGxubTVqMHE3ZTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HT2BAwtT54roPrWcemW9ednNfdMp-AGB11Q2Dk6lEc8/image;s=655x491;q=80",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4376326",
-    "source": "adresowo",
-    "sourceId": "4376326",
-    "sourceUrl": "https://adresowo.pl/o/dom-debrzno-rozwory-163-m2-p7j0z3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Rozwory, Pędziszewo",
-    "voivodeship": "pomorskie",
-    "county": "czluchowski",
-    "city": "Rozwory",
-    "street": "Pędziszewo",
-    "coordinates": {
-      "lat": 53.66337062352607,
-      "lng": 17.36082038747021
-    },
-    "isNearBorder": false,
-    "areaM2": 163,
-    "currentPrice": 149000,
-    "currentPricePerM2": 914.11,
-    "initialPrice": 149000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-03",
-        "price": 149000,
-        "pricePerM2": 914.11
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-03T04:03:51.033Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/7e/73/42c706_777b_cover@2x-dom-czluchowski-rozwory.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68698563",
-    "source": "otodom",
-    "sourceId": "68698563",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-w-spokojnym-otoczeniu-ID4EfDl",
-    "propertyType": "habitat",
-    "title": "Działka siedliskowa w spokojnym otoczeniu",
-    "voivodeship": "pomorskie",
-    "county": "bytowski",
-    "city": "Gumieniec",
-    "coordinates": {
-      "lat": 54.16616059062889,
-      "lng": 17.49413631836585
-    },
-    "isNearBorder": false,
-    "areaM2": 12500,
-    "currentPrice": 129000,
-    "currentPricePerM2": 10.32,
-    "initialPrice": 129000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-02",
-        "price": 129000,
-        "pricePerM2": 10.32
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-02T13:30:45.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4377560",
-    "source": "adresowo",
-    "sourceId": "4377560",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-skarszewy-mirowo-duze-5-ha-s3r3p3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Mirowo Duże",
-    "voivodeship": "pomorskie",
-    "county": "starogardzki",
-    "city": "Mirowo Duże",
-    "coordinates": {
-      "lat": 53.962181549090694,
-      "lng": 18.520794645889797
-    },
-    "isNearBorder": false,
-    "areaM2": 56700,
-    "currentPrice": 4000000,
-    "currentPricePerM2": 70.55,
-    "initialPrice": 4000000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-03",
-        "price": 4000000,
-        "pricePerM2": 70.55
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-03T04:05:44.578Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/77/73/42cbd8_a263_cover@2x-dzialka-siedliskowa-starogardzki-mirowo-duze.webp",
-    "isDirectOwner": true
-  },
-  {
     "id": "otodom-68702460",
     "source": "otodom",
     "sourceId": "68702460",
@@ -5928,39 +6453,6 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-12-03T14:03:14.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68702737",
-    "source": "otodom",
-    "sourceId": "68702737",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-las-siedlisko-cena-do-negocjacji-ID4EgIF",
-    "propertyType": "habitat",
-    "title": "Działka, Las, Siedlisko Cena DO Negocjacji",
-    "voivodeship": "pomorskie",
-    "county": "starogardzki",
-    "city": "Przerębska Huta",
-    "coordinates": {
-      "lat": 53.95786252355347,
-      "lng": 18.51806560215828
-    },
-    "isNearBorder": false,
-    "areaM2": 9977,
-    "currentPrice": 120000,
-    "currentPricePerM2": 12.03,
-    "initialPrice": 120000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-03",
-        "price": 120000,
-        "pricePerM2": 12.03
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-03T14:57:35.000Z",
     "lastSeenAt": "2026-12-14T21:01:08.633Z",
     "isDirectOwner": false
   },
@@ -5998,379 +6490,6 @@
     "lastSeenAt": "2026-12-14T21:01:08.633Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Im5yZHV4eHFlN2JxbjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.UGpILNj6xvGE9lV9RBRxFqgfutP_uZuXAsT1IDXTFa8/image;s=655x491;q=80",
     "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68657971",
-    "source": "otodom",
-    "sourceId": "68657971",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/piekne-siedlisko-bezposrednio-przy-raduni-wlasna-linia-brzegowa-ID4E54D",
-    "propertyType": "habitat",
-    "title": "Piękne siedlisko bezpośrednio przy Raduni / własna linia brzegowa",
-    "voivodeship": "pomorskie",
-    "county": "kartuski",
-    "city": "Kiełpino",
-    "street": "ul. Leśna",
-    "coordinates": {
-      "lat": 54.33457107918518,
-      "lng": 18.20099548931502
-    },
-    "isNearBorder": false,
-    "areaM2": 30000,
-    "currentPrice": 999000,
-    "currentPricePerM2": 33.3,
-    "initialPrice": 999000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-20",
-        "price": 999000,
-        "pricePerM2": 33.3
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-20T15:37:36.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4382990",
-    "source": "adresowo",
-    "sourceId": "4382990",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-koscierzyna-koscierzyna-wybudowanie-2-206-m2-z0a0x8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Kościerzyna-Wybudowanie",
-    "voivodeship": "pomorskie",
-    "county": "koscierski",
-    "city": "Kościerzyna-Wybudowanie",
-    "coordinates": {
-      "lat": 54.12797215567207,
-      "lng": 17.978881670582112
-    },
-    "isNearBorder": false,
-    "areaM2": 2206,
-    "currentPrice": 155000,
-    "currentPricePerM2": 70.26,
-    "initialPrice": 155000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 155000,
-        "pricePerM2": 70.26
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T15:13:58.745Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/1d/2e/42e10e_77dd_cover@2x-dzialka-siedliskowa-koscierski-koscierzyna-wybudowanie.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4383328",
-    "source": "adresowo",
-    "sourceId": "4383328",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-gniewino-sluszewo-3-526-m2-k2i3k9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Słuszewo",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Słuszewo",
-    "coordinates": {
-      "lat": 54.60664791506802,
-      "lng": 18.239842077599288
-    },
-    "isNearBorder": false,
-    "areaM2": 3526,
-    "currentPrice": 176300,
-    "currentPricePerM2": 50,
-    "initialPrice": 176300,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 176300,
-        "pricePerM2": 50
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T15:14:01.021Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/13/6f/42e260_5bc3_cover@2x-dzialka-budowlana-wejherowski-sluszewo.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4383318",
-    "source": "adresowo",
-    "sourceId": "4383318",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-gniewino-sluszewo-3-498-m2-o9z0o1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Słuszewo",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Słuszewo",
-    "coordinates": {
-      "lat": 54.612827082330746,
-      "lng": 18.243806664367256
-    },
-    "isNearBorder": false,
-    "areaM2": 3498,
-    "currentPrice": 157410,
-    "currentPricePerM2": 45,
-    "initialPrice": 157410,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 157410,
-        "pricePerM2": 45
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T15:14:01.021Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/72/45/42e256_692f_cover@2x-dzialka-budowlana-wejherowski-sluszewo.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4383312",
-    "source": "adresowo",
-    "sourceId": "4383312",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-gniewino-tadzino-9-092-m2-f6o1q8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Tadzino",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Tadzino",
-    "coordinates": {
-      "lat": 54.60004001534046,
-      "lng": 18.23390069734964
-    },
-    "isNearBorder": false,
-    "areaM2": 9092,
-    "currentPrice": 319000,
-    "currentPricePerM2": 35.09,
-    "initialPrice": 319000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 319000,
-        "pricePerM2": 35.09
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T15:14:01.021Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/75/2b/42e250_fee1_cover@2x-dzialka-siedliskowa-wejherowski-tadzino.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68717406",
-    "source": "otodom",
-    "sourceId": "68717406",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-pod-zabudowe-zagrodowa-z-lasem-ID4Ekxg",
-    "propertyType": "habitat",
-    "title": "Działka pod zabudowę zagrodową z lasem",
-    "voivodeship": "pomorskie",
-    "county": "kartuski",
-    "city": "Kamienica Szlachecka",
-    "coordinates": {
-      "lat": 51.58320020582949,
-      "lng": 21.77826685831563
-    },
-    "isNearBorder": false,
-    "areaM2": 10100,
-    "currentPrice": 249000,
-    "currentPricePerM2": 24.65,
-    "initialPrice": 249000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-08",
-        "price": 249000,
-        "pricePerM2": 24.65
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-08T13:46:19.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68714725",
-    "source": "otodom",
-    "sourceId": "68714725",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowa-duza-dzialka-siedliskowa-na-kaszubach-ID4EjQ1",
-    "propertyType": "habitat",
-    "title": "Wyjątkowa | Duża Działka Siedliskowa Na Kaszubach",
-    "voivodeship": "pomorskie",
-    "county": "bytowski",
-    "city": "Czarna Dąbrówka",
-    "coordinates": {
-      "lat": 54.17031631502249,
-      "lng": 17.495565250184143
-    },
-    "isNearBorder": false,
-    "areaM2": 156538,
-    "currentPrice": 2290000,
-    "currentPricePerM2": 14.63,
-    "initialPrice": 2290000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 2290000,
-        "pricePerM2": 14.63
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T19:05:07.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68714724",
-    "source": "otodom",
-    "sourceId": "68714724",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/duza-dzialka-siedliskowa-na-kaszubach-ID4EjQ0",
-    "propertyType": "habitat",
-    "title": "Duża działka siedliskowa na Kaszubach",
-    "voivodeship": "pomorskie",
-    "county": "bytowski",
-    "city": "Czarna Dąbrówka",
-    "coordinates": {
-      "lat": 54.17661314456766,
-      "lng": 17.49603084220193
-    },
-    "isNearBorder": false,
-    "areaM2": 14500,
-    "currentPrice": 390000,
-    "currentPricePerM2": 26.9,
-    "initialPrice": 390000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 390000,
-        "pricePerM2": 26.9
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T19:05:04.000Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4049406",
-    "source": "adresowo",
-    "sourceId": "4049406",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-pruszcz-gdanski-radunica-ul-klewrowa-u6i8j3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Radunica, ul. Klewrowa",
-    "voivodeship": "pomorskie",
-    "county": "gdanski",
-    "city": "Radunica",
-    "street": "ul. Klewrowa",
-    "coordinates": {
-      "lat": 54.25655091902241,
-      "lng": 18.64034279585586
-    },
-    "isNearBorder": false,
-    "areaM2": 3310,
-    "currentPrice": 430000,
-    "currentPricePerM2": 129.91,
-    "initialPrice": 430000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-11",
-        "price": 430000,
-        "pricePerM2": 129.91
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-11T21:06:11.021Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/5e/5c/3dc9fe_e40d_cover@2x-dzialka-siedliskowa-gdanski-radunica.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4392186",
-    "source": "adresowo",
-    "sourceId": "4392186",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-reda-ul-wiklinowa-j6q7m6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Reda, ul. Wiklinowa",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Reda",
-    "street": "ul. Wiklinowa",
-    "coordinates": {
-      "lat": 54.60981513212892,
-      "lng": 18.347439706226346
-    },
-    "isNearBorder": false,
-    "areaM2": 15800,
-    "currentPrice": 599000,
-    "currentPricePerM2": 37.91,
-    "initialPrice": 599000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-12",
-        "price": 599000,
-        "pricePerM2": 37.91
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-12T19:52:02.837Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/3f/74/4304fa_a2b0_cover@2x-dzialka-siedliskowa-wejherowski-reda.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4393818",
-    "source": "adresowo",
-    "sourceId": "4393818",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-leczyce-godetowo-2-ha-j2w6d6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Godętowo",
-    "voivodeship": "pomorskie",
-    "county": "wejherowski",
-    "city": "Godętowo",
-    "coordinates": {
-      "lat": 54.600438666603104,
-      "lng": 18.235564926101688
-    },
-    "isNearBorder": false,
-    "areaM2": 23000,
-    "currentPrice": 345000,
-    "currentPricePerM2": 15,
-    "initialPrice": 345000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-14",
-        "price": 345000,
-        "pricePerM2": 15
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-14T21:00:00.475Z",
-    "lastSeenAt": "2026-12-14T21:01:08.633Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/39/40/430b5a_5361_cover@2x-dzialka-siedliskowa-wejherowski-godetowo.webp",
-    "isDirectOwner": true
   },
   {
     "id": "adresowo-4344720",
@@ -6775,11 +6894,12 @@
         "pricePerM2": 8396.52
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "2026-11-09T15:44:19.000Z",
     "lastSeenAt": "2026-12-08T15:49:37.372Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxxNGN6Y2o1YXc3ajMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.enyntnxSSe2hC-oE9OQwkcYKQC_6VAsrk0Keo-vNTM4/image;s=655x491;q=80",
-    "isDirectOwner": true
+    "isDirectOwner": true,
+    "removedAt": "2026-12-16T00:42:09.769Z"
   },
   {
     "id": "otodom-9000062386",
@@ -6810,10 +6930,11 @@
         "pricePerM2": 84.33
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "1999-03-01T00:00:01.000Z",
     "lastSeenAt": "2026-12-08T15:49:37.372Z",
-    "isDirectOwner": false
+    "isDirectOwner": false,
+    "removedAt": "2026-12-16T00:42:09.769Z"
   },
   {
     "id": "otodom-68460768",
@@ -7721,48 +7842,6 @@
     "lastSeenAt": "2026-11-25T14:32:33.103Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpqaWNicTYzZWZlNTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.0rBEBcTNechR33lRtr0ELieey51VQuVx8J1SlW1JRzo/image;s=655x491;q=80",
     "isDirectOwner": false,
-    "removedAt": "2026-12-03T04:06:42.731Z"
-  },
-  {
-    "id": "otodom-67235365",
-    "source": "otodom",
-    "sourceId": "67235365",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-sasiedztwie-lasu-ID4y6Zn",
-    "propertyType": "habitat",
-    "title": "Siedlisko w sąsiedztwie lasu",
-    "voivodeship": "pomorskie",
-    "county": "chojnicki",
-    "city": "Będźmierowice",
-    "coordinates": {
-      "lat": 53.69067655202484,
-      "lng": 17.565014966037808
-    },
-    "isNearBorder": false,
-    "areaM2": 80,
-    "plotAreaM2": 2078,
-    "currentPrice": 156000,
-    "currentPricePerM2": 1950,
-    "initialPrice": 149000,
-    "priceChangeAmount": 7000,
-    "priceChangePercent": 4.7,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 149000,
-        "pricePerM2": 1862.5
-      },
-      {
-        "date": "2026-11-05",
-        "price": 156000,
-        "pricePerM2": 1950
-      }
-    ],
-    "status": "removed",
-    "firstSeenAt": "2026-09-24T10:56:45.000Z",
-    "lastSeenAt": "2026-11-25T14:32:33.103Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjNyYmY1M28yYTNudS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.gyoOxDEFt8Mcsq6GfrLr8t045ZkisyAKEuwbz_QwR8s/image;s=655x491;q=80",
-    "isDirectOwner": false,
-    "previousPrice": 149000,
     "removedAt": "2026-12-03T04:06:42.731Z"
   },
   {
