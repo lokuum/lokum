@@ -29,7 +29,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:35.255Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/23/412556_653f_cover@2x-dom-lwowecki-ploczki-gorne.webp",
     "isDirectOwner": true
   },
@@ -63,7 +63,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:39.199Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/13/404668_90be_cover@2x-dom-milicki-piekocin.webp",
     "isDirectOwner": true
   },
@@ -97,7 +97,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:41.799Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/4d/403fe0_e358_cover@2x-dom-lubanski-wlosien.webp",
     "isDirectOwner": true
   },
@@ -131,7 +131,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:41.799Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/41/37/3fce5c_271e_cover@2x-dom-boleslawiecki-golnice.webp",
     "isDirectOwner": true
   },
@@ -165,7 +165,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:41.799Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/3d/3fcde8_5098_cover@2x-dom-zlotoryjski-grodziec.webp",
     "isDirectOwner": true
   },
@@ -199,7 +199,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:44.439Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/57/44/3fcd24_d877_cover@2x-dom-boleslawiecki-milikow.webp",
     "isDirectOwner": true
   },
@@ -233,7 +233,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:44.439Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/37/78/3ff11e_76bc_cover@2x-dom-trzebnicki-maluszyn.webp",
     "isDirectOwner": true
   },
@@ -267,7 +267,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:04:48.806Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/51/3f1990_7967_cover@2x-dom-kamiennogorski-olszyny.webp",
     "isDirectOwner": true
   },
@@ -306,44 +306,10 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:04:53.090Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/7b/3e0130_77de_cover@2x-dom-lubinski-wiercien.webp",
     "isDirectOwner": true,
     "previousPrice": 330000
-  },
-  {
-    "id": "adresowo-4025908",
-    "source": "adresowo",
-    "sourceId": "4025908",
-    "sourceUrl": "https://adresowo.pl/o/dom-mirsk-giebultow-200-m2-c7n6n1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Giebułtów",
-    "voivodeship": "dolnoslaskie",
-    "county": "lwowecki",
-    "city": "Giebułtów",
-    "coordinates": {
-      "lat": 51.11650014777333,
-      "lng": 15.590327166425018
-    },
-    "isNearBorder": true,
-    "areaM2": 200,
-    "currentPrice": 999000,
-    "currentPricePerM2": 4995,
-    "initialPrice": 999000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 999000,
-        "pricePerM2": 4995
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:04:55.217Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/28/3d/3d6e34_e722_cover@2x-dom-lwowecki-giebultow.webp",
-    "isDirectOwner": true
   },
   {
     "id": "adresowo-3923016",
@@ -375,7 +341,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:00.516Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/1d/3bdc48_9f2f_cover@2x-dom-milicki-bartniki.webp",
     "isDirectOwner": true
   },
@@ -410,7 +376,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:00.516Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2b/33/3bc782_440b_cover@2x-dom-lubinski-siedlce.webp",
     "isDirectOwner": true
   },
@@ -449,7 +415,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:05:03.062Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/24/60/3a3cae_f2de_cover@2x-dom-klodzki-roztoki.webp",
     "isDirectOwner": true,
     "previousPrice": 250000
@@ -484,7 +450,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:03.062Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/3d/399ce8_dcb4_cover@2x-dom-legnicki-lasowice.webp",
     "isDirectOwner": true
   },
@@ -518,7 +484,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:03.062Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/44/75/3976c0_783f_cover@2x-dom-dzierzoniowski-jazwina.webp",
     "isDirectOwner": true
   },
@@ -557,7 +523,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:05:03.062Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/6f/390e6e_2921_cover@2x-dom-swidnicki-marcinowice.webp",
     "isDirectOwner": true,
     "previousPrice": 590000
@@ -593,7 +559,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:04.677Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/46/66/35d152_6e1e_cover@2x-dom-legnicki-siedliska.webp",
     "isDirectOwner": true
   },
@@ -627,7 +593,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:07.162Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/73/341e40_9bc0_cover@2x-dom-karkonoski-ploszczyna.webp",
     "isDirectOwner": true
   },
@@ -661,7 +627,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:07.162Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/3c/33ce4e_6f2c_cover@2x-dom-klodzki-stary-wielislaw.webp",
     "isDirectOwner": true
   },
@@ -695,7 +661,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:07.162Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/14/32a9ea_eeb6_cover@2x-dom-polkowicki-bucze.webp",
     "isDirectOwner": true
   },
@@ -729,7 +695,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:09.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/75/68/2a7e4e_5815_cover@2x-dom-trzebnicki-radlow.webp",
     "isDirectOwner": true
   },
@@ -763,7 +729,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:09.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2b/2c/1f7476_7d80_cover@2x-dom-gorowski-czeladz-wielka.webp",
     "isDirectOwner": true
   },
@@ -803,7 +769,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:05:09.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/16/31/1ad09f_5373_cover@2x-dom-karkonoski-myslakowice.webp",
     "isDirectOwner": true,
     "previousPrice": 1300000
@@ -838,7 +804,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:09.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4c/22/18c089_3763_cover@2x-dom-strzelinski-wiazow.webp",
     "isDirectOwner": true
   },
@@ -872,7 +838,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:05:09.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/25/98ef9_532b_cover@2x-dom-zlotoryjski-uniejowice.webp",
     "isDirectOwner": true
   },
@@ -907,7 +873,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T10:51:20.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6ImUycGI3cHRoZzFzZC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.K8bWdXJ4J4kl66LjYZPFxaqD7X8WzAS9Iy8UXRPiwjM/image;s=655x491;q=80",
     "isDirectOwner": true
   },
@@ -941,7 +907,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-14T12:25:17.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6ImJ4OGZvbWZxOXV1dDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.J58xVXOVmvjI-8wjh9V6ih9A0TkAq2vevHfqSVWOQuc/image;s=655x491;q=80",
     "isDirectOwner": false
   },
@@ -976,7 +942,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:34.139Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5a/53/40ffa4_6900_cover@2x-dzialka-siedliskowa-trzebnicki-lubnow.webp",
     "isDirectOwner": true
   },
@@ -1021,7 +987,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:34.139Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/25/40ee22_3b97_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
     "isDirectOwner": true,
     "previousPrice": 570000
@@ -1057,7 +1023,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:36.154Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/26/11/40ad7e_4ede_cover@2x-dzialka-budowlana-trzebnicki-roscislawice.webp",
     "isDirectOwner": true
   },
@@ -1096,7 +1062,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:36.154Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/6a/40c3ae_90a8_cover@2x-dzialka-siedliskowa-trzebnicki-gluchow-dolny.webp",
     "isDirectOwner": true,
     "previousPrice": 389000
@@ -1132,7 +1098,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:37.684Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/4b/409e78_d882_cover@2x-dzialka-siedliskowa-boleslawiecki-nowa-kuznia.webp",
     "isDirectOwner": true
   },
@@ -1166,7 +1132,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:37.684Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/40/409a94_e529_cover@2x-dzialka-budowlana-sredzki-proszkow.webp",
     "isDirectOwner": true
   },
@@ -1205,7 +1171,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:39.299Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7c/6d/4087d6_e3aa_cover@2x-dzialka-rolna-wroclawski-stradow.webp",
     "isDirectOwner": true,
     "previousPrice": 220000
@@ -1240,7 +1206,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:39.299Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4f/51/4084f8_93ed_cover@2x-dzialka-siedliskowa-trzebnicki-skotniki.webp",
     "isDirectOwner": true
   },
@@ -1274,7 +1240,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:39.299Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/30/26/407214_bdd1_cover@2x-dzialka-rolno-budowlana-dzierzoniowski-mlynica.webp",
     "isDirectOwner": true
   },
@@ -1308,7 +1274,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:40.881Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3a/38/3fce7a_4079_cover@2x-dzialka-budowlana-zlotoryjski-grodziec.webp",
     "isDirectOwner": true
   },
@@ -1342,7 +1308,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:40.881Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3d/3c/3fce16_4c00_cover@2x-dzialka-rolna-boleslawiecki-wartowice.webp",
     "isDirectOwner": true
   },
@@ -1376,7 +1342,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:40.881Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2a/46/3fb24e_73c5_cover@2x-dzialka-siedliskowa-wroclawski-zachowice.webp",
     "isDirectOwner": true
   },
@@ -1411,7 +1377,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:40.881Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/13/40344e_aae2_cover@2x-dzialka-siedliskowa-trzebnicki-radziadz.webp",
     "isDirectOwner": true
   },
@@ -1446,7 +1412,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:42.412Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6a/66/4021ec_d784_cover@2x-dzialka-siedliskowa-wroclawski-mokronos-gorny.webp",
     "isDirectOwner": true
   },
@@ -1481,7 +1447,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:42.412Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/57/61/401e90_91b1_cover@2x-dzialka-inna-trzebnicki-osolin.webp",
     "isDirectOwner": true
   },
@@ -1515,7 +1481,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:44.987Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/3c/3e6424_bc68_cover@2x-dzialka-siedliskowa-jaworski-sobolew.webp",
     "isDirectOwner": true
   },
@@ -1549,7 +1515,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:44.987Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1a/5a/3fc982_6a7a_cover@2x-dzialka-inwestycyjna-klodzki-wilkanow.webp",
     "isDirectOwner": true
   },
@@ -1583,7 +1549,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/67/3fb05e_eae9_cover@2x-dzialka-budowlana-wolowski-krzydlina-mala.webp",
     "isDirectOwner": true
   },
@@ -1617,7 +1583,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/43/15/3fa8f0_e025_cover@2x-dzialka-budowlana-jaworski-muchow.webp",
     "isDirectOwner": true
   },
@@ -1651,7 +1617,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4a/29/3fa890_8852_cover@2x-dzialka-rolna-polkowicki-wierzchowice.webp",
     "isDirectOwner": true
   },
@@ -1686,7 +1652,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/5b/3e0b08_ccff_cover@2x-dzialka-rolno-budowlana-klodzki-dworki.webp",
     "isDirectOwner": true
   },
@@ -1720,7 +1686,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/7b/37654a_ea4f_cover@2x-dzialka-rolno-budowlana-dzierzoniowski-kielczyn.webp",
     "isDirectOwner": true
   },
@@ -1754,7 +1720,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/14/376542_7459_cover@2x-dzialka-siedliskowa-dzierzoniowski-kielczyn.webp",
     "isDirectOwner": true
   },
@@ -1788,7 +1754,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1b/5a/3f97c4_a021_cover@2x-dzialka-siedliskowa-olesnicki-ligota-wielka.webp",
     "isDirectOwner": true
   },
@@ -1827,7 +1793,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/52/5f/3f93dc_8e21_cover@2x-dzialka-siedliskowa-lwowecki-giebultow.webp",
     "isDirectOwner": true,
     "previousPrice": 765000
@@ -1863,7 +1829,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:47.649Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/44/6a/3f8cc2_7403_cover@2x-dzialka-rolna-olawski-gredzina.webp",
     "isDirectOwner": true
   },
@@ -1902,7 +1868,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:49.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/38/6e/3f380c_b137_cover@2x-dzialka-siedliskowa-trzebnicki-kryniczno.webp",
     "isDirectOwner": true,
     "previousPrice": 450000
@@ -1937,7 +1903,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:52.286Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1c/72/3f1246_6c9a_cover@2x-dzialka-rolna-klodzki-raszkow.webp",
     "isDirectOwner": true
   },
@@ -1971,7 +1937,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:52.286Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/26/75/3f0a2c_a9c6_cover@2x-dzialka-rolno-budowlana-lubanski-henrykow-lubanski.webp",
     "isDirectOwner": true
   },
@@ -2005,7 +1971,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:52.286Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/3d/3ef616_982b_cover@2x-dzialka-siedliskowa-trzebnicki-wilkowa.webp",
     "isDirectOwner": true
   },
@@ -2040,7 +2006,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:54.511Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/64/61/3e92dc_d803_cover@2x-dzialka-budowlana-trzebnicki-radziadz.webp",
     "isDirectOwner": true
   },
@@ -2084,7 +2050,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:54.511Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7c/6f/3e8b3c_37c3_cover@2x-dzialka-rolna-wroclawski-bogdaszowice.webp",
     "isDirectOwner": true,
     "previousPrice": 89000
@@ -2124,7 +2090,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:54.511Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3b/15/3e6e60_e2d7_cover@2x-dzialka-siedliskowa-wroclawski-wilczkow.webp",
     "isDirectOwner": true,
     "previousPrice": 1150000
@@ -2159,7 +2125,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:54.511Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/57/2a/3e4e48_c800_cover@2x-dzialka-siedliskowa-jaworski-piotrowice.webp",
     "isDirectOwner": true
   },
@@ -2204,7 +2170,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:07:56.425Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1b/30/3e0f4e_ced4_cover@2x-dzialka-siedliskowa-walbrzyski-walim.webp",
     "isDirectOwner": true,
     "previousPrice": 1300000
@@ -2240,7 +2206,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:07:56.425Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/59/3dcf38_589d_cover@2x-dzialka-siedliskowa-sredzki-komorniki.webp",
     "isDirectOwner": true
   },
@@ -2275,7 +2241,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:01.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/36/70/3d4142_484b_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
     "isDirectOwner": true
   },
@@ -2309,7 +2275,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:01.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7a/40/3d3c76_514f_cover@2x-dzialka-budowlana-wolowski-mikorzyce.webp",
     "isDirectOwner": true
   },
@@ -2343,7 +2309,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:01.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7e/34/3d31a6_7e8f_cover@2x-dzialka-rekreacyjna-strzelinski-kaszowka.webp",
     "isDirectOwner": true
   },
@@ -2377,7 +2343,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:03.554Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/22/6a/3caeca_8f62_cover@2x-dzialka-inwestycyjna-wroclawski-wojnowice.webp",
     "isDirectOwner": true
   },
@@ -2411,7 +2377,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:03.554Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2a/7b/3cae06_3e13_cover@2x-dzialka-rolno-budowlana-zlotoryjski-olszanica.webp",
     "isDirectOwner": true
   },
@@ -2446,7 +2412,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:03.554Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/60/26/3c994c_deab_cover@2x-dzialka-budowlana-wolowski-winsko.webp",
     "isDirectOwner": true
   },
@@ -2480,7 +2446,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:03.554Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/76/2a/3c2efa_9ff4_cover@2x-dzialka-siedliskowa-zabkowicki-niedzwiednik.webp",
     "isDirectOwner": true
   },
@@ -2515,7 +2481,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:05.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5c/4a/2a2272_b23a_cover@2x-dzialka-budowlana-olawski-brzezinki.webp",
     "isDirectOwner": true
   },
@@ -2549,7 +2515,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:05.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/63/3bb2cc_e24b_cover@2x-dzialka-inwestycyjna-wroclawski-zachowice.webp",
     "isDirectOwner": true
   },
@@ -2569,23 +2535,29 @@
     },
     "isNearBorder": false,
     "areaM2": 1301,
-    "currentPrice": 650000,
-    "currentPricePerM2": 499.62,
+    "currentPrice": 600000,
+    "currentPricePerM2": 461.18,
     "initialPrice": 650000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
+    "priceChangeAmount": -50000,
+    "priceChangePercent": -7.7,
     "priceHistory": [
       {
         "date": "2026-09-24",
         "price": 650000,
         "pricePerM2": 499.62
+      },
+      {
+        "date": "2026-12-19",
+        "price": 600000,
+        "pricePerM2": 461.18
       }
     ],
-    "status": "active",
+    "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:08:05.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/54/3ba276_c273_cover@2x-dzialka-wroclawski-mokronos-gorny.webp",
-    "isDirectOwner": true
+    "isDirectOwner": true,
+    "previousPrice": 650000
   },
   {
     "id": "adresowo-3905442",
@@ -2617,7 +2589,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:05.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/3f/3b97a2_5abf_cover@2x-dzialka-rolna-strzelinski-wiazow.webp",
     "isDirectOwner": true
   },
@@ -2651,7 +2623,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:05.099Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1b/56/3b81ac_d0eb_cover@2x-dzialka-inna-klodzki-jaworek.webp",
     "isDirectOwner": true
   },
@@ -2686,7 +2658,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:06.752Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/58/7d/3b5692_9a8e_cover@2x-dzialka-siedliskowa-wroclawski-bogdaszowice.webp",
     "isDirectOwner": true
   },
@@ -2720,7 +2692,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:06.752Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/70/4d/3b25da_9406_cover@2x-dzialka-budowlana-klodzki-wilkanow.webp",
     "isDirectOwner": true
   },
@@ -2754,7 +2726,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:06.752Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/51/39/3ad304_c136_cover@2x-dzialka-siedliskowa-olawski-jaczkowice.webp",
     "isDirectOwner": true
   },
@@ -2789,7 +2761,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:09.089Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/24/3a9066_63b0_cover@2x-dzialka-budowlana-sredzki-debice.webp",
     "isDirectOwner": true
   },
@@ -2823,7 +2795,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:09.089Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/47/7f/3a3e56_fa11_cover@2x-dzialka-siedliskowa-wroclawski-zerniki-wroclawskie.webp",
     "isDirectOwner": true
   },
@@ -2863,7 +2835,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:08:10.604Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/49/46/3995fa_5ad9_cover@2x-dzialka-siedliskowa-dzierzoniowski-pieszyce.webp",
     "isDirectOwner": true,
     "previousPrice": 619000
@@ -2898,7 +2870,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:10.604Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6f/11/39927e_ef4a_cover@2x-dzialka-rolno-budowlana-trzebnicki-peciszow.webp",
     "isDirectOwner": true
   },
@@ -2933,7 +2905,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:10.604Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/25/7f/394d3e_e6c8_cover@2x-dzialka-siedliskowa-wroclawski-keblowice.webp",
     "isDirectOwner": true
   },
@@ -2967,7 +2939,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:10.604Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/21/393d12_c4be_cover@2x-dzialka-siedliskowa-walbrzyski-niedzwiedzica.webp",
     "isDirectOwner": true
   },
@@ -3001,7 +2973,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:12.705Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/27/4c/38903c_4e72_cover@2x-dzialka-wroclawski-miroslawice.webp",
     "isDirectOwner": true
   },
@@ -3035,7 +3007,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:12.705Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3f/14/387f86_6ded_cover@2x-dzialka-budowlana-olesnicki-jenkowice.webp",
     "isDirectOwner": true
   },
@@ -3074,7 +3046,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-24T20:08:12.705Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/17/385ab8_bfc4_cover@2x-dzialka-siedliskowa-trzebnicki-radlow.webp",
     "isDirectOwner": true,
     "previousPrice": 380000
@@ -3110,7 +3082,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:14.909Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/11/18/37f7e2_509f_cover@2x-dzialka-siedliskowa-wroclawski-zachowice.webp",
     "isDirectOwner": true
   },
@@ -3145,7 +3117,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:14.909Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/52/37f7c6_7f26_cover@2x-dzialka-siedliskowa-wroclawski-zachowice.webp",
     "isDirectOwner": true
   },
@@ -3179,7 +3151,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:14.909Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7b/6b/37d2b4_5a9e_cover@2x-dzialka-siedliskowa-karkonoski-rybnica.webp",
     "isDirectOwner": true
   },
@@ -3213,7 +3185,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:14.909Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/55/76/378f1e_ec8d_cover@2x-dzialka-siedliskowa-swidnicki-wiry.webp",
     "isDirectOwner": true
   },
@@ -3247,7 +3219,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:14.909Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/43/36fbec_d981_cover@2x-dzialka-rolno-budowlana-walbrzyski-grzedy-gorne.webp",
     "isDirectOwner": true
   },
@@ -3286,7 +3258,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:08:17.491Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/72/5b/36a56a_9f3b_cover@2x-dzialka-dzierzoniowski-wilkow-wielki.webp",
     "isDirectOwner": true,
     "previousPrice": 600000
@@ -3322,7 +3294,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:17.491Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/7d/366c2c_b95b_cover@2x-dzialka-siedliskowa-wroclawski-bogdaszowice.webp",
     "isDirectOwner": true
   },
@@ -3356,7 +3328,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:17.491Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/31/365c1e_f766_cover@2x-dzialka-budowlana-trzebnicki-skokowa.webp",
     "isDirectOwner": true
   },
@@ -3391,7 +3363,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:17.491Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6c/3d/3649d8_3bbe_cover@2x-dzialka-siedliskowa-trzebnicki-skokowa.webp",
     "isDirectOwner": true
   },
@@ -3425,7 +3397,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:17.491Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/14/11/3643ce_fe7c_cover@2x-dzialka-siedliskowa-boleslawiecki-nowogrodziec.webp",
     "isDirectOwner": true
   },
@@ -3459,7 +3431,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:19.828Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/66/53/350314_9231_cover@2x-dzialka-siedliskowa-wroclawski-mokronos-gorny.webp",
     "isDirectOwner": true
   },
@@ -3493,7 +3465,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:19.828Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/31/76/34b606_e908_cover@2x-dzialka-siedliskowa-wroclawski-dlugoleka.webp",
     "isDirectOwner": true
   },
@@ -3527,7 +3499,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:19.828Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3e/1b/347628_f8f0_cover@2x-dzialka-siedliskowa-milicki-dziewietlin.webp",
     "isDirectOwner": true
   },
@@ -3561,7 +3533,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:19.828Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3d/75/341632_9e42_cover@2x-dzialka-rolno-budowlana-strzelinski-sarby.webp",
     "isDirectOwner": true
   },
@@ -3595,7 +3567,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/23/77/33cd60_a3ac_cover@2x-dzialka-budowlana-gorowski-jastrzebia.webp",
     "isDirectOwner": true
   },
@@ -3630,7 +3602,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/74/75/33ca2e_487f_cover@2x-dzialka-siedliskowa-wroclawski-ksieginice.webp",
     "isDirectOwner": true
   },
@@ -3664,7 +3636,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/37/7c/33c9ec_e1ee_cover@2x-dzialka-budowlana-zabkowicki-budzow.webp",
     "isDirectOwner": true
   },
@@ -3698,7 +3670,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7f/5c/33c56a_ce53_cover@2x-dzialka-budowlana-swidnicki-strzelce.webp",
     "isDirectOwner": true
   },
@@ -3732,7 +3704,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/78/50/330230_e9e9_cover@2x-dzialka-rolno-budowlana-dzierzoniowski-ksiaznica.webp",
     "isDirectOwner": true
   },
@@ -3766,7 +3738,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5c/4b/328784_bb6e_cover@2x-dzialka-siedliskowa-wroclawski-stary-sleszow.webp",
     "isDirectOwner": true
   },
@@ -3800,7 +3772,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:21.873Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/50/4f/322a32_fe3f_cover@2x-dzialka-rolno-budowlana-swidnicki-zebrzydow.webp",
     "isDirectOwner": true
   },
@@ -3839,7 +3811,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/41/26/321bfc_37b4_cover@2x-dzialka-siedliskowa-strzelinski-brzezica.webp",
     "isDirectOwner": true,
     "previousPrice": 67000
@@ -3875,7 +3847,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2d/42/320d2a_471c_cover@2x-dzialka-rolno-budowlana-wroclawski-domaslaw.webp",
     "isDirectOwner": true
   },
@@ -3909,7 +3881,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1c/4d/31f2d2_d0bc_cover@2x-dzialka-siedliskowa-milicki-postolin.webp",
     "isDirectOwner": true
   },
@@ -3944,7 +3916,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/35/56/31e8e0_b2bf_cover@2x-dzialka-siedliskowa-trzebnicki-kryniczno.webp",
     "isDirectOwner": true
   },
@@ -3979,7 +3951,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/2b/1e/311c82_6555_cover@2x-dzialka-siedliskowa-trzebnicki-kryniczno.webp",
     "isDirectOwner": true
   },
@@ -4013,7 +3985,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1a/10/30f462_a0f9_cover@2x-dzialka-rolna-zabkowicki-starczow.webp",
     "isDirectOwner": true
   },
@@ -4048,7 +4020,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:23.635Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1f/5e/30bf86_2c14_cover@2x-dzialka-siedliskowa-klodzki-bystrzyca-klodzka.webp",
     "isDirectOwner": true
   },
@@ -4082,7 +4054,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/67/18/2fc688_2efc_cover@2x-dzialka-siedliskowa-olesnicki-bukowinka.webp",
     "isDirectOwner": true
   },
@@ -4117,7 +4089,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/59/64/2f7764_6a37_cover@2x-dzialka-budowlana-wroclawski-bogunow.webp",
     "isDirectOwner": true
   },
@@ -4151,7 +4123,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6b/1e/2f22f8_fe8c_cover@2x-dzialka-budowlana-lubanski-wolimierz.webp",
     "isDirectOwner": true
   },
@@ -4185,7 +4157,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/40/15/2f14ba_67c3_cover@2x-dzialka-siedliskowa-klodzki-poniatow.webp",
     "isDirectOwner": true
   },
@@ -4219,7 +4191,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/62/22/2e953c_b5c4_cover@2x-dzialka-siedliskowa-zlotoryjski-nowy-kosciol.webp",
     "isDirectOwner": true
   },
@@ -4253,7 +4225,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4f/15/2e325e_b508_cover@2x-dzialka-budowlana-boleslawiecki-warta-boleslawiecka.webp",
     "isDirectOwner": true
   },
@@ -4288,7 +4260,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:26.289Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/7a/2c/2dfc9c_bd04_cover@2x-dzialka-siedliskowa-wroclawski-zerniki-wroclawskie.webp",
     "isDirectOwner": true
   },
@@ -4322,7 +4294,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/56/22/2daa9a_9f98_cover@2x-dzialka-siedliskowa-lwowecki-oleszna-podgorska.webp",
     "isDirectOwner": true
   },
@@ -4356,7 +4328,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/5c/2cfefc_f623_cover@2x-dzialka-siedliskowa-legnicki-grzybiany.webp",
     "isDirectOwner": true
   },
@@ -4390,7 +4362,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3a/59/2cb77e_a0c1_cover@2x-dzialka-rolno-budowlana-trzebnicki-ludgierzowice.webp",
     "isDirectOwner": true
   },
@@ -4424,7 +4396,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3c/56/2cb1c6_d6ea_cover@2x-dzialka-lesna-trzebnicki-kuzniczysko.webp",
     "isDirectOwner": true
   },
@@ -4459,7 +4431,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/4d/6f/2ca34c_841b_cover@2x-dzialka-budowlana-klodzki-ludwikowice-klodzkie.webp",
     "isDirectOwner": true
   },
@@ -4493,7 +4465,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/79/18/2ca2ce_ff40_cover@2x-dzialka-siedliskowa-lwowecki-mroczkowice.webp",
     "isDirectOwner": true
   },
@@ -4527,7 +4499,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1a/2a/2c7002_a2ee_cover@2x-dzialka-siedliskowa-trzebnicki-taczow-maly.webp",
     "isDirectOwner": true
   },
@@ -4561,7 +4533,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5b/3a/2c4728_9262_cover@2x-dzialka-siedliskowa-klodzki-ludwikowice-klodzkie.webp",
     "isDirectOwner": true
   },
@@ -4595,7 +4567,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/6b/2c3810_59fe_cover@2x-dzialka-siedliskowa-wroclawski-bogdaszowice.webp",
     "isDirectOwner": true
   },
@@ -4630,7 +4602,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:28.783Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/28/66/2bf3c4_ba8c_cover@2x-dzialka-rolno-budowlana-dzierzoniowski-ostroszowice.webp",
     "isDirectOwner": true
   },
@@ -4664,7 +4636,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:30.857Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/63/24/29ffec_6539_cover@2x-dzialka-budowlana-milicki-sulow.webp",
     "isDirectOwner": true
   },
@@ -4698,7 +4670,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:30.857Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/48/7d/29b028_ef2b_cover@2x-dzialka-siedliskowa-wroclawski-krolikowice.webp",
     "isDirectOwner": true
   },
@@ -4732,7 +4704,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:30.857Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/54/2b/296ada_bb25_cover@2x-dzialka-rolno-budowlana-dzierzoniowski-wloki.webp",
     "isDirectOwner": true
   },
@@ -4766,7 +4738,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:33.045Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/3d/3b/28c468_edb1_cover@2x-dzialka-rolna-swidnicki-gogolow.webp",
     "isDirectOwner": true
   },
@@ -4800,7 +4772,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-24T20:08:33.045Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5f/2a/282a24_9491_cover@2x-dzialka-siedliskowa-lubinski-krzeczyn-maly.webp",
     "isDirectOwner": true
   },
@@ -4834,7 +4806,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-09-29T10:21:26.226Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/34/13/41472c_b52c_cover@2x-dzialka-siedliskowa-wroclawski-okrzeszyce.webp",
     "isDirectOwner": true
   },
@@ -4874,7 +4846,7 @@
     ],
     "status": "price_drop",
     "firstSeenAt": "2026-09-30T10:13:36.919Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/33/6a/414f5c_7c2f_cover@2x-dzialka-rolno-budowlana-wroclawski-rekow.webp",
     "isDirectOwner": true,
     "previousPrice": 255000
@@ -4909,7 +4881,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-01T10:41:12.318Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/6d/34/4154ba_883f_cover@2x-dzialka-siedliskowa-zabkowicki-cieplowody.webp",
     "isDirectOwner": true
   },
@@ -4944,7 +4916,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-02T10:14:19.935Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/21/17/415eac_6c35_cover@2x-dom-legnicki-taczalin.webp",
     "isDirectOwner": true
   },
@@ -4978,7 +4950,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-07T10:47:09.061Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/5d/75/417732_a1d5_cover@2x-dom-klodzki-wojborz.webp",
     "isDirectOwner": true
   },
@@ -5012,7 +4984,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-08T11:05:56.412Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/61/18/4179ba_f236_cover@2x-dom-boleslawiecki-gosciszow.webp",
     "isDirectOwner": true
   },
@@ -5046,7 +5018,7 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-09T11:05:06.802Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/1d/28/41849e_a523_cover@2x-dom-klodzki-chocieszow.webp",
     "isDirectOwner": true
   },
@@ -5085,7 +5057,7 @@
     ],
     "status": "price_increase",
     "firstSeenAt": "2026-09-23T19:52:17.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6ImhsMWttNmQxYWt1MDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.KlVUV7hxKx00wjslpvZbwzpRvQvKn46dYTphSmxfEJU/image;s=655x491;q=80",
     "isDirectOwner": false,
     "previousPrice": 67777
@@ -5120,8 +5092,1911 @@
     ],
     "status": "active",
     "firstSeenAt": "2026-10-22T09:07:35.299Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
     "imageUrl": "https://s2.adresowa.pl/oi/69/10/41d076_a497_cover@2x-dzialka-budowlana-lubanski-swiecie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4331336",
+    "source": "adresowo",
+    "sourceId": "4331336",
+    "sourceUrl": "https://adresowo.pl/o/dom-podgorzyn-zachelmie-500-m2-a3p0j8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Zachełmie",
+    "voivodeship": "dolnoslaskie",
+    "county": "karkonoski",
+    "city": "Zachełmie",
+    "coordinates": {
+      "lat": 50.84779256758233,
+      "lng": 15.64516230326776
+    },
+    "isNearBorder": true,
+    "areaM2": 500,
+    "currentPrice": 5500000,
+    "currentPricePerM2": 11000,
+    "initialPrice": 5500000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-02",
+        "price": 5500000,
+        "pricePerM2": 11000
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-02T11:56:04.521Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/1c/17/421748_8b56_cover@2x-dom-karkonoski-zachelmie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-2430536",
+    "source": "adresowo",
+    "sourceId": "2430536",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-siechnice-zerniki-wroclawskie-ul-debowa-g0r1l4",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Żerniki Wrocławskie, ul. Dębowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Żerniki Wrocławskie",
+    "street": "ul. Dębowa",
+    "coordinates": {
+      "lat": 51.107915132935,
+      "lng": 17.04458768709946
+    },
+    "isNearBorder": false,
+    "areaM2": 907,
+    "currentPrice": 659000,
+    "currentPricePerM2": 726.57,
+    "initialPrice": 659000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 659000,
+        "pricePerM2": 726.57
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:07:49.692Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/25/16/251648_f5d5_cover@2x-dzialka-siedliskowa-wroclawski-zerniki-wroclawskie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-1707685",
+    "source": "adresowo",
+    "sourceId": "1707685",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-olesnica-ligota-wielka-2-ha-p9u3g3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Ligota Wielka",
+    "voivodeship": "dolnoslaskie",
+    "county": "olesnicki",
+    "city": "Ligota Wielka",
+    "coordinates": {
+      "lat": 51.21474464582748,
+      "lng": 17.37105837773952
+    },
+    "isNearBorder": false,
+    "areaM2": 29000,
+    "currentPrice": 750000,
+    "currentPricePerM2": 25.86,
+    "initialPrice": 750000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 750000,
+        "pricePerM2": 25.86
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:07:49.692Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/2f/17/1a0ea5_b9a2_cover@2x-dzialka-rolna-olesnicki-ligota-wielka.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4333912",
+    "source": "adresowo",
+    "sourceId": "4333912",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-smolec-ul-tatarakowa-n6f9m7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Smolec, ul. Tatarakowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Smolec",
+    "street": "ul. Tatarakowa",
+    "coordinates": {
+      "lat": 51.10517203514969,
+      "lng": 17.03507679224177
+    },
+    "isNearBorder": false,
+    "areaM2": 10200,
+    "currentPrice": 1380000,
+    "currentPricePerM2": 135.29,
+    "initialPrice": 1380000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-04",
+        "price": 1380000,
+        "pricePerM2": 135.29
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-04T11:50:38.823Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/2c/7a/422158_7b67_cover@2x-dzialka-siedliskowa-wroclawski-smolec.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4339040",
+    "source": "adresowo",
+    "sourceId": "4339040",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-smolec-ul-lesna-b1l3k4",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Smolec, ul. Leśna",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Smolec",
+    "street": "ul. Leśna",
+    "coordinates": {
+      "lat": 51.11322022766874,
+      "lng": 17.035502504412225
+    },
+    "isNearBorder": false,
+    "areaM2": 3000,
+    "currentPrice": 410000,
+    "currentPricePerM2": 136.67,
+    "initialPrice": 410000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-08",
+        "price": 410000,
+        "pricePerM2": 136.67
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-08T11:00:49.212Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/1f/6b/423560_c85d_cover@2x-dzialka-siedliskowa-wroclawski-smolec.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4343002",
+    "source": "adresowo",
+    "sourceId": "4343002",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-marcinowice-myslakow-brak-c0b5n1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Mysłaków, brak",
+    "voivodeship": "dolnoslaskie",
+    "county": "swidnicki",
+    "city": "Mysłaków",
+    "street": "brak",
+    "coordinates": {
+      "lat": 50.83987557287997,
+      "lng": 16.489380272893577
+    },
+    "isNearBorder": false,
+    "areaM2": 9980,
+    "currentPrice": 379000,
+    "currentPricePerM2": 37.98,
+    "initialPrice": 379000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-11",
+        "price": 379000,
+        "pricePerM2": 37.98
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-11T11:41:05.194Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/34/79/4244da_697e_cover@2x-dzialka-siedliskowa-swidnicki-myslakow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4282742",
+    "source": "adresowo",
+    "sourceId": "4282742",
+    "sourceUrl": "https://adresowo.pl/o/dom-osiecznica-tomislaw-140-m2-w4q0k8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Tomisław",
+    "voivodeship": "dolnoslaskie",
+    "county": "boleslawiecki",
+    "city": "Tomisław",
+    "coordinates": {
+      "lat": 51.27201042240051,
+      "lng": 15.562232499647266
+    },
+    "isNearBorder": false,
+    "areaM2": 140,
+    "currentPrice": 400000,
+    "currentPricePerM2": 2857.14,
+    "initialPrice": 400000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 400000,
+        "pricePerM2": 2857.14
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-16T12:22:10.729Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/69/76/415976_5093_cover@2x-dom-boleslawiecki-tomislaw.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-3018368",
+    "source": "adresowo",
+    "sourceId": "3018368",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-sokolniki-3-000-m2-x4y6f1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Sokolniki",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Sokolniki",
+    "coordinates": {
+      "lat": 51.10494546439301,
+      "lng": 17.033481354360855
+    },
+    "isNearBorder": false,
+    "areaM2": 3000,
+    "currentPrice": 450000,
+    "currentPricePerM2": 150,
+    "initialPrice": 450000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-16",
+        "price": 450000,
+        "pricePerM2": 150
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-16T12:24:20.318Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/12/20/2e0e80_7bcb_cover@2x-dzialka-siedliskowa-wroclawski-sokolniki.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4349498",
+    "source": "adresowo",
+    "sourceId": "4349498",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-chojnow-biskupin-3-000-m2-p1i1g6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Biskupin",
+    "voivodeship": "dolnoslaskie",
+    "county": "legnicki",
+    "city": "Biskupin",
+    "coordinates": {
+      "lat": 51.20532221492055,
+      "lng": 16.164320952187012
+    },
+    "isNearBorder": false,
+    "areaM2": 3000,
+    "currentPrice": 120000,
+    "currentPricePerM2": 40,
+    "initialPrice": 120000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-17",
+        "price": 120000,
+        "pricePerM2": 40
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-17T12:43:58.569Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/77/16/425e3a_835e_cover@2x-dzialka-siedliskowa-legnicki-biskupin.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4352352",
+    "source": "adresowo",
+    "sourceId": "4352352",
+    "sourceUrl": "https://adresowo.pl/o/dom-mirsk-giebultow-130-m2-d3n3p9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Giebułtów, Augustów",
+    "voivodeship": "dolnoslaskie",
+    "county": "lwowecki",
+    "city": "Giebułtów",
+    "street": "Augustów",
+    "coordinates": {
+      "lat": 51.112155221473095,
+      "lng": 15.574990940919156
+    },
+    "isNearBorder": true,
+    "areaM2": 130,
+    "currentPrice": 355000,
+    "currentPricePerM2": 2730.77,
+    "initialPrice": 355000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 355000,
+        "pricePerM2": 2730.77
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:33:23.409Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/79/48/426960_e204_cover@2x-dom-lwowecki-giebultow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4352026",
+    "source": "adresowo",
+    "sourceId": "4352026",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-kobierzyce-jaszowice-3-000-m2-r5j2k9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Jaszowice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Jaszowice",
+    "coordinates": {
+      "lat": 51.10197218691107,
+      "lng": 17.04455499250751
+    },
+    "isNearBorder": false,
+    "areaM2": 3000,
+    "currentPrice": 300000,
+    "currentPricePerM2": 100,
+    "initialPrice": 300000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 300000,
+        "pricePerM2": 100
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:18.079Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/14/53/42681a_5d7e_cover@2x-dzialka-siedliskowa-wroclawski-jaszowice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4352008",
+    "source": "adresowo",
+    "sourceId": "4352008",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-zorawina-jaroslawice-7-000-m2-e1b8m0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Jarosławice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Jarosławice",
+    "coordinates": {
+      "lat": 51.106025379161565,
+      "lng": 17.03379558927867
+    },
+    "isNearBorder": false,
+    "areaM2": 7000,
+    "currentPrice": 483000,
+    "currentPricePerM2": 69,
+    "initialPrice": 483000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 483000,
+        "pricePerM2": 69
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:18.079Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/2c/1d/426808_995a_cover@2x-dzialka-wroclawski-jaroslawice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4351940",
+    "source": "adresowo",
+    "sourceId": "4351940",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-1-ha-r2m9a8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Nowojowice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Nowojowice",
+    "coordinates": {
+      "lat": 51.10551324551183,
+      "lng": 17.035102128087523
+    },
+    "isNearBorder": false,
+    "areaM2": 10700,
+    "currentPrice": 952300,
+    "currentPricePerM2": 89,
+    "initialPrice": 952300,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 952300,
+        "pricePerM2": 89
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:20.944Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/1c/21/4267c4_a4a7_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4351922",
+    "source": "adresowo",
+    "sourceId": "4351922",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-7-500-m2-j7m8t6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Nowojowice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Nowojowice",
+    "coordinates": {
+      "lat": 51.107128299320046,
+      "lng": 17.031182535039807
+    },
+    "isNearBorder": false,
+    "areaM2": 7500,
+    "currentPrice": 667500,
+    "currentPricePerM2": 89,
+    "initialPrice": 667500,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 667500,
+        "pricePerM2": 89
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:20.944Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/42/43/4267b2_9470_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4351916",
+    "source": "adresowo",
+    "sourceId": "4351916",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-kamieniec-zabkowicki-4-906-m2-u7l1a8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Kamieniec Ząbkowicki",
+    "voivodeship": "dolnoslaskie",
+    "county": "zabkowicki",
+    "city": "Kamieniec Ząbkowicki",
+    "coordinates": {
+      "lat": 50.58692926881708,
+      "lng": 16.80320242701303
+    },
+    "isNearBorder": true,
+    "areaM2": 4906,
+    "currentPrice": 89000,
+    "currentPricePerM2": 18.14,
+    "initialPrice": 89000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 89000,
+        "pricePerM2": 18.14
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:20.944Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/32/5c/4267ac_3a9a_cover@2x-dzialka-rolna-zabkowicki-kamieniec-zabkowicki.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4351904",
+    "source": "adresowo",
+    "sourceId": "4351904",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-2-ha-r1k1x5",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Nowojowice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Nowojowice",
+    "coordinates": {
+      "lat": 51.10744286704208,
+      "lng": 17.043064817221268
+    },
+    "isNearBorder": false,
+    "areaM2": 24900,
+    "currentPrice": 1967100,
+    "currentPricePerM2": 79,
+    "initialPrice": 1967100,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 1967100,
+        "pricePerM2": 79
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:20.944Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/42/6d/4267a0_eea4_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4351880",
+    "source": "adresowo",
+    "sourceId": "4351880",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-brzeg-dolny-pogalewo-wielkie-3-ha-b4r8t6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Pogalewo Wielkie",
+    "voivodeship": "dolnoslaskie",
+    "county": "wolowski",
+    "city": "Pogalewo Wielkie",
+    "coordinates": {
+      "lat": 51.32919777355507,
+      "lng": 16.628239232276197
+    },
+    "isNearBorder": false,
+    "areaM2": 37400,
+    "currentPrice": 306680,
+    "currentPricePerM2": 8.2,
+    "initialPrice": 306680,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-18",
+        "price": 306680,
+        "pricePerM2": 8.2
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-18T12:35:20.944Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/2d/77/426788_e164_cover@2x-dzialka-rolna-wolowski-pogalewo-wielkie.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4354934",
+    "source": "adresowo",
+    "sourceId": "4354934",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-klodzko-ul-stanislawa-wyspianskiego-s7d1h4",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Kłodzko Książek, ul. Stanisława Wyspiańskiego",
+    "voivodeship": "dolnoslaskie",
+    "county": "klodzki",
+    "city": "Kłodzko Książek",
+    "street": "ul. Stanisława Wyspiańskiego",
+    "coordinates": {
+      "lat": 50.43463235635885,
+      "lng": 16.647476200867228
+    },
+    "isNearBorder": true,
+    "areaM2": 11200,
+    "currentPrice": 450000,
+    "currentPricePerM2": 40.18,
+    "initialPrice": 450000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-19",
+        "price": 450000,
+        "pricePerM2": 40.18
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-19T12:25:52.619Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/22/4c/427376_811f_cover@2x-dzialka-rolno-budowlana-klodzki-klodzko.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-67903790",
+    "source": "otodom",
+    "sourceId": "67903790",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/rebiszow-dzialka-siedliskowo-budowlana-z-widokiem-na-pogorze-izerskie-ID4AUSq",
+    "propertyType": "habitat",
+    "title": "Rębiszów- działka siedliskowo-budowlana z widokiem na Pogórze Izerskie",
+    "voivodeship": "dolnoslaskie",
+    "county": "lwówecki",
+    "city": "Rębiszów",
+    "coordinates": {
+      "lat": 51.11607480588753,
+      "lng": 15.575246849804557
+    },
+    "isNearBorder": true,
+    "areaM2": 3656,
+    "currentPrice": 299000,
+    "currentPricePerM2": 81.78,
+    "initialPrice": 299000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-04-14",
+        "price": 299000,
+        "pricePerM2": 81.78
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-04-14T07:52:43.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4352080",
+    "source": "adresowo",
+    "sourceId": "4352080",
+    "sourceUrl": "https://adresowo.pl/o/dom-wroclaw-2209-m2-r0m0t8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Wrocław",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Wrocław",
+    "coordinates": {
+      "lat": 51.100702010305426,
+      "lng": 17.046903751420952
+    },
+    "isNearBorder": false,
+    "areaM2": 2209,
+    "currentPrice": 3500000,
+    "currentPricePerM2": 1584.43,
+    "initialPrice": 3500000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 3500000,
+        "pricePerM2": 1584.43
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-23T13:56:30.922Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/5a/2a/426850_473b_cover@2x-dom-wroclaw.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4360582",
+    "source": "adresowo",
+    "sourceId": "4360582",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-strzelin-gosciecice-ul-swierszczowa-q9m0v5",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Gościęcice, ul. Świerszczowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "strzelinski",
+    "city": "Gościęcice",
+    "street": "ul. Świerszczowa",
+    "coordinates": {
+      "lat": 50.784942813775636,
+      "lng": 17.071382944095358
+    },
+    "isNearBorder": false,
+    "areaM2": 3287,
+    "currentPrice": 130000,
+    "currentPricePerM2": 39.55,
+    "initialPrice": 130000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-23",
+        "price": 130000,
+        "pricePerM2": 39.55
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-23T13:58:16.907Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/67/15/428986_6ce8_cover@2x-dzialka-siedliskowa-strzelinski-gosciecice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4362304",
+    "source": "adresowo",
+    "sourceId": "4362304",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-krzeptow-ul-diamentowa-a1x6t1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Krzeptów, ul. Diamentowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Krzeptów",
+    "street": "ul. Diamentowa",
+    "coordinates": {
+      "lat": 51.109052093753476,
+      "lng": 17.047094208813533
+    },
+    "isNearBorder": false,
+    "areaM2": 10000,
+    "currentPrice": 2250000,
+    "currentPricePerM2": 225,
+    "initialPrice": 2250000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-24",
+        "price": 2250000,
+        "pricePerM2": 225
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-24T14:30:50.060Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/6b/3a/429040_9e39_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4366568",
+    "source": "adresowo",
+    "sourceId": "4366568",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-szczytna-wolany-4-926-m2-o4w8r5",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Wolany",
+    "voivodeship": "dolnoslaskie",
+    "county": "klodzki",
+    "city": "Wolany",
+    "coordinates": {
+      "lat": 50.443094629342646,
+      "lng": 16.659686511957688
+    },
+    "isNearBorder": true,
+    "areaM2": 4926,
+    "currentPrice": 120000,
+    "currentPricePerM2": 24.36,
+    "initialPrice": 120000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-26",
+        "price": 120000,
+        "pricePerM2": 24.36
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-26T13:29:13.811Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/14/6c/42a0e8_7f4b_cover@2x-dzialka-siedliskowa-klodzki-wolany.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4167754",
+    "source": "adresowo",
+    "sourceId": "4167754",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-milicz-walkowa-6-567-m2-a6i6c2",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Wałkowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "milicki",
+    "city": "Wałkowa",
+    "coordinates": {
+      "lat": 51.52626827458613,
+      "lng": 17.274503153640147
+    },
+    "isNearBorder": false,
+    "areaM2": 6567,
+    "currentPrice": 399000,
+    "currentPricePerM2": 60.76,
+    "initialPrice": 399000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-26",
+        "price": 399000,
+        "pricePerM2": 60.76
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-26T13:29:37.825Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/6a/6c/3f984a_63c1_cover@2x-dzialka-rolno-budowlana-milicki-walkowa.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-2513950",
+    "source": "adresowo",
+    "sourceId": "2513950",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-msciwojow-godziszowa-2-200-m2-f9y3m7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Godziszowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "jaworski",
+    "city": "Godziszowa",
+    "coordinates": {
+      "lat": 51.051505294138906,
+      "lng": 16.186471185979606
+    },
+    "isNearBorder": false,
+    "areaM2": 2200,
+    "currentPrice": 110000,
+    "currentPricePerM2": 50,
+    "initialPrice": 110000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 110000,
+        "pricePerM2": 50
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:33.045Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/4f/3f/265c1e_3dae_cover@2x-dzialka-budowlana-jaworski-godziszowa.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-2509964",
+    "source": "adresowo",
+    "sourceId": "2509964",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-dlugoleka-siedlec-ul-piaskowa-i0p6j4",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Siedlec, ul. Piaskowa",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Siedlec",
+    "street": "ul. Piaskowa",
+    "coordinates": {
+      "lat": 51.11489881771517,
+      "lng": 17.03072329562373
+    },
+    "isNearBorder": false,
+    "areaM2": 8000,
+    "currentPrice": 1650000,
+    "currentPricePerM2": 206.25,
+    "initialPrice": 1400000,
+    "priceChangeAmount": 250000,
+    "priceChangePercent": 17.9,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 1400000,
+        "pricePerM2": 175
+      },
+      {
+        "date": "2026-10-13",
+        "price": 1650000,
+        "pricePerM2": 206.25
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:33.045Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/33/3f/264c8c_ef2e_cover@2x-dzialka-siedliskowa-wroclawski-siedlec.webp",
+    "isDirectOwner": true,
+    "previousPrice": 1400000
+  },
+  {
+    "id": "adresowo-2509708",
+    "source": "adresowo",
+    "sourceId": "2509708",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-dlugoleka-siedlec-ul-mila-m2v9a8",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Siedlec, ul. Miła",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Siedlec",
+    "street": "ul. Miła",
+    "coordinates": {
+      "lat": 51.10892534758283,
+      "lng": 17.0354122792585
+    },
+    "isNearBorder": false,
+    "areaM2": 5000,
+    "currentPrice": 1450000,
+    "currentPricePerM2": 290,
+    "initialPrice": 1250000,
+    "priceChangeAmount": 200000,
+    "priceChangePercent": 16,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 1250000,
+        "pricePerM2": 250
+      },
+      {
+        "date": "2026-10-13",
+        "price": 1450000,
+        "pricePerM2": 290
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:35.568Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/5f/58/264b8c_3a24_cover@2x-dzialka-siedliskowa-wroclawski-siedlec.webp",
+    "isDirectOwner": true,
+    "previousPrice": 1250000
+  },
+  {
+    "id": "adresowo-2509472",
+    "source": "adresowo",
+    "sourceId": "2509472",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-sroda-slaska-kulin-5-400-m2-d6q6h6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Kulin",
+    "voivodeship": "dolnoslaskie",
+    "county": "sredzki",
+    "city": "Kulin",
+    "coordinates": {
+      "lat": 52.23141566241437,
+      "lng": 17.283711981115996
+    },
+    "isNearBorder": false,
+    "areaM2": 5400,
+    "currentPrice": 216000,
+    "currentPricePerM2": 40,
+    "initialPrice": 216000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 216000,
+        "pricePerM2": 40
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:35.568Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/74/59/264aa0_b343_cover@2x-dzialka-siedliskowa-sredzki-kulin.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-2506938",
+    "source": "adresowo",
+    "sourceId": "2506938",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-wolow-uskorz-wielki-9-087-m2-l7z7i6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Uskorz Wielki",
+    "voivodeship": "dolnoslaskie",
+    "county": "wolowski",
+    "city": "Uskorz Wielki",
+    "coordinates": {
+      "lat": 51.3362941771169,
+      "lng": 16.637154389805776
+    },
+    "isNearBorder": false,
+    "areaM2": 9087,
+    "currentPrice": 499000,
+    "currentPricePerM2": 54.91,
+    "initialPrice": 499000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 499000,
+        "pricePerM2": 54.91
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:35.568Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/26/75/2640ba_4bad_cover@2x-dzialka-rolna-wolowski-uskorz-wielki.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4373178",
+    "source": "adresowo",
+    "sourceId": "4373178",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-kostomloty-karczyce-4-400-m2-p3b9d9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Karczyce",
+    "voivodeship": "dolnoslaskie",
+    "county": "sredzki",
+    "city": "Karczyce",
+    "coordinates": {
+      "lat": 52.22814593849325,
+      "lng": 17.26431101589978
+    },
+    "isNearBorder": false,
+    "areaM2": 4400,
+    "currentPrice": 135000,
+    "currentPricePerM2": 30.68,
+    "initialPrice": 135000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 135000,
+        "pricePerM2": 30.68
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-30T14:49:55.430Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/43/3b/42baba_af14_cover@2x-dzialka-rolno-budowlana-sredzki-karczyce.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4372758",
+    "source": "adresowo",
+    "sourceId": "4372758",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-wolow-stobno-2-930-m2-c7a1w7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Stobno",
+    "voivodeship": "dolnoslaskie",
+    "county": "wolowski",
+    "city": "Stobno",
+    "coordinates": {
+      "lat": 51.340271081245845,
+      "lng": 16.62556421878879
+    },
+    "isNearBorder": false,
+    "areaM2": 2930,
+    "currentPrice": 219000,
+    "currentPricePerM2": 74.74,
+    "initialPrice": 219000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-30",
+        "price": 219000,
+        "pricePerM2": 74.74
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-30T14:49:55.430Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/7e/77/42b916_5b98_cover@2x-dzialka-siedliskowa-wolowski-stobno.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68692825",
+    "source": "otodom",
+    "sourceId": "68692825",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/rolna-zagrodowa-wz-30-min-od-wroclawia-cisza-ID4Ee8N",
+    "propertyType": "habitat",
+    "title": "Rolna zagrodowa! WZ |30 min od Wrocławia! | Cisza!",
+    "voivodeship": "dolnoslaskie",
+    "county": "oławski",
+    "city": "Wójcice",
+    "coordinates": {
+      "lat": 50.94881571668583,
+      "lng": 17.300546329324764
+    },
+    "isNearBorder": false,
+    "areaM2": 65826,
+    "currentPrice": 679999,
+    "currentPricePerM2": 10.33,
+    "initialPrice": 679999,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-01",
+        "price": 679999,
+        "pricePerM2": 10.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-01T10:25:08.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4375348",
+    "source": "adresowo",
+    "sourceId": "4375348",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-janowice-wielkie-komarno-komarno-z1i0u0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Komarno, Komarno",
+    "voivodeship": "dolnoslaskie",
+    "county": "karkonoski",
+    "city": "Komarno",
+    "street": "Komarno",
+    "coordinates": {
+      "lat": 50.84530675517222,
+      "lng": 15.659357290771597
+    },
+    "isNearBorder": true,
+    "areaM2": 2269,
+    "currentPrice": 140000,
+    "currentPricePerM2": 61.7,
+    "initialPrice": 140000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-01",
+        "price": 140000,
+        "pricePerM2": 61.7
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-01T22:10:47.323Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/58/63/42c334_b8ce_cover@2x-dzialka-siedliskowa-karkonoski-komarno.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-65837433",
+    "source": "otodom",
+    "sourceId": "65837433",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-siedliskowa-2ha-pozwolenie-dom-gospodarczy-hala-ID4sfk5",
+    "propertyType": "habitat",
+    "title": "Działka budowlana siedliskowa 2ha pozwolenie DOM + gospodarczy hala",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Wrocław",
+    "street": "ul. Zajączkowska",
+    "coordinates": {
+      "lat": 51.10744027688538,
+      "lng": 17.04126117843622
+    },
+    "isNearBorder": false,
+    "areaM2": 20060,
+    "currentPrice": 3480000,
+    "currentPricePerM2": 173.48,
+    "initialPrice": 4980000,
+    "priceChangeAmount": -1500000,
+    "priceChangePercent": -30.1,
+    "priceHistory": [
+      {
+        "date": "2026-09-14",
+        "price": 4980000,
+        "pricePerM2": 248.26
+      },
+      {
+        "date": "2026-12-03",
+        "price": 3980000,
+        "pricePerM2": 198.4
+      },
+      {
+        "date": "2026-12-04",
+        "price": 3480000,
+        "pricePerM2": 173.48
+      }
+    ],
+    "status": "price_drop",
+    "firstSeenAt": "2026-09-14T18:01:09.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Imtlb3Z3NXBmeXo4My1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.jAsNcdwsTMC8TxAddz1IW8viHN0kHXoZfTCw6EXo60Q/image;s=655x491;q=80",
+    "isDirectOwner": true,
+    "previousPrice": 3980000
+  },
+  {
+    "id": "adresowo-4383640",
+    "source": "adresowo",
+    "sourceId": "4383640",
+    "sourceUrl": "https://adresowo.pl/o/dom-wegliniec-piaseczna-115-m2-n7w5f0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Piaseczna",
+    "voivodeship": "dolnoslaskie",
+    "county": "zgorzelecki",
+    "city": "Piaseczna",
+    "coordinates": {
+      "lat": 51.15658395442167,
+      "lng": 15.010151813940928
+    },
+    "isNearBorder": true,
+    "areaM2": 115,
+    "currentPrice": 350000,
+    "currentPricePerM2": 3043.48,
+    "initialPrice": 350000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 350000,
+        "pricePerM2": 3043.48
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:33:06.275Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/16/5e/42e398_6a67_cover@2x-dom-zgorzelecki-piaseczna.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4382156",
+    "source": "adresowo",
+    "sourceId": "4382156",
+    "sourceUrl": "https://adresowo.pl/o/dom-luban-radogoszcz-220-m2-q2c7n9",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Radogoszcz",
+    "voivodeship": "dolnoslaskie",
+    "county": "lubanski",
+    "city": "Radogoszcz",
+    "coordinates": {
+      "lat": 51.116498412859535,
+      "lng": 15.276026215998407
+    },
+    "isNearBorder": true,
+    "areaM2": 220,
+    "currentPrice": 730000,
+    "currentPricePerM2": 3318.18,
+    "initialPrice": 730000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 730000,
+        "pricePerM2": 3318.18
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T14:33:06.275Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/46/62/42ddcc_cac2_cover@2x-dom-lubanski-radogoszcz.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68711643",
+    "source": "otodom",
+    "sourceId": "68711643",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-zagrodowa-bogdaszowice-blisko-wroclawia-ul-agrestowa-ID4Ej2j",
+    "propertyType": "habitat",
+    "title": "DZIAŁKA ZAGRODOWA | BOGDASZOWICE | BLISKO WROCŁAWIA | UL. AGRESTOWA",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Bogdaszowice",
+    "street": "ul. Agrestowa",
+    "coordinates": {
+      "lat": 51.03868934860206,
+      "lng": 16.76730023110457
+    },
+    "isNearBorder": false,
+    "areaM2": 5000,
+    "currentPrice": 449000,
+    "currentPricePerM2": 89.8,
+    "initialPrice": 449000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 449000,
+        "pricePerM2": 89.8
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T10:41:59.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68549999",
+    "source": "otodom",
+    "sourceId": "68549999",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-w-gorach-z-siedliskiem-i-trzema-stawami-dzialka-1-25-ha-ID4DCZ9",
+    "propertyType": "habitat",
+    "title": "Dom w górach z siedliskiem i trzema stawami, działka 1,25 ha",
+    "voivodeship": "dolnoslaskie",
+    "county": "kamiennogórski",
+    "city": "Stara Białka",
+    "coordinates": {
+      "lat": 50.78510167344743,
+      "lng": 16.02672861852961
+    },
+    "isNearBorder": true,
+    "areaM2": 228,
+    "currentPrice": 580000,
+    "currentPricePerM2": 2543.86,
+    "initialPrice": 580000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-21",
+        "price": 580000,
+        "pricePerM2": 2543.86
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-21T09:03:12.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFlczBydmFwbTY2bjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qAPdAEIEjfrDqSl9R6rt4zQOQ8RkNJRpg1ukc4Tyuc4/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4385574",
+    "source": "adresowo",
+    "sourceId": "4385574",
+    "sourceUrl": "https://adresowo.pl/o/dom-sobotka-naslawice-240-m2-l2j5v7",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Nasławice",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Nasławice",
+    "coordinates": {
+      "lat": 51.10665597310288,
+      "lng": 17.031437924699784
+    },
+    "isNearBorder": false,
+    "areaM2": 240,
+    "currentPrice": 1390000,
+    "currentPricePerM2": 5791.67,
+    "initialPrice": 1390000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-08",
+        "price": 1390000,
+        "pricePerM2": 5791.67
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-08T15:06:27.101Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/54/17/42eb26_3bb7_cover@2x-dom-wroclawski-naslawice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68714404",
+    "source": "otodom",
+    "sourceId": "68714404",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/pogorze-izerskie-dzialka-siedliskowa-rola-ID4EjKQ",
+    "propertyType": "habitat",
+    "title": "Pogórze Izerskie - Działka Siedliskowa+Rola",
+    "voivodeship": "dolnoslaskie",
+    "county": "karkonoski",
+    "city": "Stara Kamienica",
+    "street": "ul. Malachitowa",
+    "coordinates": {
+      "lat": 50.8440483242043,
+      "lng": 15.640226948532234
+    },
+    "isNearBorder": true,
+    "areaM2": 13937,
+    "currentPrice": 340000,
+    "currentPricePerM2": 24.4,
+    "initialPrice": 340000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-07",
+        "price": 340000,
+        "pricePerM2": 24.4
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-07T17:22:06.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68499368",
+    "source": "otodom",
+    "sourceId": "68499368",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-plantacja-borowki-2-97ha-duzy-dom-i-dzialka-wojborz-ID4DpOv",
+    "propertyType": "habitat",
+    "title": "Gospodarstwo Rolne Plantacja Borówki 2,97ha Duży Dom i Działka Wojbórz",
+    "voivodeship": "dolnoslaskie",
+    "county": "kłodzki",
+    "city": "Wojbórz",
+    "street": "Wojbórz 33",
+    "coordinates": {
+      "lat": 50.43366631228527,
+      "lng": 16.650434546399133
+    },
+    "isNearBorder": true,
+    "areaM2": 600,
+    "currentPrice": 2300000,
+    "currentPricePerM2": 3833.33,
+    "initialPrice": 2300000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-06",
+        "price": 2300000,
+        "pricePerM2": 3833.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-06T17:50:15.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN0eXF6YzMxdmVlcTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.W6YWV_H1Vu6QLCIGpZrpz_rmyIg6DJoY83lqpPaBLk0/image;s=655x491;q=80",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68722400",
+    "source": "otodom",
+    "sourceId": "68722400",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/na-sprzedaz-dzialka-pod-zabudowe-zagrodowa-ID4ElPO",
+    "propertyType": "habitat",
+    "title": "Na sprzedaż działka pod zabudowę zagrodową",
+    "voivodeship": "dolnoslaskie",
+    "county": "górowski",
+    "city": "Sławęcice",
+    "coordinates": {
+      "lat": 51.66727531592377,
+      "lng": 16.540419773281275
+    },
+    "isNearBorder": false,
+    "areaM2": 3046,
+    "currentPrice": 139000,
+    "currentPricePerM2": 45.63,
+    "initialPrice": 139000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "price": 139000,
+        "pricePerM2": 45.63
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-09T15:27:27.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68542916",
+    "source": "otodom",
+    "sourceId": "68542916",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-tyliach-nieopodal-zgorzelca-ID4DB8U",
+    "propertyType": "habitat",
+    "title": "Siedlisko w Tyliach, nieopodal Zgorzelca",
+    "voivodeship": "dolnoslaskie",
+    "county": "zgorzelecki",
+    "city": "Tylice",
+    "coordinates": {
+      "lat": 51.15539101646962,
+      "lng": 14.999935803239172
+    },
+    "isNearBorder": true,
+    "areaM2": 150,
+    "currentPrice": 299000,
+    "currentPricePerM2": 1993.33,
+    "initialPrice": 299000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-10-19",
+        "price": 299000,
+        "pricePerM2": 1993.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-10-19T12:40:58.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhZzFwdHZvMzJvZDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Z8NOxcKGq6yzzdpnE3avxw-08q6kBKpYgmh82ZkkrfM/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4390366",
+    "source": "adresowo",
+    "sourceId": "4390366",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-oborniki-slaskie-roscislawice-ul-wolowska-b1k2t3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Rościsławice, ul. Wołowska",
+    "voivodeship": "dolnoslaskie",
+    "county": "trzebnicki",
+    "city": "Rościsławice",
+    "street": "ul. Wołowska",
+    "coordinates": {
+      "lat": 51.30783254593172,
+      "lng": 17.068342718682153
+    },
+    "isNearBorder": false,
+    "areaM2": 13300,
+    "currentPrice": 665000,
+    "currentPricePerM2": 50,
+    "initialPrice": 665000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-11",
+        "price": 665000,
+        "pricePerM2": 50
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-11T20:24:34.632Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/60/11/42fdde_bd2c_cover@2x-dzialka-siedliskowa-trzebnicki-roscislawice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68616590",
+    "source": "otodom",
+    "sourceId": "68616590",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-3000-m-w-olesnica-spalice-ID4DUjc",
+    "propertyType": "habitat",
+    "title": "Działka Siedliskowa  3000 m² w Oleśnica Spalice",
+    "voivodeship": "dolnoslaskie",
+    "county": "oleśnicki",
+    "city": "Spalice",
+    "street": "Jesionowa",
+    "coordinates": {
+      "lat": 51.2040848996218,
+      "lng": 17.372544504499498
+    },
+    "isNearBorder": false,
+    "areaM2": 3000,
+    "currentPrice": 330000,
+    "currentPricePerM2": 110,
+    "initialPrice": 330000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "price": 330000,
+        "pricePerM2": 110
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-11-09T14:45:16.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68731228",
+    "source": "otodom",
+    "sourceId": "68731228",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/cisza-przestrzen-i-widoki-dzialki-siedliskowe-n-ID4Eo8c",
+    "propertyType": "habitat",
+    "title": "Cisza, przestrzeń i widoki - działki siedliskowe n",
+    "voivodeship": "dolnoslaskie",
+    "county": "karkonoski",
+    "city": "Podgórzyn",
+    "coordinates": {
+      "lat": 50.84418721207089,
+      "lng": 15.65132680977521
+    },
+    "isNearBorder": true,
+    "areaM2": 1200,
+    "currentPrice": 159000,
+    "currentPricePerM2": 132.5,
+    "initialPrice": 159000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "price": 159000,
+        "pricePerM2": 132.5
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-12T22:29:18.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "otodom-68732787",
+    "source": "otodom",
+    "sourceId": "68732787",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-zagrodowa-1700-m-w-krzeptowie-media-ID4Eoxl",
+    "propertyType": "habitat",
+    "title": "Działka zagrodowa 1700 m² w Krzeptowie – media",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Krzeptów",
+    "coordinates": {
+      "lat": 51.03885789413687,
+      "lng": 16.76261059472977
+    },
+    "isNearBorder": false,
+    "areaM2": 1732,
+    "currentPrice": 489000,
+    "currentPricePerM2": 282.33,
+    "initialPrice": 489000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-13",
+        "price": 489000,
+        "pricePerM2": 282.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-13T22:30:17.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4394380",
+    "source": "adresowo",
+    "sourceId": "4394380",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-siechnice-smardzow-1-623-m2-a4p4w6",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Smardzów",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Smardzów",
+    "coordinates": {
+      "lat": 51.10799754455794,
+      "lng": 17.030675305518503
+    },
+    "isNearBorder": false,
+    "areaM2": 1623,
+    "currentPrice": 435000,
+    "currentPricePerM2": 268.02,
+    "initialPrice": 435000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "price": 435000,
+        "pricePerM2": 268.02
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-14T20:20:04.357Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/38/66/430d8c_8ce9_cover@2x-dzialka-siedliskowa-wroclawski-smardzow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "adresowo-4393700",
+    "source": "adresowo",
+    "sourceId": "4393700",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-dobromierz-szymanow-15-ha-c2w9w1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Szymanów",
+    "voivodeship": "dolnoslaskie",
+    "county": "swidnicki",
+    "city": "Szymanów",
+    "coordinates": {
+      "lat": 50.84900762093491,
+      "lng": 16.484690950528172
+    },
+    "isNearBorder": false,
+    "areaM2": 155000,
+    "currentPrice": 1620000,
+    "currentPricePerM2": 10.45,
+    "initialPrice": 1620000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "price": 1620000,
+        "pricePerM2": 10.45
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-14T20:20:04.357Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/23/4f/430ae4_9d20_cover@2x-dzialka-rolna-swidnicki-szymanow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68210505",
+    "source": "otodom",
+    "sourceId": "68210505",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowe-siedlisko-na-pogorzu-izerskim-idealne-ID4CcFr",
+    "propertyType": "habitat",
+    "title": "Wyjątkowe siedlisko na Pogórzu Izerskim – idealne",
+    "voivodeship": "dolnoslaskie",
+    "county": "karkonoski",
+    "city": "Barcinek",
+    "coordinates": {
+      "lat": 50.84955784941562,
+      "lng": 15.652230898287522
+    },
+    "isNearBorder": true,
+    "areaM2": 370,
+    "currentPrice": 930000,
+    "currentPricePerM2": 2513.51,
+    "initialPrice": 930000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-07-14",
+        "price": 930000,
+        "pricePerM2": 2513.51
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-07-14T12:44:33.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imd2MTZ3ZmY5ZTA5NTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9aiylR2VvuM_uDAdpLim70kzWYwLRVKCurAZW9DNUko/image;s=655x491;q=80",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4394906",
+    "source": "adresowo",
+    "sourceId": "4394906",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-krzeptow-1-732-m2-w4e9o0",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Krzeptów",
+    "voivodeship": "dolnoslaskie",
+    "county": "wroclawski",
+    "city": "Krzeptów",
+    "coordinates": {
+      "lat": 51.10850686750793,
+      "lng": 17.034979026869937
+    },
+    "isNearBorder": false,
+    "areaM2": 1732,
+    "currentPrice": 489000,
+    "currentPricePerM2": 282.33,
+    "initialPrice": 489000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-16",
+        "price": 489000,
+        "pricePerM2": 282.33
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-16T00:01:20.600Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/57/7b/430f9a_ef5e_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-68744359",
+    "source": "otodom",
+    "sourceId": "68744359",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/zerniki-wroclawskie-dzialka-siedliskowa-3432m-ID4ErxZ",
+    "propertyType": "habitat",
+    "title": "Żerniki Wrocławskie, działka siedliskowa 3432m²",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Żerniki Wrocławskie",
+    "street": "ul. Wierzbowa",
+    "coordinates": {
+      "lat": 51.03723548659401,
+      "lng": 17.157010874425648
+    },
+    "isNearBorder": false,
+    "areaM2": 3432,
+    "currentPrice": 1880000,
+    "currentPricePerM2": 547.79,
+    "initialPrice": 1880000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-12-17",
+        "price": 1880000,
+        "pricePerM2": 547.79
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-12-17T10:20:46.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-2317400",
+    "source": "adresowo",
+    "sourceId": "2317400",
+    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-ziebice-ul-paczkowska-t5s6e3",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Ziębice Nieszków, ul. Paczkowska",
+    "voivodeship": "dolnoslaskie",
+    "county": "zabkowicki",
+    "city": "Ziębice Nieszków",
+    "street": "ul. Paczkowska",
+    "coordinates": {
+      "lat": 50.58946048618973,
+      "lng": 16.811359917714487
+    },
+    "isNearBorder": true,
+    "areaM2": 1002,
+    "currentPrice": 79000,
+    "currentPricePerM2": 78.84,
+    "initialPrice": 79000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 79000,
+        "pricePerM2": 78.84
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:08:35.568Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/35/10/235c58_4c51_cover@2x-dzialka-budowlana-zabkowicki-ziebice.webp",
+    "isDirectOwner": true
+  },
+  {
+    "id": "otodom-9000062419",
+    "source": "otodom",
+    "sourceId": "9000062419",
+    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-zagrodowa-bogdaszowice-blisko-wroclawia-ul-agrestowa-ID4Ej2j",
+    "propertyType": "habitat",
+    "title": "DZIAŁKA ZAGRODOWA | BOGDASZOWICE | BLISKO WROCŁAWIA | UL. AGRESTOWA",
+    "voivodeship": "dolnoslaskie",
+    "county": "wrocławski",
+    "city": "Bogdaszowice",
+    "street": "ul. Agrestowa",
+    "coordinates": {
+      "lat": 51.033239567690664,
+      "lng": 16.77480344578578
+    },
+    "isNearBorder": false,
+    "areaM2": 5000,
+    "currentPrice": 449000,
+    "currentPricePerM2": 89.8,
+    "initialPrice": 449000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "1999-03-01",
+        "price": 449000,
+        "pricePerM2": 89.8
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "1999-03-01T00:00:01.000Z",
+    "lastSeenAt": "2026-12-19T09:51:38.063Z",
+    "isDirectOwner": false
+  },
+  {
+    "id": "adresowo-4025908",
+    "source": "adresowo",
+    "sourceId": "4025908",
+    "sourceUrl": "https://adresowo.pl/o/dom-mirsk-giebultow-200-m2-c7n6n1",
+    "propertyType": "habitat",
+    "title": "Siedlisko — Giebułtów",
+    "voivodeship": "dolnoslaskie",
+    "county": "lwowecki",
+    "city": "Giebułtów",
+    "coordinates": {
+      "lat": 51.11650014777333,
+      "lng": 15.590327166425018
+    },
+    "isNearBorder": true,
+    "areaM2": 200,
+    "currentPrice": 999000,
+    "currentPricePerM2": 4995,
+    "initialPrice": 999000,
+    "priceChangeAmount": 0,
+    "priceChangePercent": 0,
+    "priceHistory": [
+      {
+        "date": "2026-09-24",
+        "price": 999000,
+        "pricePerM2": 4995
+      }
+    ],
+    "status": "active",
+    "firstSeenAt": "2026-09-24T20:04:55.217Z",
+    "lastSeenAt": "2026-12-18T10:18:11.521Z",
+    "imageUrl": "https://s2.adresowa.pl/oi/28/3d/3d6e34_e722_cover@2x-dom-lwowecki-giebultow.webp",
     "isDirectOwner": true
   },
   {
@@ -5157,589 +7032,6 @@
     "firstSeenAt": "2026-10-24T08:34:02.558Z",
     "lastSeenAt": "2026-12-18T10:18:11.521Z",
     "imageUrl": "https://s2.adresowa.pl/oi/26/7e/41e3c6_bf77_cover@2x-dom-olawski-godzikowice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4331336",
-    "source": "adresowo",
-    "sourceId": "4331336",
-    "sourceUrl": "https://adresowo.pl/o/dom-podgorzyn-zachelmie-500-m2-a3p0j8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Zachełmie",
-    "voivodeship": "dolnoslaskie",
-    "county": "karkonoski",
-    "city": "Zachełmie",
-    "coordinates": {
-      "lat": 50.84779256758233,
-      "lng": 15.64516230326776
-    },
-    "isNearBorder": true,
-    "areaM2": 500,
-    "currentPrice": 5500000,
-    "currentPricePerM2": 11000,
-    "initialPrice": 5500000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-02",
-        "price": 5500000,
-        "pricePerM2": 11000
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-02T11:56:04.521Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/1c/17/421748_8b56_cover@2x-dom-karkonoski-zachelmie.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-2430536",
-    "source": "adresowo",
-    "sourceId": "2430536",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-siechnice-zerniki-wroclawskie-ul-debowa-g0r1l4",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Żerniki Wrocławskie, ul. Dębowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Żerniki Wrocławskie",
-    "street": "ul. Dębowa",
-    "coordinates": {
-      "lat": 51.107915132935,
-      "lng": 17.04458768709946
-    },
-    "isNearBorder": false,
-    "areaM2": 907,
-    "currentPrice": 659000,
-    "currentPricePerM2": 726.57,
-    "initialPrice": 659000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 659000,
-        "pricePerM2": 726.57
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:07:49.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/25/16/251648_f5d5_cover@2x-dzialka-siedliskowa-wroclawski-zerniki-wroclawskie.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-1707685",
-    "source": "adresowo",
-    "sourceId": "1707685",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-olesnica-ligota-wielka-2-ha-p9u3g3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Ligota Wielka",
-    "voivodeship": "dolnoslaskie",
-    "county": "olesnicki",
-    "city": "Ligota Wielka",
-    "coordinates": {
-      "lat": 51.21474464582748,
-      "lng": 17.37105837773952
-    },
-    "isNearBorder": false,
-    "areaM2": 29000,
-    "currentPrice": 750000,
-    "currentPricePerM2": 25.86,
-    "initialPrice": 750000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 750000,
-        "pricePerM2": 25.86
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:07:49.692Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/2f/17/1a0ea5_b9a2_cover@2x-dzialka-rolna-olesnicki-ligota-wielka.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4333912",
-    "source": "adresowo",
-    "sourceId": "4333912",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-smolec-ul-tatarakowa-n6f9m7",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Smolec, ul. Tatarakowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Smolec",
-    "street": "ul. Tatarakowa",
-    "coordinates": {
-      "lat": 51.10517203514969,
-      "lng": 17.03507679224177
-    },
-    "isNearBorder": false,
-    "areaM2": 10200,
-    "currentPrice": 1380000,
-    "currentPricePerM2": 135.29,
-    "initialPrice": 1380000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-04",
-        "price": 1380000,
-        "pricePerM2": 135.29
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-04T11:50:38.823Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/2c/7a/422158_7b67_cover@2x-dzialka-siedliskowa-wroclawski-smolec.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4339040",
-    "source": "adresowo",
-    "sourceId": "4339040",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-smolec-ul-lesna-b1l3k4",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Smolec, ul. Leśna",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Smolec",
-    "street": "ul. Leśna",
-    "coordinates": {
-      "lat": 51.11322022766874,
-      "lng": 17.035502504412225
-    },
-    "isNearBorder": false,
-    "areaM2": 3000,
-    "currentPrice": 410000,
-    "currentPricePerM2": 136.67,
-    "initialPrice": 410000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-08",
-        "price": 410000,
-        "pricePerM2": 136.67
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-08T11:00:49.212Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/1f/6b/423560_c85d_cover@2x-dzialka-siedliskowa-wroclawski-smolec.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4343002",
-    "source": "adresowo",
-    "sourceId": "4343002",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-marcinowice-myslakow-brak-c0b5n1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Mysłaków, brak",
-    "voivodeship": "dolnoslaskie",
-    "county": "swidnicki",
-    "city": "Mysłaków",
-    "street": "brak",
-    "coordinates": {
-      "lat": 50.83987557287997,
-      "lng": 16.489380272893577
-    },
-    "isNearBorder": false,
-    "areaM2": 9980,
-    "currentPrice": 379000,
-    "currentPricePerM2": 37.98,
-    "initialPrice": 379000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-11",
-        "price": 379000,
-        "pricePerM2": 37.98
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-11T11:41:05.194Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/34/79/4244da_697e_cover@2x-dzialka-siedliskowa-swidnicki-myslakow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4282742",
-    "source": "adresowo",
-    "sourceId": "4282742",
-    "sourceUrl": "https://adresowo.pl/o/dom-osiecznica-tomislaw-140-m2-w4q0k8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Tomisław",
-    "voivodeship": "dolnoslaskie",
-    "county": "boleslawiecki",
-    "city": "Tomisław",
-    "coordinates": {
-      "lat": 51.27201042240051,
-      "lng": 15.562232499647266
-    },
-    "isNearBorder": false,
-    "areaM2": 140,
-    "currentPrice": 400000,
-    "currentPricePerM2": 2857.14,
-    "initialPrice": 400000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-16",
-        "price": 400000,
-        "pricePerM2": 2857.14
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-16T12:22:10.729Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/69/76/415976_5093_cover@2x-dom-boleslawiecki-tomislaw.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-3018368",
-    "source": "adresowo",
-    "sourceId": "3018368",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-sokolniki-3-000-m2-x4y6f1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Sokolniki",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Sokolniki",
-    "coordinates": {
-      "lat": 51.10494546439301,
-      "lng": 17.033481354360855
-    },
-    "isNearBorder": false,
-    "areaM2": 3000,
-    "currentPrice": 450000,
-    "currentPricePerM2": 150,
-    "initialPrice": 450000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-16",
-        "price": 450000,
-        "pricePerM2": 150
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-16T12:24:20.318Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/12/20/2e0e80_7bcb_cover@2x-dzialka-siedliskowa-wroclawski-sokolniki.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4349498",
-    "source": "adresowo",
-    "sourceId": "4349498",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-chojnow-biskupin-3-000-m2-p1i1g6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Biskupin",
-    "voivodeship": "dolnoslaskie",
-    "county": "legnicki",
-    "city": "Biskupin",
-    "coordinates": {
-      "lat": 51.20532221492055,
-      "lng": 16.164320952187012
-    },
-    "isNearBorder": false,
-    "areaM2": 3000,
-    "currentPrice": 120000,
-    "currentPricePerM2": 40,
-    "initialPrice": 120000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-17",
-        "price": 120000,
-        "pricePerM2": 40
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-17T12:43:58.569Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/77/16/425e3a_835e_cover@2x-dzialka-siedliskowa-legnicki-biskupin.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4352352",
-    "source": "adresowo",
-    "sourceId": "4352352",
-    "sourceUrl": "https://adresowo.pl/o/dom-mirsk-giebultow-130-m2-d3n3p9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Giebułtów, Augustów",
-    "voivodeship": "dolnoslaskie",
-    "county": "lwowecki",
-    "city": "Giebułtów",
-    "street": "Augustów",
-    "coordinates": {
-      "lat": 51.112155221473095,
-      "lng": 15.574990940919156
-    },
-    "isNearBorder": true,
-    "areaM2": 130,
-    "currentPrice": 355000,
-    "currentPricePerM2": 2730.77,
-    "initialPrice": 355000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 355000,
-        "pricePerM2": 2730.77
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:33:23.409Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/79/48/426960_e204_cover@2x-dom-lwowecki-giebultow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4352026",
-    "source": "adresowo",
-    "sourceId": "4352026",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-kobierzyce-jaszowice-3-000-m2-r5j2k9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Jaszowice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Jaszowice",
-    "coordinates": {
-      "lat": 51.10197218691107,
-      "lng": 17.04455499250751
-    },
-    "isNearBorder": false,
-    "areaM2": 3000,
-    "currentPrice": 300000,
-    "currentPricePerM2": 100,
-    "initialPrice": 300000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 300000,
-        "pricePerM2": 100
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:18.079Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/14/53/42681a_5d7e_cover@2x-dzialka-siedliskowa-wroclawski-jaszowice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4352008",
-    "source": "adresowo",
-    "sourceId": "4352008",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-zorawina-jaroslawice-7-000-m2-e1b8m0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Jarosławice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Jarosławice",
-    "coordinates": {
-      "lat": 51.106025379161565,
-      "lng": 17.03379558927867
-    },
-    "isNearBorder": false,
-    "areaM2": 7000,
-    "currentPrice": 483000,
-    "currentPricePerM2": 69,
-    "initialPrice": 483000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 483000,
-        "pricePerM2": 69
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:18.079Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/2c/1d/426808_995a_cover@2x-dzialka-wroclawski-jaroslawice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4351940",
-    "source": "adresowo",
-    "sourceId": "4351940",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-1-ha-r2m9a8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Nowojowice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Nowojowice",
-    "coordinates": {
-      "lat": 51.10551324551183,
-      "lng": 17.035102128087523
-    },
-    "isNearBorder": false,
-    "areaM2": 10700,
-    "currentPrice": 952300,
-    "currentPricePerM2": 89,
-    "initialPrice": 952300,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 952300,
-        "pricePerM2": 89
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:20.944Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/1c/21/4267c4_a4a7_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4351922",
-    "source": "adresowo",
-    "sourceId": "4351922",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-7-500-m2-j7m8t6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Nowojowice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Nowojowice",
-    "coordinates": {
-      "lat": 51.107128299320046,
-      "lng": 17.031182535039807
-    },
-    "isNearBorder": false,
-    "areaM2": 7500,
-    "currentPrice": 667500,
-    "currentPricePerM2": 89,
-    "initialPrice": 667500,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 667500,
-        "pricePerM2": 89
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:20.944Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/42/43/4267b2_9470_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4351916",
-    "source": "adresowo",
-    "sourceId": "4351916",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-kamieniec-zabkowicki-4-906-m2-u7l1a8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Kamieniec Ząbkowicki",
-    "voivodeship": "dolnoslaskie",
-    "county": "zabkowicki",
-    "city": "Kamieniec Ząbkowicki",
-    "coordinates": {
-      "lat": 50.58692926881708,
-      "lng": 16.80320242701303
-    },
-    "isNearBorder": true,
-    "areaM2": 4906,
-    "currentPrice": 89000,
-    "currentPricePerM2": 18.14,
-    "initialPrice": 89000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 89000,
-        "pricePerM2": 18.14
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:20.944Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/32/5c/4267ac_3a9a_cover@2x-dzialka-rolna-zabkowicki-kamieniec-zabkowicki.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4351904",
-    "source": "adresowo",
-    "sourceId": "4351904",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-zorawina-nowojowice-2-ha-r1k1x5",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Nowojowice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Nowojowice",
-    "coordinates": {
-      "lat": 51.10744286704208,
-      "lng": 17.043064817221268
-    },
-    "isNearBorder": false,
-    "areaM2": 24900,
-    "currentPrice": 1967100,
-    "currentPricePerM2": 79,
-    "initialPrice": 1967100,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 1967100,
-        "pricePerM2": 79
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:20.944Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/42/6d/4267a0_eea4_cover@2x-dzialka-budowlana-wroclawski-nowojowice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4351880",
-    "source": "adresowo",
-    "sourceId": "4351880",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-brzeg-dolny-pogalewo-wielkie-3-ha-b4r8t6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Pogalewo Wielkie",
-    "voivodeship": "dolnoslaskie",
-    "county": "wolowski",
-    "city": "Pogalewo Wielkie",
-    "coordinates": {
-      "lat": 51.32919777355507,
-      "lng": 16.628239232276197
-    },
-    "isNearBorder": false,
-    "areaM2": 37400,
-    "currentPrice": 306680,
-    "currentPricePerM2": 8.2,
-    "initialPrice": 306680,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-18",
-        "price": 306680,
-        "pricePerM2": 8.2
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-18T12:35:20.944Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/2d/77/426788_e164_cover@2x-dzialka-rolna-wolowski-pogalewo-wielkie.webp",
     "isDirectOwner": true
   },
   {
@@ -5786,1223 +7078,6 @@
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Im9sdTRoeWx2cTdmOTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.dBg0nGSnVChEl16ooc1dVxaOzEzUmT4IXs7mZi-nafE/image;s=655x491;q=80",
     "isDirectOwner": true,
     "previousPrice": 159000
-  },
-  {
-    "id": "adresowo-4354934",
-    "source": "adresowo",
-    "sourceId": "4354934",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-klodzko-ul-stanislawa-wyspianskiego-s7d1h4",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Kłodzko Książek, ul. Stanisława Wyspiańskiego",
-    "voivodeship": "dolnoslaskie",
-    "county": "klodzki",
-    "city": "Kłodzko Książek",
-    "street": "ul. Stanisława Wyspiańskiego",
-    "coordinates": {
-      "lat": 50.43463235635885,
-      "lng": 16.647476200867228
-    },
-    "isNearBorder": true,
-    "areaM2": 11200,
-    "currentPrice": 450000,
-    "currentPricePerM2": 40.18,
-    "initialPrice": 450000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-19",
-        "price": 450000,
-        "pricePerM2": 40.18
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-19T12:25:52.619Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/22/4c/427376_811f_cover@2x-dzialka-rolno-budowlana-klodzki-klodzko.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-67903790",
-    "source": "otodom",
-    "sourceId": "67903790",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/rebiszow-dzialka-siedliskowo-budowlana-z-widokiem-na-pogorze-izerskie-ID4AUSq",
-    "propertyType": "habitat",
-    "title": "Rębiszów- działka siedliskowo-budowlana z widokiem na Pogórze Izerskie",
-    "voivodeship": "dolnoslaskie",
-    "county": "lwówecki",
-    "city": "Rębiszów",
-    "coordinates": {
-      "lat": 51.11607480588753,
-      "lng": 15.575246849804557
-    },
-    "isNearBorder": true,
-    "areaM2": 3656,
-    "currentPrice": 299000,
-    "currentPricePerM2": 81.78,
-    "initialPrice": 299000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-04-14",
-        "price": 299000,
-        "pricePerM2": 81.78
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-04-14T07:52:43.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4352080",
-    "source": "adresowo",
-    "sourceId": "4352080",
-    "sourceUrl": "https://adresowo.pl/o/dom-wroclaw-2209-m2-r0m0t8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Wrocław",
-    "voivodeship": "dolnoslaskie",
-    "county": "wrocławski",
-    "city": "Wrocław",
-    "coordinates": {
-      "lat": 51.100702010305426,
-      "lng": 17.046903751420952
-    },
-    "isNearBorder": false,
-    "areaM2": 2209,
-    "currentPrice": 3500000,
-    "currentPricePerM2": 1584.43,
-    "initialPrice": 3500000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-23",
-        "price": 3500000,
-        "pricePerM2": 1584.43
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-23T13:56:30.922Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/5a/2a/426850_473b_cover@2x-dom-wroclaw.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4360582",
-    "source": "adresowo",
-    "sourceId": "4360582",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-strzelin-gosciecice-ul-swierszczowa-q9m0v5",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Gościęcice, ul. Świerszczowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "strzelinski",
-    "city": "Gościęcice",
-    "street": "ul. Świerszczowa",
-    "coordinates": {
-      "lat": 50.784942813775636,
-      "lng": 17.071382944095358
-    },
-    "isNearBorder": false,
-    "areaM2": 3287,
-    "currentPrice": 130000,
-    "currentPricePerM2": 39.55,
-    "initialPrice": 130000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-23",
-        "price": 130000,
-        "pricePerM2": 39.55
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-23T13:58:16.907Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/67/15/428986_6ce8_cover@2x-dzialka-siedliskowa-strzelinski-gosciecice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4362304",
-    "source": "adresowo",
-    "sourceId": "4362304",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-krzeptow-ul-diamentowa-a1x6t1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Krzeptów, ul. Diamentowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Krzeptów",
-    "street": "ul. Diamentowa",
-    "coordinates": {
-      "lat": 51.109052093753476,
-      "lng": 17.047094208813533
-    },
-    "isNearBorder": false,
-    "areaM2": 10000,
-    "currentPrice": 2250000,
-    "currentPricePerM2": 225,
-    "initialPrice": 2250000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-24",
-        "price": 2250000,
-        "pricePerM2": 225
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-24T14:30:50.060Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/6b/3a/429040_9e39_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4366568",
-    "source": "adresowo",
-    "sourceId": "4366568",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-szczytna-wolany-4-926-m2-o4w8r5",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Wolany",
-    "voivodeship": "dolnoslaskie",
-    "county": "klodzki",
-    "city": "Wolany",
-    "coordinates": {
-      "lat": 50.443094629342646,
-      "lng": 16.659686511957688
-    },
-    "isNearBorder": true,
-    "areaM2": 4926,
-    "currentPrice": 120000,
-    "currentPricePerM2": 24.36,
-    "initialPrice": 120000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-26",
-        "price": 120000,
-        "pricePerM2": 24.36
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-26T13:29:13.811Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/14/6c/42a0e8_7f4b_cover@2x-dzialka-siedliskowa-klodzki-wolany.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4167754",
-    "source": "adresowo",
-    "sourceId": "4167754",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-milicz-walkowa-6-567-m2-a6i6c2",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Wałkowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "milicki",
-    "city": "Wałkowa",
-    "coordinates": {
-      "lat": 51.52626827458613,
-      "lng": 17.274503153640147
-    },
-    "isNearBorder": false,
-    "areaM2": 6567,
-    "currentPrice": 399000,
-    "currentPricePerM2": 60.76,
-    "initialPrice": 399000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-26",
-        "price": 399000,
-        "pricePerM2": 60.76
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-26T13:29:37.825Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/6a/6c/3f984a_63c1_cover@2x-dzialka-rolno-budowlana-milicki-walkowa.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-2513950",
-    "source": "adresowo",
-    "sourceId": "2513950",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-msciwojow-godziszowa-2-200-m2-f9y3m7",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Godziszowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "jaworski",
-    "city": "Godziszowa",
-    "coordinates": {
-      "lat": 51.051505294138906,
-      "lng": 16.186471185979606
-    },
-    "isNearBorder": false,
-    "areaM2": 2200,
-    "currentPrice": 110000,
-    "currentPricePerM2": 50,
-    "initialPrice": 110000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 110000,
-        "pricePerM2": 50
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:33.045Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/4f/3f/265c1e_3dae_cover@2x-dzialka-budowlana-jaworski-godziszowa.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-2509964",
-    "source": "adresowo",
-    "sourceId": "2509964",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-dlugoleka-siedlec-ul-piaskowa-i0p6j4",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Siedlec, ul. Piaskowa",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Siedlec",
-    "street": "ul. Piaskowa",
-    "coordinates": {
-      "lat": 51.11489881771517,
-      "lng": 17.03072329562373
-    },
-    "isNearBorder": false,
-    "areaM2": 8000,
-    "currentPrice": 1650000,
-    "currentPricePerM2": 206.25,
-    "initialPrice": 1400000,
-    "priceChangeAmount": 250000,
-    "priceChangePercent": 17.9,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 1400000,
-        "pricePerM2": 175
-      },
-      {
-        "date": "2026-10-13",
-        "price": 1650000,
-        "pricePerM2": 206.25
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:33.045Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/33/3f/264c8c_ef2e_cover@2x-dzialka-siedliskowa-wroclawski-siedlec.webp",
-    "isDirectOwner": true,
-    "previousPrice": 1400000
-  },
-  {
-    "id": "adresowo-2509708",
-    "source": "adresowo",
-    "sourceId": "2509708",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-dlugoleka-siedlec-ul-mila-m2v9a8",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Siedlec, ul. Miła",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Siedlec",
-    "street": "ul. Miła",
-    "coordinates": {
-      "lat": 51.10892534758283,
-      "lng": 17.0354122792585
-    },
-    "isNearBorder": false,
-    "areaM2": 5000,
-    "currentPrice": 1450000,
-    "currentPricePerM2": 290,
-    "initialPrice": 1250000,
-    "priceChangeAmount": 200000,
-    "priceChangePercent": 16,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 1250000,
-        "pricePerM2": 250
-      },
-      {
-        "date": "2026-10-13",
-        "price": 1450000,
-        "pricePerM2": 290
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:35.568Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/5f/58/264b8c_3a24_cover@2x-dzialka-siedliskowa-wroclawski-siedlec.webp",
-    "isDirectOwner": true,
-    "previousPrice": 1250000
-  },
-  {
-    "id": "adresowo-2509472",
-    "source": "adresowo",
-    "sourceId": "2509472",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-sroda-slaska-kulin-5-400-m2-d6q6h6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Kulin",
-    "voivodeship": "dolnoslaskie",
-    "county": "sredzki",
-    "city": "Kulin",
-    "coordinates": {
-      "lat": 52.23141566241437,
-      "lng": 17.283711981115996
-    },
-    "isNearBorder": false,
-    "areaM2": 5400,
-    "currentPrice": 216000,
-    "currentPricePerM2": 40,
-    "initialPrice": 216000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 216000,
-        "pricePerM2": 40
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:35.568Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/74/59/264aa0_b343_cover@2x-dzialka-siedliskowa-sredzki-kulin.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-2506938",
-    "source": "adresowo",
-    "sourceId": "2506938",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-wolow-uskorz-wielki-9-087-m2-l7z7i6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Uskorz Wielki",
-    "voivodeship": "dolnoslaskie",
-    "county": "wolowski",
-    "city": "Uskorz Wielki",
-    "coordinates": {
-      "lat": 51.3362941771169,
-      "lng": 16.637154389805776
-    },
-    "isNearBorder": false,
-    "areaM2": 9087,
-    "currentPrice": 499000,
-    "currentPricePerM2": 54.91,
-    "initialPrice": 499000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 499000,
-        "pricePerM2": 54.91
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:35.568Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/26/75/2640ba_4bad_cover@2x-dzialka-rolna-wolowski-uskorz-wielki.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4373178",
-    "source": "adresowo",
-    "sourceId": "4373178",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolno-budowlana-kostomloty-karczyce-4-400-m2-p3b9d9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Karczyce",
-    "voivodeship": "dolnoslaskie",
-    "county": "sredzki",
-    "city": "Karczyce",
-    "coordinates": {
-      "lat": 52.22814593849325,
-      "lng": 17.26431101589978
-    },
-    "isNearBorder": false,
-    "areaM2": 4400,
-    "currentPrice": 135000,
-    "currentPricePerM2": 30.68,
-    "initialPrice": 135000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-30",
-        "price": 135000,
-        "pricePerM2": 30.68
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-30T14:49:55.430Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/43/3b/42baba_af14_cover@2x-dzialka-rolno-budowlana-sredzki-karczyce.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4372758",
-    "source": "adresowo",
-    "sourceId": "4372758",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-wolow-stobno-2-930-m2-c7a1w7",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Stobno",
-    "voivodeship": "dolnoslaskie",
-    "county": "wolowski",
-    "city": "Stobno",
-    "coordinates": {
-      "lat": 51.340271081245845,
-      "lng": 16.62556421878879
-    },
-    "isNearBorder": false,
-    "areaM2": 2930,
-    "currentPrice": 219000,
-    "currentPricePerM2": 74.74,
-    "initialPrice": 219000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-30",
-        "price": 219000,
-        "pricePerM2": 74.74
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-30T14:49:55.430Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/7e/77/42b916_5b98_cover@2x-dzialka-siedliskowa-wolowski-stobno.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68692825",
-    "source": "otodom",
-    "sourceId": "68692825",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/rolna-zagrodowa-wz-30-min-od-wroclawia-cisza-ID4Ee8N",
-    "propertyType": "habitat",
-    "title": "Rolna zagrodowa! WZ |30 min od Wrocławia! | Cisza!",
-    "voivodeship": "dolnoslaskie",
-    "county": "oławski",
-    "city": "Wójcice",
-    "coordinates": {
-      "lat": 50.94881571668583,
-      "lng": 17.300546329324764
-    },
-    "isNearBorder": false,
-    "areaM2": 65826,
-    "currentPrice": 679999,
-    "currentPricePerM2": 10.33,
-    "initialPrice": 679999,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-01",
-        "price": 679999,
-        "pricePerM2": 10.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-01T10:25:08.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4375348",
-    "source": "adresowo",
-    "sourceId": "4375348",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-janowice-wielkie-komarno-komarno-z1i0u0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Komarno, Komarno",
-    "voivodeship": "dolnoslaskie",
-    "county": "karkonoski",
-    "city": "Komarno",
-    "street": "Komarno",
-    "coordinates": {
-      "lat": 50.84530675517222,
-      "lng": 15.659357290771597
-    },
-    "isNearBorder": true,
-    "areaM2": 2269,
-    "currentPrice": 140000,
-    "currentPricePerM2": 61.7,
-    "initialPrice": 140000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-01",
-        "price": 140000,
-        "pricePerM2": 61.7
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-01T22:10:47.323Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/58/63/42c334_b8ce_cover@2x-dzialka-siedliskowa-karkonoski-komarno.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-65837433",
-    "source": "otodom",
-    "sourceId": "65837433",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-siedliskowa-2ha-pozwolenie-dom-gospodarczy-hala-ID4sfk5",
-    "propertyType": "habitat",
-    "title": "Działka budowlana siedliskowa 2ha pozwolenie DOM + gospodarczy hala",
-    "voivodeship": "dolnoslaskie",
-    "county": "wrocławski",
-    "city": "Wrocław",
-    "street": "ul. Zajączkowska",
-    "coordinates": {
-      "lat": 51.10744027688538,
-      "lng": 17.04126117843622
-    },
-    "isNearBorder": false,
-    "areaM2": 20060,
-    "currentPrice": 3480000,
-    "currentPricePerM2": 173.48,
-    "initialPrice": 4980000,
-    "priceChangeAmount": -1500000,
-    "priceChangePercent": -30.1,
-    "priceHistory": [
-      {
-        "date": "2026-09-14",
-        "price": 4980000,
-        "pricePerM2": 248.26
-      },
-      {
-        "date": "2026-12-03",
-        "price": 3980000,
-        "pricePerM2": 198.4
-      },
-      {
-        "date": "2026-12-04",
-        "price": 3480000,
-        "pricePerM2": 173.48
-      }
-    ],
-    "status": "price_drop",
-    "firstSeenAt": "2026-09-14T18:01:09.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Imtlb3Z3NXBmeXo4My1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.jAsNcdwsTMC8TxAddz1IW8viHN0kHXoZfTCw6EXo60Q/image;s=655x491;q=80",
-    "isDirectOwner": true,
-    "previousPrice": 3980000
-  },
-  {
-    "id": "adresowo-4383640",
-    "source": "adresowo",
-    "sourceId": "4383640",
-    "sourceUrl": "https://adresowo.pl/o/dom-wegliniec-piaseczna-115-m2-n7w5f0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Piaseczna",
-    "voivodeship": "dolnoslaskie",
-    "county": "zgorzelecki",
-    "city": "Piaseczna",
-    "coordinates": {
-      "lat": 51.15658395442167,
-      "lng": 15.010151813940928
-    },
-    "isNearBorder": true,
-    "areaM2": 115,
-    "currentPrice": 350000,
-    "currentPricePerM2": 3043.48,
-    "initialPrice": 350000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 350000,
-        "pricePerM2": 3043.48
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:33:06.275Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/16/5e/42e398_6a67_cover@2x-dom-zgorzelecki-piaseczna.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4382156",
-    "source": "adresowo",
-    "sourceId": "4382156",
-    "sourceUrl": "https://adresowo.pl/o/dom-luban-radogoszcz-220-m2-q2c7n9",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Radogoszcz",
-    "voivodeship": "dolnoslaskie",
-    "county": "lubanski",
-    "city": "Radogoszcz",
-    "coordinates": {
-      "lat": 51.116498412859535,
-      "lng": 15.276026215998407
-    },
-    "isNearBorder": true,
-    "areaM2": 220,
-    "currentPrice": 730000,
-    "currentPricePerM2": 3318.18,
-    "initialPrice": 730000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 730000,
-        "pricePerM2": 3318.18
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T14:33:06.275Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/46/62/42ddcc_cac2_cover@2x-dom-lubanski-radogoszcz.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68711643",
-    "source": "otodom",
-    "sourceId": "68711643",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-zagrodowa-bogdaszowice-blisko-wroclawia-ul-agrestowa-ID4Ej2j",
-    "propertyType": "habitat",
-    "title": "DZIAŁKA ZAGRODOWA | BOGDASZOWICE | BLISKO WROCŁAWIA | UL. AGRESTOWA",
-    "voivodeship": "dolnoslaskie",
-    "county": "wrocławski",
-    "city": "Bogdaszowice",
-    "street": "ul. Agrestowa",
-    "coordinates": {
-      "lat": 51.03868934860206,
-      "lng": 16.76730023110457
-    },
-    "isNearBorder": false,
-    "areaM2": 5000,
-    "currentPrice": 449000,
-    "currentPricePerM2": 89.8,
-    "initialPrice": 449000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 449000,
-        "pricePerM2": 89.8
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T10:41:59.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68549999",
-    "source": "otodom",
-    "sourceId": "68549999",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dom-w-gorach-z-siedliskiem-i-trzema-stawami-dzialka-1-25-ha-ID4DCZ9",
-    "propertyType": "habitat",
-    "title": "Dom w górach z siedliskiem i trzema stawami, działka 1,25 ha",
-    "voivodeship": "dolnoslaskie",
-    "county": "kamiennogórski",
-    "city": "Stara Białka",
-    "coordinates": {
-      "lat": 50.78510167344743,
-      "lng": 16.02672861852961
-    },
-    "isNearBorder": true,
-    "areaM2": 228,
-    "currentPrice": 580000,
-    "currentPricePerM2": 2543.86,
-    "initialPrice": 580000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-21",
-        "price": 580000,
-        "pricePerM2": 2543.86
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-21T09:03:12.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFlczBydmFwbTY2bjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qAPdAEIEjfrDqSl9R6rt4zQOQ8RkNJRpg1ukc4Tyuc4/image;s=655x491;q=80",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4385574",
-    "source": "adresowo",
-    "sourceId": "4385574",
-    "sourceUrl": "https://adresowo.pl/o/dom-sobotka-naslawice-240-m2-l2j5v7",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Nasławice",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Nasławice",
-    "coordinates": {
-      "lat": 51.10665597310288,
-      "lng": 17.031437924699784
-    },
-    "isNearBorder": false,
-    "areaM2": 240,
-    "currentPrice": 1390000,
-    "currentPricePerM2": 5791.67,
-    "initialPrice": 1390000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-08",
-        "price": 1390000,
-        "pricePerM2": 5791.67
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-08T15:06:27.101Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/54/17/42eb26_3bb7_cover@2x-dom-wroclawski-naslawice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68714404",
-    "source": "otodom",
-    "sourceId": "68714404",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/pogorze-izerskie-dzialka-siedliskowa-rola-ID4EjKQ",
-    "propertyType": "habitat",
-    "title": "Pogórze Izerskie - Działka Siedliskowa+Rola",
-    "voivodeship": "dolnoslaskie",
-    "county": "karkonoski",
-    "city": "Stara Kamienica",
-    "street": "ul. Malachitowa",
-    "coordinates": {
-      "lat": 50.8440483242043,
-      "lng": 15.640226948532234
-    },
-    "isNearBorder": true,
-    "areaM2": 13937,
-    "currentPrice": 340000,
-    "currentPricePerM2": 24.4,
-    "initialPrice": 340000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-07",
-        "price": 340000,
-        "pricePerM2": 24.4
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-07T17:22:06.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68499368",
-    "source": "otodom",
-    "sourceId": "68499368",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-rolne-plantacja-borowki-2-97ha-duzy-dom-i-dzialka-wojborz-ID4DpOv",
-    "propertyType": "habitat",
-    "title": "Gospodarstwo Rolne Plantacja Borówki 2,97ha Duży Dom i Działka Wojbórz",
-    "voivodeship": "dolnoslaskie",
-    "county": "kłodzki",
-    "city": "Wojbórz",
-    "street": "Wojbórz 33",
-    "coordinates": {
-      "lat": 50.43366631228527,
-      "lng": 16.650434546399133
-    },
-    "isNearBorder": true,
-    "areaM2": 600,
-    "currentPrice": 2300000,
-    "currentPricePerM2": 3833.33,
-    "initialPrice": 2300000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-06",
-        "price": 2300000,
-        "pricePerM2": 3833.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-06T17:50:15.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN0eXF6YzMxdmVlcTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.W6YWV_H1Vu6QLCIGpZrpz_rmyIg6DJoY83lqpPaBLk0/image;s=655x491;q=80",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68722400",
-    "source": "otodom",
-    "sourceId": "68722400",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/na-sprzedaz-dzialka-pod-zabudowe-zagrodowa-ID4ElPO",
-    "propertyType": "habitat",
-    "title": "Na sprzedaż działka pod zabudowę zagrodową",
-    "voivodeship": "dolnoslaskie",
-    "county": "górowski",
-    "city": "Sławęcice",
-    "coordinates": {
-      "lat": 51.66727531592377,
-      "lng": 16.540419773281275
-    },
-    "isNearBorder": false,
-    "areaM2": 3046,
-    "currentPrice": 139000,
-    "currentPricePerM2": 45.63,
-    "initialPrice": 139000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-09",
-        "price": 139000,
-        "pricePerM2": 45.63
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-09T15:27:27.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68542916",
-    "source": "otodom",
-    "sourceId": "68542916",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-w-tyliach-nieopodal-zgorzelca-ID4DB8U",
-    "propertyType": "habitat",
-    "title": "Siedlisko w Tyliach, nieopodal Zgorzelca",
-    "voivodeship": "dolnoslaskie",
-    "county": "zgorzelecki",
-    "city": "Tylice",
-    "coordinates": {
-      "lat": 51.15539101646962,
-      "lng": 14.999935803239172
-    },
-    "isNearBorder": true,
-    "areaM2": 150,
-    "currentPrice": 299000,
-    "currentPricePerM2": 1993.33,
-    "initialPrice": 299000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-10-19",
-        "price": 299000,
-        "pricePerM2": 1993.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-10-19T12:40:58.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhZzFwdHZvMzJvZDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Z8NOxcKGq6yzzdpnE3avxw-08q6kBKpYgmh82ZkkrfM/image;s=655x491;q=80",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4390366",
-    "source": "adresowo",
-    "sourceId": "4390366",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-oborniki-slaskie-roscislawice-ul-wolowska-b1k2t3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Rościsławice, ul. Wołowska",
-    "voivodeship": "dolnoslaskie",
-    "county": "trzebnicki",
-    "city": "Rościsławice",
-    "street": "ul. Wołowska",
-    "coordinates": {
-      "lat": 51.30783254593172,
-      "lng": 17.068342718682153
-    },
-    "isNearBorder": false,
-    "areaM2": 13300,
-    "currentPrice": 665000,
-    "currentPricePerM2": 50,
-    "initialPrice": 665000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-11",
-        "price": 665000,
-        "pricePerM2": 50
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-11T20:24:34.632Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/60/11/42fdde_bd2c_cover@2x-dzialka-siedliskowa-trzebnicki-roscislawice.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68616590",
-    "source": "otodom",
-    "sourceId": "68616590",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-siedliskowa-3000-m-w-olesnica-spalice-ID4DUjc",
-    "propertyType": "habitat",
-    "title": "Działka Siedliskowa  3000 m² w Oleśnica Spalice",
-    "voivodeship": "dolnoslaskie",
-    "county": "oleśnicki",
-    "city": "Spalice",
-    "street": "Jesionowa",
-    "coordinates": {
-      "lat": 51.2040848996218,
-      "lng": 17.372544504499498
-    },
-    "isNearBorder": false,
-    "areaM2": 3000,
-    "currentPrice": 330000,
-    "currentPricePerM2": 110,
-    "initialPrice": 330000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-11-09",
-        "price": 330000,
-        "pricePerM2": 110
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-11-09T14:45:16.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68731228",
-    "source": "otodom",
-    "sourceId": "68731228",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/cisza-przestrzen-i-widoki-dzialki-siedliskowe-n-ID4Eo8c",
-    "propertyType": "habitat",
-    "title": "Cisza, przestrzeń i widoki - działki siedliskowe n",
-    "voivodeship": "dolnoslaskie",
-    "county": "karkonoski",
-    "city": "Podgórzyn",
-    "coordinates": {
-      "lat": 50.84418721207089,
-      "lng": 15.65132680977521
-    },
-    "isNearBorder": true,
-    "areaM2": 1200,
-    "currentPrice": 159000,
-    "currentPricePerM2": 132.5,
-    "initialPrice": 159000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-12",
-        "price": 159000,
-        "pricePerM2": 132.5
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-12T22:29:18.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
-  },
-  {
-    "id": "otodom-68732787",
-    "source": "otodom",
-    "sourceId": "68732787",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/dzialka-zagrodowa-1700-m-w-krzeptowie-media-ID4Eoxl",
-    "propertyType": "habitat",
-    "title": "Działka zagrodowa 1700 m² w Krzeptowie – media",
-    "voivodeship": "dolnoslaskie",
-    "county": "wrocławski",
-    "city": "Krzeptów",
-    "coordinates": {
-      "lat": 51.03885789413687,
-      "lng": 16.76261059472977
-    },
-    "isNearBorder": false,
-    "areaM2": 1732,
-    "currentPrice": 489000,
-    "currentPricePerM2": 282.33,
-    "initialPrice": 489000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-13",
-        "price": 489000,
-        "pricePerM2": 282.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-13T22:30:17.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4394380",
-    "source": "adresowo",
-    "sourceId": "4394380",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-siechnice-smardzow-1-623-m2-a4p4w6",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Smardzów",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Smardzów",
-    "coordinates": {
-      "lat": 51.10799754455794,
-      "lng": 17.030675305518503
-    },
-    "isNearBorder": false,
-    "areaM2": 1623,
-    "currentPrice": 435000,
-    "currentPricePerM2": 268.02,
-    "initialPrice": 435000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-14",
-        "price": 435000,
-        "pricePerM2": 268.02
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-14T20:20:04.357Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/38/66/430d8c_8ce9_cover@2x-dzialka-siedliskowa-wroclawski-smardzow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "adresowo-4393700",
-    "source": "adresowo",
-    "sourceId": "4393700",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-rolna-dobromierz-szymanow-15-ha-c2w9w1",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Szymanów",
-    "voivodeship": "dolnoslaskie",
-    "county": "swidnicki",
-    "city": "Szymanów",
-    "coordinates": {
-      "lat": 50.84900762093491,
-      "lng": 16.484690950528172
-    },
-    "isNearBorder": false,
-    "areaM2": 155000,
-    "currentPrice": 1620000,
-    "currentPricePerM2": 10.45,
-    "initialPrice": 1620000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-14",
-        "price": 1620000,
-        "pricePerM2": 10.45
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-14T20:20:04.357Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/23/4f/430ae4_9d20_cover@2x-dzialka-rolna-swidnicki-szymanow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68210505",
-    "source": "otodom",
-    "sourceId": "68210505",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowe-siedlisko-na-pogorzu-izerskim-idealne-ID4CcFr",
-    "propertyType": "habitat",
-    "title": "Wyjątkowe siedlisko na Pogórzu Izerskim – idealne",
-    "voivodeship": "dolnoslaskie",
-    "county": "karkonoski",
-    "city": "Barcinek",
-    "coordinates": {
-      "lat": 50.84955784941562,
-      "lng": 15.652230898287522
-    },
-    "isNearBorder": true,
-    "areaM2": 370,
-    "currentPrice": 930000,
-    "currentPricePerM2": 2513.51,
-    "initialPrice": 930000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-07-14",
-        "price": 930000,
-        "pricePerM2": 2513.51
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-07-14T12:44:33.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imd2MTZ3ZmY5ZTA5NTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9aiylR2VvuM_uDAdpLim70kzWYwLRVKCurAZW9DNUko/image;s=655x491;q=80",
-    "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-4394906",
-    "source": "adresowo",
-    "sourceId": "4394906",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-siedliskowa-katy-wroclawskie-krzeptow-1-732-m2-w4e9o0",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Krzeptów",
-    "voivodeship": "dolnoslaskie",
-    "county": "wroclawski",
-    "city": "Krzeptów",
-    "coordinates": {
-      "lat": 51.10850686750793,
-      "lng": 17.034979026869937
-    },
-    "isNearBorder": false,
-    "areaM2": 1732,
-    "currentPrice": 489000,
-    "currentPricePerM2": 282.33,
-    "initialPrice": 489000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-16",
-        "price": 489000,
-        "pricePerM2": 282.33
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-16T00:01:20.600Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/57/7b/430f9a_ef5e_cover@2x-dzialka-siedliskowa-wroclawski-krzeptow.webp",
-    "isDirectOwner": true
-  },
-  {
-    "id": "otodom-68744359",
-    "source": "otodom",
-    "sourceId": "68744359",
-    "sourceUrl": "https://www.otodom.pl/pl/oferta/zerniki-wroclawskie-dzialka-siedliskowa-3432m-ID4ErxZ",
-    "propertyType": "habitat",
-    "title": "Żerniki Wrocławskie, działka siedliskowa 3432m²",
-    "voivodeship": "dolnoslaskie",
-    "county": "wrocławski",
-    "city": "Żerniki Wrocławskie",
-    "street": "ul. Wierzbowa",
-    "coordinates": {
-      "lat": 51.03723548659401,
-      "lng": 17.157010874425648
-    },
-    "isNearBorder": false,
-    "areaM2": 3432,
-    "currentPrice": 1880000,
-    "currentPricePerM2": 547.79,
-    "initialPrice": 1880000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-12-17",
-        "price": 1880000,
-        "pricePerM2": 547.79
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-12-17T10:20:46.000Z",
-    "lastSeenAt": "2026-12-18T10:18:11.521Z",
-    "isDirectOwner": false
   },
   {
     "id": "adresowo-4039176",
@@ -7115,41 +7190,6 @@
     "lastSeenAt": "2026-12-17T10:47:21.357Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6IjJ1aTZ2bWZpdzg3eS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE0IiwicCI6IjEwLC0xMCIsImEiOiIwIn1dfQ.yG_FdfQONI4hVVNhUhSMRicCn_O-ny6eW6WXYdACHOM/image;s=655x491;q=80",
     "isDirectOwner": false
-  },
-  {
-    "id": "adresowo-2317400",
-    "source": "adresowo",
-    "sourceId": "2317400",
-    "sourceUrl": "https://adresowo.pl/o/dzialka-budowlana-ziebice-ul-paczkowska-t5s6e3",
-    "propertyType": "habitat",
-    "title": "Siedlisko — Ziębice Nieszków, ul. Paczkowska",
-    "voivodeship": "dolnoslaskie",
-    "county": "zabkowicki",
-    "city": "Ziębice Nieszków",
-    "street": "ul. Paczkowska",
-    "coordinates": {
-      "lat": 50.58946048618973,
-      "lng": 16.811359917714487
-    },
-    "isNearBorder": true,
-    "areaM2": 1002,
-    "currentPrice": 79000,
-    "currentPricePerM2": 78.84,
-    "initialPrice": 79000,
-    "priceChangeAmount": 0,
-    "priceChangePercent": 0,
-    "priceHistory": [
-      {
-        "date": "2026-09-24",
-        "price": 79000,
-        "pricePerM2": 78.84
-      }
-    ],
-    "status": "active",
-    "firstSeenAt": "2026-09-24T20:08:35.568Z",
-    "lastSeenAt": "2026-12-17T10:47:21.357Z",
-    "imageUrl": "https://s2.adresowa.pl/oi/35/10/235c58_4c51_cover@2x-dzialka-budowlana-zabkowicki-ziebice.webp",
-    "isDirectOwner": true
   },
   {
     "id": "otodom-9000062413",
@@ -7633,11 +7673,12 @@
         "pricePerM2": 300
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "2026-11-17T13:23:25.000Z",
     "lastSeenAt": "2026-12-11T20:25:50.691Z",
     "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1zNW13d204c2g3eS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.m57BPq2c09njpHDdCWwKgHnq9ITuzW5JCKB3cMo1UGs/image;s=655x491;q=80",
-    "isDirectOwner": false
+    "isDirectOwner": false,
+    "removedAt": "2026-12-19T09:51:38.063Z"
   },
   {
     "id": "otodom-9000062396",
@@ -7668,10 +7709,11 @@
         "pricePerM2": 200
       }
     ],
-    "status": "active",
+    "status": "removed",
     "firstSeenAt": "1999-03-01T00:00:01.000Z",
     "lastSeenAt": "2026-12-11T20:25:50.691Z",
-    "isDirectOwner": true
+    "isDirectOwner": true,
+    "removedAt": "2026-12-19T09:51:38.063Z"
   },
   {
     "id": "otodom-67422597",

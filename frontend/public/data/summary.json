@@ -1,12 +1,12 @@
 {
-  "totalHouses": 39113,
-  "totalPlots": 62778,
-  "totalHabitats": 3594,
-  "totalPriceDrops": 14018,
-  "avgHousePricePerM2": 7043,
-  "avgPlotPricePerM2": 245,
+  "totalHouses": 39259,
+  "totalPlots": 62842,
+  "totalHabitats": 3591,
+  "totalPriceDrops": 14130,
+  "avgHousePricePerM2": 7046,
+  "avgPlotPricePerM2": 246,
   "avgHabitatPricePerM2": 1929,
-  "lastUpdated": "2026-12-18T11:17:05.238Z",
+  "lastUpdated": "2026-12-19T10:49:17.675Z",
   "topPriceDrops": [
     {
       "id": "otodom-68295635",
@@ -43,7 +43,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-08-09T08:29:59.000Z",
-      "lastSeenAt": "2026-12-18T11:17:00.566Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNmNHlxbmQyM3ltZjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.AKNkM98v_BWAmtu4G0wKwjzutm7waFrSwS-UnPCTjEY/image;s=655x491;q=80",
       "isDirectOwner": true,
       "previousPrice": 4099000
@@ -87,6 +87,45 @@
       "lastSeenAt": "2026-12-18T10:29:48.792Z",
       "isDirectOwner": false,
       "previousPrice": 240000
+    },
+    {
+      "id": "otodom-68745022",
+      "source": "otodom",
+      "sourceId": "68745022",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/syndyk-sprzeda-nieruchomosci-w-woj-pomorskim-i-zachodniopomorskim-ID4ErIG",
+      "propertyType": "plot",
+      "title": "Syndyk sprzeda Nieruchomości w woj. pomorskim i zachodniopomorskim",
+      "voivodeship": "zachodniopomorskie",
+      "county": "świdwiński",
+      "city": "Berkanowo",
+      "coordinates": {
+        "lat": 53.77039312853404,
+        "lng": 15.783445496500404
+      },
+      "isNearBorder": false,
+      "areaM2": 511869,
+      "currentPrice": 16400,
+      "currentPricePerM2": 0.03,
+      "initialPrice": 2199000,
+      "priceChangeAmount": -2182600,
+      "priceChangePercent": -99.3,
+      "priceHistory": [
+        {
+          "date": "2026-12-17",
+          "price": 2199000,
+          "pricePerM2": 4.3
+        },
+        {
+          "date": "2026-12-19",
+          "price": 16400,
+          "pricePerM2": 0.03
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "2026-12-17T12:45:00.000Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
+      "isDirectOwner": true,
+      "previousPrice": 2199000
     },
     {
       "id": "otodom-9000062416",
@@ -162,7 +201,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-25T09:12:42.823Z",
-      "lastSeenAt": "2026-12-18T10:33:59.817Z",
+      "lastSeenAt": "2026-12-19T10:07:19.520Z",
       "imageUrl": "https://s2.adresowa.pl/oi/71/5e/41e5d8_81dc_cover@2x-dzialka-budowlana-lodzki-wschodni-nowe-skoszewy.webp",
       "isDirectOwner": true,
       "previousPrice": 24120065
@@ -202,7 +241,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-23T09:16:41.632Z",
-      "lastSeenAt": "2026-12-18T11:12:59.757Z",
+      "lastSeenAt": "2026-12-19T10:45:07.015Z",
       "imageUrl": "https://s2.adresowa.pl/oi/2d/75/40beb4_d441_cover@2x-dzialka-rolna-kepinski-czermin.webp",
       "isDirectOwner": true,
       "previousPrice": 250000
@@ -242,10 +281,50 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:29:27.806Z",
-      "lastSeenAt": "2026-12-18T11:17:00.566Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
       "imageUrl": "https://s2.adresowa.pl/oi/49/39/131bef_4970_cover@2x-dzialka-inwestycyjna-kolobrzeski-sarbia.webp",
       "isDirectOwner": true,
       "previousPrice": 1450000
+    },
+    {
+      "id": "otodom-9000062419",
+      "source": "otodom",
+      "sourceId": "9000062419",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/nadmorska-dzialka-inwestycyjna-pod-apartamenty-ustronie-morskie-ID4bovn",
+      "propertyType": "plot",
+      "title": "nadmorska działka inwestycyjna pod apartamenty, Ustronie Morskie",
+      "voivodeship": "zachodniopomorskie",
+      "county": "kołobrzeski",
+      "city": "Ustronie Morskie",
+      "street": "ul. Kołobrzeska",
+      "coordinates": {
+        "lat": 54.175568256054966,
+        "lng": 15.583849188038661
+      },
+      "isNearBorder": false,
+      "areaM2": 49325,
+      "currentPrice": 79000,
+      "currentPricePerM2": 79,
+      "initialPrice": 8000000,
+      "priceChangeAmount": -7921000,
+      "priceChangePercent": -99,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 8000000,
+          "pricePerM2": 162.19
+        },
+        {
+          "date": "2026-12-19",
+          "price": 79000,
+          "pricePerM2": 79
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
+      "isDirectOwner": false,
+      "previousPrice": 129000
     },
     {
       "id": "otodom-67690297",
@@ -282,50 +361,10 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-06-12T18:09:15.000Z",
-      "lastSeenAt": "2026-12-18T10:49:36.579Z",
+      "lastSeenAt": "2026-12-19T10:22:33.343Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJmbiI6Im94eTZva2JhOGNkdjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNCIsInAiOiIxMCwtMTAiLCJhIjoiMCJ9XX0.2B-K1R4Ifb9K7YlSmcuMBtGA0LYwm7UAx8nq3CZqRu8/image;s=655x491;q=80",
       "isDirectOwner": false,
       "previousPrice": 88836
-    },
-    {
-      "id": "otodom-9000062396",
-      "source": "otodom",
-      "sourceId": "9000062396",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/sprzedam-dzialke-inwestycyjna-ul-sklodowska-73-torun-teren-elana-ID454T8",
-      "propertyType": "plot",
-      "title": "Sprzedam działkę inwestycyjną ul. Skłodowska 73 , TORUŃ, teren Elana",
-      "voivodeship": "kujawsko-pomorskie",
-      "county": "toruński",
-      "city": "Toruń",
-      "street": "ul. Marii Skłodowskiej-Curie",
-      "coordinates": {
-        "lat": 53.01283194401721,
-        "lng": 18.606648631582495
-      },
-      "isNearBorder": false,
-      "areaM2": 3500,
-      "currentPrice": 29500,
-      "currentPricePerM2": 95.78,
-      "initialPrice": 1790000,
-      "priceChangeAmount": -1760500,
-      "priceChangePercent": -98.4,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 1790000,
-          "pricePerM2": 511.43
-        },
-        {
-          "date": "2026-12-11",
-          "price": 29500,
-          "pricePerM2": 95.78
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-11T20:29:58.709Z",
-      "isDirectOwner": true,
-      "previousPrice": 60000
     },
     {
       "id": "adresowo-4103492",
@@ -367,7 +406,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:07:54.511Z",
-      "lastSeenAt": "2026-12-18T10:18:11.348Z",
+      "lastSeenAt": "2026-12-19T09:51:37.915Z",
       "imageUrl": "https://s2.adresowa.pl/oi/28/7a/3e9d44_8dc9_cover@2x-dzialka-budowlana-karkonoski-radomierz.webp",
       "isDirectOwner": true,
       "previousPrice": 4521000
@@ -650,6 +689,46 @@
       "previousPrice": 155000
     },
     {
+      "id": "otodom-9000062419",
+      "source": "otodom",
+      "sourceId": "9000062419",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/sprzedam-dzialke-przemyslowa-ID4wI5Y",
+      "propertyType": "plot",
+      "title": "Sprzedam działkę przemysłową",
+      "voivodeship": "lodzkie",
+      "county": "bełchatowski",
+      "city": "Kleszczów",
+      "street": "ul. Ogrodowa",
+      "coordinates": {
+        "lat": 51.36871742570092,
+        "lng": 19.3757993857823
+      },
+      "isNearBorder": false,
+      "areaM2": 32286,
+      "currentPrice": 120000,
+      "currentPricePerM2": 26.89,
+      "initialPrice": 2900000,
+      "priceChangeAmount": -2780000,
+      "priceChangePercent": -95.9,
+      "priceHistory": [
+        {
+          "date": "1999-03-01",
+          "price": 2900000,
+          "pricePerM2": 89.82
+        },
+        {
+          "date": "2026-12-19",
+          "price": 120000,
+          "pricePerM2": 26.89
+        }
+      ],
+      "status": "price_drop",
+      "firstSeenAt": "1999-03-01T00:00:01.000Z",
+      "lastSeenAt": "2026-12-19T10:07:19.520Z",
+      "isDirectOwner": true,
+      "previousPrice": 235000
+    },
+    {
       "id": "otodom-9000062410",
       "source": "otodom",
       "sourceId": "9000062410",
@@ -764,7 +843,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-09T12:03:03.205Z",
-      "lastSeenAt": "2026-12-18T11:12:59.757Z",
+      "lastSeenAt": "2026-12-19T10:45:07.015Z",
       "imageUrl": "https://s2.adresowa.pl/oi/4c/4f/418624_cadd_cover@2x-dzialka-budowlana-ostrowski-przygodzice.webp",
       "isDirectOwner": true,
       "previousPrice": 1200000
@@ -885,49 +964,49 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-29T11:16:49.078Z",
-      "lastSeenAt": "2026-12-18T11:08:36.578Z",
+      "lastSeenAt": "2026-12-19T10:40:52.268Z",
       "imageUrl": "https://s2.adresowa.pl/oi/57/79/413d3c_852e_cover@2x-dzialka-budowlana-szczycienski-stare-czajki.webp",
       "isDirectOwner": true,
       "previousPrice": 80000
     },
     {
-      "id": "otodom-9000062396",
+      "id": "otodom-9000062419",
       "source": "otodom",
-      "sourceId": "9000062396",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/wyjatkowe-siedlisko-w-otoczeniu-natury-ID4DSxG",
+      "sourceId": "9000062419",
+      "sourceUrl": "https://www.otodom.pl/pl/oferta/siedlisko-3931-m2-skowieszynek-kazimierz-dolny-ID4Egpd",
       "propertyType": "habitat",
-      "title": "WYJĄTKOWE SIEDLISKO W OTOCZENIU NATURY",
-      "voivodeship": "mazowieckie",
-      "county": "nowodworski",
-      "city": "Brzozówka",
+      "title": "Siedlisko 3931 m2  Skowieszynek  Kazimierz Dolny.",
+      "voivodeship": "lubelskie",
+      "county": "puławski",
+      "city": "Skowieszynek",
       "coordinates": {
-        "lat": 52.4268446023009,
-        "lng": 20.71470856517923
+        "lat": 51.32706833832825,
+        "lng": 21.954431390178897
       },
       "isNearBorder": false,
-      "areaM2": 285,
-      "currentPrice": 259000,
-      "currentPricePerM2": 72.88,
-      "initialPrice": 2690000,
-      "priceChangeAmount": -2431000,
-      "priceChangePercent": -90.4,
+      "areaM2": 100,
+      "currentPrice": 98460,
+      "currentPricePerM2": 45,
+      "initialPrice": 1190000,
+      "priceChangeAmount": -1091540,
+      "priceChangePercent": -91.7,
       "priceHistory": [
         {
           "date": "1999-03-01",
-          "price": 2690000,
-          "pricePerM2": 9438.6
+          "price": 1190000,
+          "pricePerM2": 11900
         },
         {
-          "date": "2026-12-11",
-          "price": 259000,
-          "pricePerM2": 72.88
+          "date": "2026-12-19",
+          "price": 98460,
+          "pricePerM2": 45
         }
       ],
       "status": "price_drop",
       "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-11T20:52:14.173Z",
+      "lastSeenAt": "2026-12-19T09:59:35.068Z",
       "isDirectOwner": false,
-      "previousPrice": 2690000
+      "previousPrice": 370000
     },
     {
       "id": "otodom-9000062416",
@@ -1014,7 +1093,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-17T22:17:41.977Z",
-      "lastSeenAt": "2026-12-18T10:53:14.169Z",
+      "lastSeenAt": "2026-12-19T10:26:02.340Z",
       "imageUrl": "https://s2.adresowa.pl/oi/4c/4e/1b2410_f146_cover@2x-dzialka-budowlana-bielski-augustowo.webp",
       "isDirectOwner": true,
       "county": "bielski",
@@ -1056,7 +1135,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-05T11:48:15.352Z",
-      "lastSeenAt": "2026-12-18T10:18:11.348Z",
+      "lastSeenAt": "2026-12-19T09:51:37.915Z",
       "imageUrl": "https://s2.adresowa.pl/oi/7c/20/4227d6_c4d4_cover@2x-dzialka-rod-dzierzoniowski-bielawa.webp",
       "isDirectOwner": true,
       "previousPrice": 75000
@@ -1096,7 +1175,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-17T22:12:15.011Z",
-      "lastSeenAt": "2026-12-18T10:26:40.610Z",
+      "lastSeenAt": "2026-12-19T09:59:34.916Z",
       "imageUrl": "https://s2.adresowa.pl/oi/12/7c/3d9d3a_6795_cover@2x-dzialka-rolno-budowlana-chelmski-aleksandria-krzywowolska.webp",
       "isDirectOwner": true,
       "county": "chelmski",
@@ -1137,7 +1216,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:26:37.927Z",
-      "lastSeenAt": "2026-12-18T10:33:59.700Z",
+      "lastSeenAt": "2026-12-19T10:07:19.393Z",
       "imageUrl": "https://s2.adresowa.pl/oi/51/29/317c6c_ceb8_cover@2x-dom-sieradzki-inczew.webp",
       "isDirectOwner": true,
       "previousPrice": 1900000
@@ -1177,7 +1256,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:30:17.307Z",
-      "lastSeenAt": "2026-12-18T10:33:59.817Z",
+      "lastSeenAt": "2026-12-19T10:07:19.520Z",
       "imageUrl": "https://s2.adresowa.pl/oi/44/75/1fb042_4424_cover@2x-dzialka-budowlana-wielunski-emanuelina.webp",
       "isDirectOwner": true,
       "previousPrice": 999000
@@ -1217,7 +1296,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-09T07:51:37.000Z",
-      "lastSeenAt": "2026-12-18T10:53:14.264Z",
+      "lastSeenAt": "2026-12-19T10:26:02.451Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhrZXhiOTJnZGFtbzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aZgFAInh0YeFnbFOs6dU4yAcB4bXUArxEDjCwq14F1A/image;s=655x491;q=80",
       "isDirectOwner": false,
       "previousPrice": 10500000
@@ -1258,7 +1337,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-28T13:50:36.000Z",
-      "lastSeenAt": "2026-12-18T11:04:27.537Z",
+      "lastSeenAt": "2026-12-19T10:37:01.749Z",
       "isDirectOwner": false,
       "previousPrice": 9800000
     },
@@ -1297,7 +1376,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:28:57.814Z",
-      "lastSeenAt": "2026-12-18T11:17:00.566Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
       "imageUrl": "https://s2.adresowa.pl/oi/39/29/3b8ff4_2bd1_cover@2x-dzialka-rolna-bialogardzki-redlino.webp",
       "isDirectOwner": true,
       "previousPrice": 300000
@@ -1455,7 +1534,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-11-07T20:53:01.000Z",
-      "lastSeenAt": "2026-12-18T11:12:59.757Z",
+      "lastSeenAt": "2026-12-19T10:45:07.015Z",
       "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVkMHR6Y2h2emNrZDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KOAir8rUd6OvQzh9apWQ1nPMymt9p_8kc5knKmI6yOU/image;s=655x491;q=80",
       "isDirectOwner": true,
       "previousPrice": 1631108
@@ -1536,7 +1615,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-10-30T11:22:10.000Z",
-      "lastSeenAt": "2026-12-18T10:43:12.199Z",
+      "lastSeenAt": "2026-12-19T10:16:24.986Z",
       "isDirectOwner": true,
       "previousPrice": 2000000
     },
@@ -1655,7 +1734,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:35:34.243Z",
-      "lastSeenAt": "2026-12-18T10:38:22.223Z",
+      "lastSeenAt": "2026-12-19T10:11:38.233Z",
       "imageUrl": "https://s2.adresowa.pl/oi/39/6d/3f92ae_acb4_cover@2x-dzialka-suski-zawoja.webp",
       "isDirectOwner": true,
       "previousPrice": 1497060
@@ -1735,7 +1814,7 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T20:08:26.289Z",
-      "lastSeenAt": "2026-12-18T10:18:11.348Z",
+      "lastSeenAt": "2026-12-19T09:51:37.915Z",
       "imageUrl": "https://s2.adresowa.pl/oi/78/35/2fd1be_d9ae_cover@2x-dzialka-budowlana-wroclawski-swieta-katarzyna.webp",
       "isDirectOwner": true,
       "previousPrice": 5000000
@@ -1775,49 +1854,10 @@
       ],
       "status": "price_drop",
       "firstSeenAt": "2026-09-24T21:28:47.881Z",
-      "lastSeenAt": "2026-12-18T11:17:00.566Z",
+      "lastSeenAt": "2026-12-19T10:49:13.079Z",
       "imageUrl": "https://s2.adresowa.pl/oi/6e/6f/3ea94a_7956_cover@2x-dzialka-rolna-gryficki-wytok.webp",
       "isDirectOwner": true,
       "previousPrice": 299900
-    },
-    {
-      "id": "otodom-9000062396",
-      "source": "otodom",
-      "sourceId": "9000062396",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/luksusowa-posiadlosc-w-dorotowie-k-olsztyna-ID4EnKr",
-      "propertyType": "house",
-      "title": "Luksusowa posiadłość w Dorotowie k/Olsztyna",
-      "voivodeship": "warminsko-mazurskie",
-      "county": "olsztyński",
-      "city": "Dorotowo",
-      "coordinates": {
-        "lat": 53.78304038649402,
-        "lng": 20.47300199778247
-      },
-      "isNearBorder": false,
-      "areaM2": 213.63,
-      "currentPrice": 359000,
-      "currentPricePerM2": 1994.44,
-      "initialPrice": 2650000,
-      "priceChangeAmount": -2291000,
-      "priceChangePercent": -86.5,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 2650000,
-          "pricePerM2": 12404.62
-        },
-        {
-          "date": "2026-12-11",
-          "price": 359000,
-          "pricePerM2": 1994.44
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-11T21:18:27.195Z",
-      "isDirectOwner": false,
-      "previousPrice": 1499000
     },
     {
       "id": "otodom-9000062399",
@@ -1975,45 +2015,6 @@
       "lastSeenAt": "2026-12-17T11:32:41.230Z",
       "isDirectOwner": false,
       "previousPrice": 410000
-    },
-    {
-      "id": "otodom-9000062410",
-      "source": "otodom",
-      "sourceId": "9000062410",
-      "sourceUrl": "https://www.otodom.pl/pl/oferta/gospodarstwo-4-98-ha-z-domem-i-zabudowaniami-bogoria-dolna-ID4Ec5A",
-      "propertyType": "habitat",
-      "title": "Gospodarstwo 4,98 ha z domem i zabudowaniami | Bogoria Dolna",
-      "voivodeship": "lodzkie",
-      "county": "łowicki",
-      "city": "Bogoria Dolna",
-      "coordinates": {
-        "lat": 51.6368696517171,
-        "lng": 17.383607753020282
-      },
-      "isNearBorder": false,
-      "areaM2": 165,
-      "currentPrice": 170000,
-      "currentPricePerM2": 1700,
-      "initialPrice": 1200000,
-      "priceChangeAmount": -1030000,
-      "priceChangePercent": -85.8,
-      "priceHistory": [
-        {
-          "date": "1999-03-01",
-          "price": 1200000,
-          "pricePerM2": 7272.73
-        },
-        {
-          "date": "2026-12-16",
-          "price": 170000,
-          "pricePerM2": 1700
-        }
-      ],
-      "status": "price_drop",
-      "firstSeenAt": "1999-03-01T00:00:01.000Z",
-      "lastSeenAt": "2026-12-16T15:19:24.411Z",
-      "isDirectOwner": true,
-      "previousPrice": 1200000
     }
   ]
 }
