@@ -169,42 +169,77 @@ async function main() {
       if (!typesToScrape.includes('plot')) typesToScrape.push('plot');
     }
 
-    const freshAll: PropertyOffer[] = [];
+    const rawFreshAll: PropertyOffer[] = [];
     for (const scrapeType of typesToScrape) {
       const fresh = await scrapeCategory(voivodeship, scrapeType, options.maxPages, options.sources);
-      freshAll.push(...fresh);
+      rawFreshAll.push(...fresh);
     }
-    console.log(`Pobrano łącznie ${freshAll.length} ofert dla ${voivodeship}.`);
+
+    // Deduplikacja świeżych ofert po id i sourceUrl (preferuj wpis ze zdjęciem)
+    const freshById = new Map<string, PropertyOffer>();
+    const freshUrlToId = new Map<string, string>();
+    for (const offer of rawFreshAll) {
+      const existingByUrlId = freshUrlToId.get(offer.sourceUrl);
+      const existing = freshById.get(offer.id) || (existingByUrlId ? freshById.get(existingByUrlId) : undefined);
+      if (existing) {
+        if (!existing.imageUrl && offer.imageUrl) {
+          freshById.delete(existing.id);
+          freshById.set(offer.id, offer);
+          freshUrlToId.set(offer.sourceUrl, offer.id);
+        }
+        continue;
+      }
+      freshById.set(offer.id, offer);
+      freshUrlToId.set(offer.sourceUrl, offer.id);
+    }
+    const freshAll = Array.from(freshById.values());
+    console.log(`Pobrano łącznie ${freshAll.length} unikalnych ofert dla ${voivodeship} (z ${rawFreshAll.length} surowych).`);
 
     // Podział na 3 grupy
     const freshHouses = freshAll.filter((o) => o.propertyType === 'house');
     const freshPlots = freshAll.filter((o) => o.propertyType === 'plot');
     const freshHabitats = freshAll.filter((o) => o.propertyType === 'habitat');
 
+    // Usuń ze starych partycji oferty, które zmieniły kategorię (np. przeniesione do siedlisk)
+    const freshHouseIds = new Set(freshHouses.map((o) => o.id));
+    const freshPlotIds = new Set(freshPlots.map((o) => o.id));
+    const freshHabitatIds = new Set(freshHabitats.map((o) => o.id));
+
+    const cleanedExistingHouses = existingHouses.filter(
+      (o) => !freshPlotIds.has(o.id) && !freshHabitatIds.has(o.id)
+    );
+    const cleanedExistingPlots = existingPlots.filter(
+      (o) => !freshHouseIds.has(o.id) && !freshHabitatIds.has(o.id)
+    );
+    const cleanedExistingHabitats = existingHabitats.filter(
+      (o) => !freshHouseIds.has(o.id) && !freshPlotIds.has(o.id)
+    );
+
     const updateGroup = async (name: string, type: PropertyType, existing: PropertyOffer[], fresh: PropertyOffer[]) => {
-      const { merged, stats } = mergeOffers(existing, fresh);
+      const { merged, stats } = mergeOffers(existing, fresh, 14);
+      const activeOffers = merged.filter((o) => o.status !== 'removed');
       console.log(`\n--- Statystyki aktualizacji (${voivodeship} / ${name}) ---`);
       console.log(`  Nowe oferty:       ${stats.newOffersCount}`);
       console.log(`  Obniżki cen:       ${stats.priceDropsCount} 🔥`);
       console.log(`  Podwyżki cen:      ${stats.priceIncreasesCount}`);
       console.log(`  Cena bez zmian:    ${stats.unchangedCount}`);
       console.log(`  Usunięte/nieaktywne: ${stats.removedCount}`);
-      console.log(`  Łącznie aktywne:   ${stats.totalActive}`);
+      console.log(`  Łącznie aktywne:   ${activeOffers.length}`);
 
       if (!options.dryRun) {
-        await savePartition(voivodeship, type, merged);
-        console.log(`Zapisano partycję dla ${voivodeship} / ${name} (${merged.length} ofert)`);
+        await savePartition(voivodeship, type, activeOffers);
+        console.log(`Zapisano partycję dla ${voivodeship} / ${name} (${activeOffers.length} aktywnych ofert)`);
       }
     };
 
     if (options.types.includes('house')) {
-      await updateGroup('Domy', 'house', existingHouses, freshHouses);
+      await updateGroup('Domy', 'house', cleanedExistingHouses, freshHouses);
     }
     if (options.types.includes('plot')) {
-      await updateGroup('Działki', 'plot', existingPlots, freshPlots);
+      await updateGroup('Działki', 'plot', cleanedExistingPlots, freshPlots);
     }
     if (options.types.includes('habitat')) {
-      await updateGroup('Siedliska', 'habitat', existingHabitats, freshHabitats);
+      await updateGroup('Siedliska', 'habitat', cleanedExistingHabitats, freshHabitats);
     }
   }
 

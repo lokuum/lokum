@@ -1,6 +1,12 @@
 import * as cheerio from 'cheerio';
 import type { PropertyOffer, PropertyType, Voivodeship } from 'shared';
-import { classifyPropertyType, getLocationCoordinates, inferCounty, isBorderLocation } from 'shared';
+import {
+  canonicalizeCounty,
+  classifyPropertyType,
+  getLocationCoordinates,
+  inferCounty,
+  isBorderLocation,
+} from 'shared';
 import { ADRESOWO_VOIVODESHIP_CODES } from '../config.js';
 import { fetchWithRetry } from '../utils/http.js';
 import type { FetchResult } from './otodom.js';
@@ -56,12 +62,25 @@ export function parseAdresowoHtml(
     const street = linkEl.find('span.text-neutral-600').first().text().trim() || undefined;
 
     // Cena i metraż
-    // W Adresowo:
-    // Pierwszy <p> w pasku parametrów to cena (np. "40 000 zł"),
-    // Drugi <p> to metraż z jednostką (np. "1 685 m²", "1,22 ha", "25 a").
     const statPs = card.find('div.isolate div.flex.pb-1 p');
     let currentPrice = 0;
     let areaM2 = 0;
+    let explicitM2Unit = false;
+
+    const parseAreaWithUnit = (rawArea: number, unitText: string): number => {
+      const hasM2 = unitText.includes('m²') || unitText.includes('m2');
+      if (hasM2) {
+        explicitM2Unit = true;
+        return Math.round(rawArea);
+      }
+      if (unitText.includes('ha') || unitText.includes('hektar') || /-(\d+(?:[.,]\d+)?)-ha(?:-|\/|$)/i.test(path)) {
+        return Math.round(rawArea * 10000);
+      }
+      if (/\b(?:ar|a)\b/i.test(unitText)) {
+        return Math.round(rawArea * 100);
+      }
+      return Math.round(rawArea);
+    };
 
     if (statPs.length >= 1) {
       const priceSpan = statPs.eq(0).find('span.font-bold');
@@ -77,18 +96,8 @@ export function parseAdresowoHtml(
         .replace(',', '.');
       const rawArea = parseFloat(areaNumText) || 0;
       const unitText = areaP.text().toLowerCase();
-
-      if (unitText.includes('ha') || unitText.includes('hektar') || /-(\d+(?:[.,]\d+)?)-ha(?:-|\/|$)/i.test(path)) {
-        // 1 ha = 10 000 m²
-        areaM2 = Math.round(rawArea * 10000);
-      } else if (/\b(?:ar|a)\b/i.test(unitText) && !unitText.includes('m²') && !unitText.includes('m2')) {
-        // 1 ar = 100 m²
-        areaM2 = Math.round(rawArea * 100);
-      } else {
-        areaM2 = Math.round(rawArea);
-      }
+      areaM2 = parseAreaWithUnit(rawArea, unitText);
     } else {
-      // Fallback jeśli selektor p uległby zmianie
       const boldSpans = card.find('div.isolate div.flex.pb-1 p span.font-bold');
       if (boldSpans.length >= 1 && currentPrice === 0) {
         const priceText = $(boldSpans[0]).text().replace(/[\s\u00a0]/g, '');
@@ -98,18 +107,12 @@ export function parseAdresowoHtml(
         const areaText = $(boldSpans[1]).text().replace(/[\s\u00a0]/g, '').replace(',', '.');
         const rawArea = parseFloat(areaText) || 0;
         const parentText = $(boldSpans[1]).parent().text().toLowerCase();
-        if (parentText.includes('ha') || /-(\d+(?:[.,]\d+)?)-ha(?:-|\/|$)/i.test(path)) {
-          areaM2 = Math.round(rawArea * 10000);
-        } else if (/\b(?:ar|a)\b/i.test(parentText) && !parentText.includes('m²') && !parentText.includes('m2')) {
-          areaM2 = Math.round(rawArea * 100);
-        } else {
-          areaM2 = Math.round(rawArea);
-        }
+        areaM2 = parseAreaWithUnit(rawArea, parentText);
       }
     }
 
-    // Bezpiecznik dla działek: jeśli metraż jest ułamkowy lub < 50 m² i w URL jest -ha lub wartość jest typowa dla hektarów
-    if (type === 'plot' && areaM2 > 0 && areaM2 < 50) {
+    // Bezpiecznik dla działek: jeśli jednostka nie była jawnie m² i wartość jest bardzo mała
+    if (type === 'plot' && !explicitM2Unit && areaM2 > 0 && areaM2 < 50) {
       if (/-(\d+(?:[.,]\d+)?)-ha(?:-|\/|$)/i.test(path) || !Number.isInteger(areaM2) || areaM2 <= 10) {
         areaM2 = Math.round(areaM2 * 10000);
       }
@@ -119,27 +122,25 @@ export function parseAdresowoHtml(
 
     const currentPricePerM2 = areaM2 > 0 ? Math.round((currentPrice / areaM2) * 100) / 100 : 0;
 
-    // Zdjęcie i potencjalna ekstrakcja powiatu z nazwy pliku
+    // Zdjęcie i wykrywanie powiatu
     const imgEl = card.find('img');
     const imageUrl = imgEl.attr('src') || card.find('source').first().attr('srcset')?.split(' ')[0] || undefined;
 
-    let county: string | undefined = undefined;
-    if (imageUrl) {
+    // 1. Najpierw inferencja po nazwie miejscowości (bezpieczna dla miast dwuczłonowych)
+    let county: string | undefined = inferCounty(city);
+
+    // 2. Jeśli brak, spróbuj wyciągnąć z nazwy pliku zdjęcia
+    if (!county && imageUrl) {
       const filename = imageUrl.split('/').pop() || '';
-      // Przykład: 3f7cf0_5d42_cover@2x-dzialka-rolna-chelmski-dorohusk.webp lub 40d866_a55e_cover@2x-dom-zamojski-guciow.webp
       const skiMatch = filename.match(/[-_]([a-z]+(?:ski|cki|dzki))[-_]/i);
       if (skiMatch) {
-        county = skiMatch[1].toLowerCase();
+        county = canonicalizeCounty(skiMatch[1]);
       } else {
         const locationMatch = filename.match(/cover(?:@\w+)?-(?:dom|dzialka)(?:-[a-z0-9-]+)?-([a-z0-9-]+)\.webp/i);
         if (locationMatch) {
-          county = inferCounty(locationMatch[1]) || locationMatch[1];
+          county = inferCounty(locationMatch[1]);
         }
       }
-    }
-
-    if (!county) {
-      county = inferCounty(city);
     }
 
     if (!county && path) {
@@ -153,12 +154,16 @@ export function parseAdresowoHtml(
       }
     }
 
-    // Opis oferty i ewentualne wyszukanie powierzchni działki dla domu
+    county = canonicalizeCounty(county);
+
+    // Opis oferty i wyszukanie powierzchni działki dla domu (z obsługą polskich znaków)
     const descText = card.find('p.line-clamp-4').text().trim();
     let plotAreaM2: number | undefined = undefined;
 
     if (type === 'house' && descText) {
-      const plotMatch = descText.match(/działk[a-z]?\s+(?:o\s+powierzchni\s+)?([0-9\s,.]+)\s*(m2|m²|ar|ha)/i);
+      const plotMatch = descText.match(
+        /działk[a-ząćęłńóśźż]{0,3}\s+(?:o\s+powierzchni\s+)?([0-9\s,.]+)\s*(m2|m²|ar(?:ów|y|a)?|ha)/i
+      );
       if (plotMatch) {
         const rawVal = parseFloat(plotMatch[1].replace(/[\s\u00a0]/g, '').replace(',', '.'));
         const unit = plotMatch[2].toLowerCase();
@@ -179,6 +184,7 @@ export function parseAdresowoHtml(
       sourceUrl,
       street,
       description: descText,
+      city,
     });
 
     const typeLabel = resolvedType === 'habitat' ? 'Siedlisko' : resolvedType === 'house' ? 'Dom' : 'Działka';

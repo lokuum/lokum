@@ -170,7 +170,7 @@ export const App: React.FC = () => {
       <footer className="bg-white border-t border-neutral-200 py-6 text-center text-xs text-neutral-500">
         <div className="max-w-7xl mx-auto px-4 space-y-1">
           <p className="font-semibold text-neutral-700">Lokum — Niezależny Monitor Cen Nieruchomości</p>
-          <p>Dane gromadzone z serwisów Otodom oraz Adresowo.pl dla wschodnich województw Polski.</p>
+          <p>Dane gromadzone z serwisów Otodom oraz Adresowo.pl dla wszystkich 16 województw Polski.</p>
         </div>
       </footer>
     </div>

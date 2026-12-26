@@ -4,8 +4,8 @@ import type { PropertyType, Voivodeship } from 'shared';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-export const DATA_OUTPUT_DIR = path.resolve(__dirname, '../../frontend/public/data');
-export const BACKUP_DATA_DIR = path.resolve(__dirname, '../../data');
+export const DATA_OUTPUT_DIR = path.resolve(__dirname, '../../data');
+export const BACKUP_DATA_DIR = DATA_OUTPUT_DIR; // zachowane dla wstecznej kompatybilności ze skryptami
 
 export const SUPPORTED_VOIVODESHIPS: Voivodeship[] = [
   'dolnoslaskie',

@@ -1,12 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import {
+  canonicalizeCounty,
+  classifyPropertyType,
   formatArea,
   formatPrice,
   formatPricePerM2,
   getLocationCoordinates,
   inferCounty,
   isBorderLocation,
+  isHabitatOffer,
+  isWithinVoivodeship,
   normalizeText,
+  normalizeVoivodeship,
   VOIVODESHIPS,
 } from 'shared';
 import { ADRESOWO_VOIVODESHIP_CODES, OTODOM_VOIVODESHIP_SLUGS, SUPPORTED_VOIVODESHIPS } from '../src/config.js';
@@ -216,5 +221,73 @@ describe('16 voivodeships configuration', () => {
     expect(OTODOM_VOIVODESHIP_SLUGS['warminsko-mazurskie']).toBe('warminsko--mazurskie');
     expect(OTODOM_VOIVODESHIP_SLUGS['dolnoslaskie']).toBe('dolnoslaskie');
     expect(OTODOM_VOIVODESHIP_SLUGS['mazowieckie']).toBe('mazowieckie');
+  });
+});
+
+describe('voivodeship bounds, canonicalizeCounty & collision regressions', () => {
+  it('normalizuje polskie nazwy województw na Voivodeship', () => {
+    expect(normalizeVoivodeship('małopolskie')).toBe('malopolskie');
+    expect(normalizeVoivodeship('warmińsko-mazurskie')).toBe('warminsko-mazurskie');
+    expect(normalizeVoivodeship('kujawsko-pomorskie')).toBe('kujawsko-pomorskie');
+    expect(normalizeVoivodeship('łódzkie')).toBe('lodzkie');
+    expect(normalizeVoivodeship('woj. śląskie')).toBe('slaskie');
+  });
+
+  it('kanonikalizuje nazwy powiatów i odrzuca śmieciowe fragmenty', () => {
+    expect(canonicalizeCounty('wroclawski')).toBe('wrocławski');
+    expect(canonicalizeCounty('poznanski')).toBe('poznański');
+    expect(canonicalizeCounty('chelmski')).toBe('chełmski');
+    expect(canonicalizeCounty('powiat zamojski')).toBe('zamojski');
+    expect(canonicalizeCounty('biala')).toBeUndefined();
+    expect(canonicalizeCounty('zdroj')).toBeUndefined();
+    expect(canonicalizeCounty('gornicza')).toBeUndefined();
+    expect(canonicalizeCounty('sacz')).toBeUndefined();
+  });
+
+  it('poprawnie rozróżnia zduplikowane nazwy powiatów i miast między województwami', () => {
+    const kozy = getLocationCoordinates('slaskie', 'Kozy', 'bielski');
+    expect(isWithinVoivodeship('slaskie', kozy)).toBe(true);
+    expect(kozy.lat).toBeLessThan(50.5);
+
+    const turawa = getLocationCoordinates('opolskie', 'Turawa', 'opolski');
+    expect(isWithinVoivodeship('opolskie', turawa)).toBe(true);
+    expect(turawa.lng).toBeLessThan(18.8);
+
+    const staraWies = getLocationCoordinates('mazowieckie', 'Stara Wieś', 'pruszkowski');
+    expect(isWithinVoivodeship('mazowieckie', staraWies)).toBe(true);
+    expect(staraWies.lat).toBeGreaterThan(51.5);
+
+    const stegna = getLocationCoordinates('pomorskie', 'Stegna', 'nowodworski');
+    expect(isWithinVoivodeship('pomorskie', stegna)).toBe(true);
+    expect(stegna.lat).toBeGreaterThan(53.8);
+  });
+});
+
+describe('isHabitatOffer & classifyPropertyType', () => {
+  it('nie klasyfikuje zwykłej oferty we wsi Siedliska lub przy ul. Zagrodowej jako siedliska', () => {
+    expect(
+      isHabitatOffer({
+        title: 'Działka budowlana — Siedliska',
+        sourceUrl: 'https://adresowo.pl/o/dzialka-siedliska-1000-m2-abc',
+        city: 'Siedliska',
+      })
+    ).toBe(false);
+
+    expect(
+      isHabitatOffer({
+        title: 'Dom jednorodzinny w mieście',
+        sourceUrl: 'https://www.otodom.pl/pl/oferta/dom-jednorodzinny-ID123',
+        street: 'ul. Zagrodowa',
+        city: 'Rzeszów',
+      })
+    ).toBe(false);
+
+    expect(
+      classifyPropertyType('house', {
+        title: 'Siedlisko z lasem i stawem',
+        sourceUrl: 'https://www.otodom.pl/pl/oferta/siedlisko-z-lasem-ID456',
+        city: 'Chełm',
+      })
+    ).toBe('habitat');
   });
 });

@@ -36,7 +36,7 @@ export const Header: React.FC<HeaderProps> = ({
                 </span>
               </div>
               <p className="text-xs text-neutral-500">
-                Śledzenie cen domów, działek i siedlisk • Lubelskie, Podlaskie, Podkarpackie, Wielkopolskie
+                Śledzenie cen domów, działek i siedlisk • Cała Polska (16 województw)
               </p>
             </div>
           </div>
@@ -44,7 +44,13 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Stats summary pill */}
           <div className="flex items-center gap-2 text-xs">
             <span className="bg-neutral-100 text-neutral-700 px-2.5 py-1 rounded-full font-medium border border-neutral-200">
-              Baza: <strong>{totalOffers}</strong> ofert
+              Baza:{' '}
+              <strong>
+                {summary
+                  ? (summary.totalHouses + summary.totalPlots + summary.totalHabitats).toLocaleString('pl-PL')
+                  : totalOffers.toLocaleString('pl-PL')}
+              </strong>{' '}
+              ofert
             </span>
             {summary && summary.totalPriceDrops > 0 && (
               <span className="bg-rose-100 text-rose-800 px-2.5 py-1 rounded-full font-semibold flex items-center gap-1 border border-rose-200">

@@ -29,6 +29,7 @@
     "scrape:zachodniopomorskie": "npm run scrape --workspace scraper -- --voivodeship zachodniopomorskie",
     "scrape:summary": "npm run scrape --workspace scraper -- --summary-only",
     "fix:geo": "npm run fix:geo --workspace scraper",
+    "clean:data": "npm run clean:data --workspace scraper",
     "test": "vitest run",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },

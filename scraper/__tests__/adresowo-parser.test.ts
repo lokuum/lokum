@@ -24,7 +24,7 @@ describe('parseAdresowoHtml', () => {
     const offer = result.items[0];
     expect(offer.id).toBe('adresowo-4160752');
     expect(offer.city).toBe('Dorohusk');
-    expect(offer.county).toBe('chelmski');
+    expect(offer.county).toBe('chełmski');
     expect(offer.isNearBorder).toBe(true);
     expect(offer.currentPrice).toBe(40000);
     expect(offer.areaM2).toBe(12200);
@@ -104,5 +104,90 @@ describe('parseAdresowoHtml', () => {
     expect(offer.areaM2).toBe(120);
     expect(offer.plotAreaM2).toBe(5000);
     expect(offer.isNearBorder).toBe(true);
+  });
+
+  it('poprawnie rozpoznaje powiaty dla miast dwuczłonowych (Biała Podlaska, Dąbrowa Górnicza)', () => {
+    const mockHtml = `
+      <div data-offer-card data-id="40404">
+        <a data-track="offer-link" href="/o/dom-biala-podlaska-120-m2-abc">
+          <span class="font-medium">Biała Podlaska</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">450 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">120</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+        <img src="https://s2.adresowa.pl/oi/aa/bb/cover@2x-dom-biala-podlaska.webp" />
+      </div>
+      <div data-offer-card data-id="40405">
+        <a data-track="offer-link" href="/o/dom-dabrowa-gornicza-100-m2-def">
+          <span class="font-medium">Dąbrowa Górnicza</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">550 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">100</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+        <img src="https://s2.adresowa.pl/oi/aa/bb/cover@2x-dom-dabrowa-gornicza.webp" />
+      </div>
+    `;
+
+    const res1 = parseAdresowoHtml(mockHtml, 'lubelskie', 'house');
+    expect(res1.items[0].county).toBe('bialski');
+    expect(res1.items[1].county).toBe('dąbrowski');
+  });
+
+  it('obsługuje polskie znaki w opisie działki (działką, działkę, arów)', () => {
+    const mockHtml = `
+      <div data-offer-card data-id="50505">
+        <a data-track="offer-link" href="/o/dom-chelm-100-m2-xyz">
+          <span class="font-medium">Chełm</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">400 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">100</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+        <p class="line-clamp-4">Dom z działką 1500 m² w spokojnej okolicy.</p>
+      </div>
+      <div data-offer-card data-id="50506">
+        <a data-track="offer-link" href="/o/dom-zamosc-110-m2-xyz">
+          <span class="font-medium">Zamość</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">420 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">110</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+        <p class="line-clamp-4">Sprzedam dom na sprzedaż, działkę 25 arów z sadem.</p>
+      </div>
+    `;
+
+    const result = parseAdresowoHtml(mockHtml, 'lubelskie', 'house');
+    expect(result.items[0].plotAreaM2).toBe(1500);
+    expect(result.items[1].plotAreaM2).toBe(2500);
+  });
+
+  it('nie mnoży powierzchni przez 10000 gdy HTML jawnie podaje m² mimo "-ha" w URL', () => {
+    const mockHtml = `
+      <div data-offer-card data-id="60606">
+        <a data-track="offer-link" href="/o/dzialka-lublin-1-ha-abc123">
+          <span class="font-medium">Lublin</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">200 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">1 200</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+      </div>
+    `;
+
+    const result = parseAdresowoHtml(mockHtml, 'lubelskie', 'plot');
+    expect(result.items[0].areaM2).toBe(1200);
   });
 });

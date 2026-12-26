@@ -75,6 +75,9 @@ export interface SummaryStats {
   avgHousePricePerM2: number;
   avgPlotPricePerM2: number;
   avgHabitatPricePerM2: number;
+  medianHousePricePerM2?: number;
+  medianPlotPricePerM2?: number;
+  medianHabitatPricePerM2?: number;
   lastUpdated: string;
   topPriceDrops: PropertyOffer[];
 }

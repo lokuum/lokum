@@ -125,7 +125,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({ filters, onChange, filtere
             }`}
           >
             <ShieldAlert className="size-3.5" />
-            Tylko pas przygraniczny (UA/BY)
+            Tylko pas przygraniczny
           </button>
 
           {/* Price drops filter */}

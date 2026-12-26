@@ -16,8 +16,8 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
   onToggleFavorite,
   onOpenHistory,
 }) => {
-  const isDrop = offer.priceChangeAmount < 0 || offer.status === 'price_drop';
-  const isIncrease = offer.priceChangeAmount > 0 || offer.status === 'price_increase';
+  const isDrop = offer.priceChangeAmount < 0;
+  const isIncrease = offer.priceChangeAmount > 0;
 
   return (
     <div className="bg-white rounded-xl border border-neutral-200 shadow-xs hover:shadow-md transition-all duration-200 overflow-hidden flex flex-col group">

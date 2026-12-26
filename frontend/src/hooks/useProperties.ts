@@ -1,8 +1,74 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { FilterState, PropertyOffer, SummaryStats, Voivodeship } from 'shared';
+import type { FilterState, PropertyOffer, PropertyType, SummaryStats, Voivodeship } from 'shared';
 import { VOIVODESHIPS } from 'shared';
 import { db } from '../db/index.js';
 import { parseUrlFilters, syncUrlWithFilters } from '../utils/urlParams.js';
+
+type CategoryKey = 'houses' | 'plots' | 'habitats';
+
+const CATEGORY_TO_TYPE: Record<CategoryKey, PropertyType> = {
+  houses: 'house',
+  plots: 'plot',
+  habitats: 'habitat',
+};
+
+const ALL_VOIVODESHIPS: Voivodeship[] = VOIVODESHIPS.map((v) => v.id);
+
+function getRequiredCategories(tab: FilterState['tab']): CategoryKey[] {
+  if (tab === 'houses') return ['houses'];
+  if (tab === 'plots') return ['plots'];
+  if (tab === 'habitats') return ['habitats'];
+  return ['houses', 'plots', 'habitats'];
+}
+
+async function loadSinglePartition(
+  cat: CategoryKey,
+  v: Voivodeship,
+  lastUpdated: string | null
+): Promise<PropertyOffer[]> {
+  const key = `${cat}-${v}`;
+  const propType = CATEGORY_TO_TYPE[cat];
+
+  // 1. Spróbuj odczytać z cache Dexie jeśli zgadza się znacznik lastUpdated
+  if (lastUpdated) {
+    try {
+      const meta = await db.meta.get(`part:${key}`);
+      if (meta?.value === lastUpdated) {
+        const cached = await db.offers
+          .where('[propertyType+voivodeship]')
+          .equals([propType, v])
+          .toArray();
+        if (cached.length > 0) {
+          return cached.filter((o) => o.status !== 'removed');
+        }
+      }
+    } catch {
+      // IndexedDB może być niedostępny (np. tryb prywatny)
+    }
+  }
+
+  // 2. Pobierz z sieci i odśwież cache Dexie
+  const res = await fetch(`./data/${key}.json`);
+  if (!res.ok) return [];
+  const raw: PropertyOffer[] = await res.json();
+  const active = Array.isArray(raw) ? raw.filter((o) => o.status !== 'removed') : [];
+
+  if (lastUpdated) {
+    try {
+      await db.transaction('rw', db.offers, db.meta, async () => {
+        await db.offers.where('[propertyType+voivodeship]').equals([propType, v]).delete();
+        if (active.length > 0) {
+          await db.offers.bulkPut(active);
+        }
+        await db.meta.put({ key: `part:${key}`, value: lastUpdated });
+      });
+    } catch {
+      // Ignoruj błędy zapisu do cache
+    }
+  }
+
+  return active;
+}
 
 export function useProperties(favorites: Set<string> = new Set()) {
   // 1. Inicjalizacja stanu filtrów oraz wybranej oferty z parametrów URL (query string)
@@ -11,64 +77,124 @@ export function useProperties(favorites: Set<string> = new Set()) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [summary, setSummary] = useState<SummaryStats | null>(null);
-  const [allOffers, setAllOffers] = useState<PropertyOffer[]>([]);
+  const [summaryLoaded, setSummaryLoaded] = useState(false);
+  const [partitionCache, setPartitionCache] = useState<Map<string, PropertyOffer[]>>(() => new Map());
   const [selectedOffer, setSelectedOffer] = useState<PropertyOffer | null>(null);
 
   const initialOfferIdRef = useRef<string | null>(initialUrlState.selectedOfferId);
+  const deepLinkExpandedRef = useRef(false);
+  const loadedKeysRef = useRef<Set<string>>(new Set());
   const previousTabRef = useRef<FilterState['tab']>(initialUrlState.filters.tab);
 
-  // Pobieranie danych z plików JSON i zapis do Dexie
+  // 1. Pobranie globalnego summary.json przy starcie
   useEffect(() => {
-    async function loadData() {
+    let cancelled = false;
+    async function loadSummary() {
       try {
-        setLoading(true);
-
-        // 1. Pobierz podsumowanie
         const summaryRes = await fetch('./data/summary.json');
         if (summaryRes.ok) {
           const sumData: SummaryStats = await summaryRes.json();
-          setSummary(sumData);
-        }
-
-        // 2. Pobierz partycje dla wszystkich województw
-        const voivodeships: Voivodeship[] = VOIVODESHIPS.map((v) => v.id);
-        const partitionPromises: Promise<PropertyOffer[]>[] = [];
-
-        for (const v of voivodeships) {
-          for (const type of ['houses', 'plots', 'habitats'] as const) {
-            partitionPromises.push(
-              fetch(`./data/${type}-${v}.json`)
-                .then((r) => (r.ok ? r.json() : []))
-                .catch(() => [])
-            );
+          if (!cancelled) {
+            setSummary(sumData);
           }
         }
-
-        const partitions = await Promise.all(partitionPromises);
-        const combined = partitions.flat();
-
-        // 3. Zapisz do Dexie dla szybkiego indeksowania i pracy offline
-        if (combined.length > 0) {
-          await db.offers.clear();
-          await db.offers.bulkPut(combined);
-        }
-
-        setAllOffers(combined);
-        setError(null);
       } catch (err) {
-        console.error('Błąd podczas ładowania danych nieruchomości:', err);
-        setError('Nie udało się załadować danych nieruchomości.');
+        console.error('Błąd podczas ładowania summary.json:', err);
       } finally {
-        setLoading(false);
+        if (!cancelled) {
+          setSummaryLoaded(true);
+        }
+      }
+    }
+    loadSummary();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // 2. Leniwe ładowanie partycji zależnie od zakładki i wybranego województwa
+  useEffect(() => {
+    if (!summaryLoaded) return;
+
+    const categories = getRequiredCategories(filters.tab);
+    const voivodeships =
+      filters.voivodeship === 'all' ? ALL_VOIVODESHIPS : [filters.voivodeship];
+
+    const missing: Array<{ cat: CategoryKey; v: Voivodeship; key: string }> = [];
+    for (const cat of categories) {
+      for (const v of voivodeships) {
+        const key = `${cat}-${v}`;
+        if (!loadedKeysRef.current.has(key)) {
+          missing.push({ cat, v, key });
+        }
       }
     }
 
-    loadData();
-  }, []);
+    if (missing.length === 0) {
+      setLoading(false);
+      return;
+    }
+
+    let cancelled = false;
+    async function fetchMissing() {
+      try {
+        setLoading(true);
+        const lastUpdated = summary?.lastUpdated ?? null;
+        const results = await Promise.all(
+          missing.map(async ({ cat, v, key }) => {
+            const items = await loadSinglePartition(cat, v, lastUpdated);
+            return { key, items };
+          })
+        );
+
+        if (cancelled) return;
+
+        setPartitionCache((prev) => {
+          const next = new Map(prev);
+          for (const { key, items } of results) {
+            next.set(key, items);
+            loadedKeysRef.current.add(key);
+          }
+          return next;
+        });
+        setError(null);
+      } catch (err) {
+        if (!cancelled) {
+          console.error('Błąd podczas ładowania danych nieruchomości:', err);
+          setError('Nie udało się załadować danych nieruchomości.');
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      }
+    }
+
+    fetchMissing();
+    return () => {
+      cancelled = true;
+    };
+  }, [summaryLoaded, summary?.lastUpdated, filters.tab, filters.voivodeship]);
+
+  // Połączenie wszystkich załadowanych partycji bez duplikatów ID
+  const allOffers = useMemo(() => {
+    const byId = new Map<string, PropertyOffer>();
+    for (const list of partitionCache.values()) {
+      for (const offer of list) {
+        if (offer.status === 'removed') continue;
+        if (!byId.has(offer.id)) {
+          byId.set(offer.id, offer);
+        }
+      }
+    }
+    return Array.from(byId.values());
+  }, [partitionCache]);
 
   // Filtrowanie i sortowanie po stronie klienta
   const filteredOffers = useMemo(() => {
     return allOffers.filter((item) => {
+      if (item.status === 'removed') return false;
+
       // 1. Filtr zakładki: domy vs działki vs siedliska vs tylko okazje vs ulubione
       if (filters.tab === 'houses' && item.propertyType !== 'house') return false;
       if (filters.tab === 'plots' && item.propertyType !== 'plot') return false;
@@ -155,18 +281,67 @@ export function useProperties(favorites: Set<string> = new Set()) {
     }
   }, [filteredOffers, filters.sortBy]);
 
-  // 2. Otwórz ofertę z parametru offer=id po załadowaniu danych
+  // 3. Otwórz ofertę z parametru offer=id (w razie potrzeby doładuj pozostałe partycje)
   useEffect(() => {
-    if (initialOfferIdRef.current && allOffers.length > 0 && !selectedOffer) {
-      const found = allOffers.find((o) => o.id === initialOfferIdRef.current);
-      if (found) {
-        setSelectedOffer(found);
-      }
-      initialOfferIdRef.current = null;
-    }
-  }, [allOffers, selectedOffer]);
+    const targetId = initialOfferIdRef.current;
+    if (!targetId || !summaryLoaded || loading || selectedOffer) return;
 
-  // 3. Synchronizacja filtrów, sortowania, widoku i wybranej oferty z URL (query string)
+    const found = allOffers.find((o) => o.id === targetId);
+    if (found) {
+      setSelectedOffer(found);
+      initialOfferIdRef.current = null;
+      return;
+    }
+
+    if (deepLinkExpandedRef.current) {
+      initialOfferIdRef.current = null;
+      return;
+    }
+    deepLinkExpandedRef.current = true;
+
+    const voivs = filters.voivodeship === 'all' ? ALL_VOIVODESHIPS : [filters.voivodeship];
+    const cats: CategoryKey[] = ['houses', 'plots', 'habitats'];
+    const remaining: Array<{ cat: CategoryKey; v: Voivodeship; key: string }> = [];
+    for (const cat of cats) {
+      for (const v of voivs) {
+        const key = `${cat}-${v}`;
+        if (!loadedKeysRef.current.has(key)) {
+          remaining.push({ cat, v, key });
+        }
+      }
+    }
+
+    if (remaining.length === 0) {
+      initialOfferIdRef.current = null;
+      return;
+    }
+
+    let cancelled = false;
+    (async () => {
+      const lastUpdated = summary?.lastUpdated ?? null;
+      const results = await Promise.all(
+        remaining.map(async ({ cat, v, key }) => ({
+          key,
+          items: await loadSinglePartition(cat, v, lastUpdated),
+        }))
+      );
+      if (cancelled) return;
+      setPartitionCache((prev) => {
+        const next = new Map(prev);
+        for (const { key, items } of results) {
+          next.set(key, items);
+          loadedKeysRef.current.add(key);
+        }
+        return next;
+      });
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [allOffers, selectedOffer, summaryLoaded, loading, summary?.lastUpdated, filters.voivodeship]);
+
+  // 4. Synchronizacja filtrów, sortowania, widoku i wybranej oferty z URL (query string)
   useEffect(() => {
     const isTabChange = filters.tab !== previousTabRef.current;
     previousTabRef.current = filters.tab;
@@ -178,7 +353,7 @@ export function useProperties(favorites: Set<string> = new Set()) {
     return () => clearTimeout(timeout);
   }, [filters, selectedOffer]);
 
-  // 4. Obsługa nawigacji przyciskami Wstecz / Dalej w przeglądarce (popstate)
+  // 5. Obsługa nawigacji przyciskami Wstecz / Dalej w przeglądarce (popstate)
   useEffect(() => {
     const handlePopState = () => {
       const { filters: nextFilters, selectedOfferId: nextOfferId } = parseUrlFilters();

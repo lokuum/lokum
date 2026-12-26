@@ -2899,29 +2899,199 @@ export const BORDER_COUNTIES: Record<Voivodeship, string[]> = {
 };
 
 /**
+ * Przybliżone granice geograficzne (bounding boxy z marginesem ~0.15°) dla wszystkich 16 województw.
+ */
+export const VOIVODESHIP_BOUNDS: Record<
+  Voivodeship,
+  { minLat: number; maxLat: number; minLng: number; maxLng: number }
+> = {
+  dolnoslaskie: { minLat: 50.0, maxLat: 51.9, minLng: 14.7, maxLng: 17.9 },
+  'kujawsko-pomorskie': { minLat: 52.2, maxLat: 53.9, minLng: 17.1, maxLng: 19.9 },
+  lubelskie: { minLat: 50.1, maxLat: 52.4, minLng: 21.5, maxLng: 24.3 },
+  lubuskie: { minLat: 51.2, maxLat: 53.2, minLng: 14.4, maxLng: 16.5 },
+  lodzkie: { minLat: 50.7, maxLat: 52.5, minLng: 17.9, maxLng: 20.8 },
+  malopolskie: { minLat: 49.0, maxLat: 50.6, minLng: 19.0, maxLng: 21.6 },
+  mazowieckie: { minLat: 50.9, maxLat: 53.6, minLng: 19.1, maxLng: 23.3 },
+  opolskie: { minLat: 49.9, maxLat: 51.3, minLng: 16.8, maxLng: 18.8 },
+  podkarpackie: { minLat: 48.9, maxLat: 50.9, minLng: 21.0, maxLng: 23.7 },
+  podlaskie: { minLat: 52.2, maxLat: 54.5, minLng: 21.5, maxLng: 24.1 },
+  pomorskie: { minLat: 53.4, maxLat: 55.0, minLng: 16.6, maxLng: 19.8 },
+  slaskie: { minLat: 49.3, maxLat: 51.2, minLng: 17.9, maxLng: 20.1 },
+  swietokrzyskie: { minLat: 50.0, maxLat: 51.5, minLng: 19.6, maxLng: 22.0 },
+  'warminsko-mazurskie': { minLat: 53.0, maxLat: 54.6, minLng: 19.0, maxLng: 22.9 },
+  wielkopolskie: { minLat: 51.0, maxLat: 53.8, minLng: 15.6, maxLng: 19.3 },
+  zachodniopomorskie: { minLat: 52.5, maxLat: 54.7, minLng: 14.0, maxLng: 17.2 },
+};
+
+/**
+ * Sprawdza, czy współrzędne mieszczą się w przybliżonych granicach podanego województwa.
+ */
+export function isWithinVoivodeship(
+  voivodeship: Voivodeship,
+  coords: { lat: number; lng: number }
+): boolean {
+  const b = VOIVODESHIP_BOUNDS[voivodeship];
+  if (!b) return true;
+  return (
+    typeof coords.lat === 'number' &&
+    typeof coords.lng === 'number' &&
+    coords.lat >= b.minLat &&
+    coords.lat <= b.maxLat &&
+    coords.lng >= b.minLng &&
+    coords.lng <= b.maxLng
+  );
+}
+
+/**
+ * Centra powiatów o powtarzających się nazwach w różnych województwach.
+ */
+export const AMBIGUOUS_COUNTY_COORDINATES: Partial<
+  Record<Voivodeship, Record<string, { lat: number; lng: number }>>
+> = {
+  podlaskie: {
+    bielski: { lat: 52.7667, lng: 23.1931 },
+  },
+  slaskie: {
+    bielski: { lat: 49.8224, lng: 19.0444 },
+  },
+  lubelskie: {
+    opolski: { lat: 51.1472, lng: 21.9706 },
+    tomaszowski: { lat: 50.4485, lng: 23.4162 },
+    swidnicki: { lat: 51.2189, lng: 22.6953 },
+  },
+  opolskie: {
+    opolski: { lat: 50.6751, lng: 17.9213 },
+    brzeski: { lat: 50.8608, lng: 17.4675 },
+  },
+  wielkopolskie: {
+    grodziski: { lat: 52.2272, lng: 16.3653 },
+    sredzki: { lat: 52.2289, lng: 17.2742 },
+    ostrowski: { lat: 51.655, lng: 17.8068 },
+  },
+  mazowieckie: {
+    grodziski: { lat: 52.1066, lng: 20.6256 },
+    nowodworski: { lat: 52.4283, lng: 20.7156 },
+    ostrowski: { lat: 52.8017, lng: 21.8997 },
+  },
+  pomorskie: {
+    nowodworski: { lat: 54.2122, lng: 19.1183 },
+  },
+  lodzkie: {
+    tomaszowski: { lat: 51.5314, lng: 20.0086 },
+  },
+  dolnoslaskie: {
+    swidnicki: { lat: 50.8439, lng: 16.4878 },
+    sredzki: { lat: 51.1642, lng: 16.595 },
+  },
+  malopolskie: {
+    brzeski: { lat: 49.9692, lng: 20.6061 },
+  },
+  podkarpackie: {
+    krosnienski: { lat: 49.6886, lng: 21.7706 },
+  },
+  lubuskie: {
+    krosnienski: { lat: 52.0542, lng: 15.0989 },
+  },
+};
+
+const INVALID_COUNTY_FRAGMENTS = new Set([
+  'biala',
+  'gornicza',
+  'zdroj',
+  'sacz',
+  'podlaska',
+  'slaskie',
+  'slaska',
+]);
+
+const VOIVODESHIP_NORMALIZED_MAP: Record<string, Voivodeship> = (() => {
+  const map: Record<string, Voivodeship> = {};
+  for (const v of VOIVODESHIPS) {
+    map[v.id] = v.id;
+    map[normalizeText(v.name)] = v.id;
+    map[normalizeText(v.id)] = v.id;
+    map[normalizeText(v.id).replace(/-/g, '')] = v.id;
+    map[normalizeText(v.name).replace(/-/g, ' ')] = v.id;
+  }
+  return map;
+})();
+
+/**
+ * Normalizuje nazwę województwa (np. z Otodom "małopolskie", "warmińsko-mazurskie") na typ Voivodeship.
+ */
+export function normalizeVoivodeship(raw?: string): Voivodeship | undefined {
+  if (!raw) return undefined;
+  const cleaned = normalizeText(raw.replace(/^woj(?:ew[oó]dztwo|\.)?\s+/i, '').trim()).replace(/--+/g, '-');
+  return VOIVODESHIP_NORMALIZED_MAP[cleaned] || VOIVODESHIP_NORMALIZED_MAP[cleaned.replace(/-/g, ' ')];
+}
+
+let canonicalCountyMapCache: Record<string, string> | null = null;
+
+function getCanonicalCountyMap(): Record<string, string> {
+  if (canonicalCountyMapCache) return canonicalCountyMapCache;
+  const map: Record<string, string> = {};
+  const hasDiacritics = (s: string) => /[^\x00-\x7F]/.test(s);
+
+  const register = (raw: string) => {
+    const lower = raw.toLowerCase().replace(/^powiat\s+/i, '').trim();
+    if (!lower) return;
+    const norm = normalizeText(lower);
+    if (!norm || INVALID_COUNTY_FRAGMENTS.has(norm)) return;
+    const existing = map[norm];
+    if (!existing || (hasDiacritics(lower) && !hasDiacritics(existing))) {
+      map[norm] = lower;
+    }
+  };
+
+  for (const key of Object.keys(COUNTY_COORDINATES)) {
+    register(key);
+  }
+  for (const val of Object.values(CITY_TO_COUNTY)) {
+    register(val);
+  }
+
+  canonicalCountyMapCache = map;
+  return map;
+}
+
+/**
+ * Normalizuje nazwę powiatu do kanonicznej postaci (preferuje polskie znaki diakrytyczne)
+ * i odrzuca znane śmieciowe fragmenty z nazw miast dwuczłonowych.
+ */
+export function canonicalizeCounty(county?: string): string | undefined {
+  if (!county) return undefined;
+  const cleaned = county.toLowerCase().replace(/^powiat\s+/i, '').trim();
+  if (!cleaned) return undefined;
+  const norm = normalizeText(cleaned);
+  if (!norm || INVALID_COUNTY_FRAGMENTS.has(norm)) return undefined;
+  const map = getCanonicalCountyMap();
+  return map[norm] || cleaned;
+}
+
+/**
  * Pomocnicza funkcja do inferencji powiatu na podstawie nazwy miejscowości lub powiatu
  */
 export function inferCounty(city?: string, existingCounty?: string): string | undefined {
-  if (existingCounty && existingCounty.trim() !== '') {
-    const cleanExisting = existingCounty.replace(/^powiat\s+/i, '').trim();
-    if (cleanExisting) return cleanExisting;
+  const canonExisting = canonicalizeCounty(existingCounty);
+  if (canonExisting) {
+    return canonExisting;
   }
   if (!city) return undefined;
 
   const rawNorm = city.toLowerCase().replace(/^powiat\s+/i, '').trim();
   if (CITY_TO_COUNTY[rawNorm]) {
-    return CITY_TO_COUNTY[rawNorm];
+    return canonicalizeCounty(CITY_TO_COUNTY[rawNorm]);
   }
   const cleanNorm = normalizeText(rawNorm);
 
   // Sprawdź czy sama nazwa nie jest już powiatem (np. "ostrowski", "pilski")
   if (COUNTY_COORDINATES[cleanNorm] || COUNTY_COORDINATES[rawNorm]) {
-    return cleanNorm;
+    return canonicalizeCounty(rawNorm);
   }
 
   for (const [k, v] of Object.entries(CITY_TO_COUNTY)) {
     if (normalizeText(k) === cleanNorm) {
-      return v;
+      return canonicalizeCounty(v);
     }
   }
 
@@ -2988,6 +3158,7 @@ export function isBorderCounty(voivodeship: Voivodeship, countyName?: string, ci
 /**
  * Pobiera dokładne współrzędne dla miejscowości lub powiatu, z lekkim jitterem,
  * aby oferty w tej samej miejscowości/powiecie nie nakładały się w 100% na siebie na mapie.
+ * Zawsze weryfikuje, czy wybrane współrzędne mieszczą się w granicach województwa.
  */
 export function getLocationCoordinates(
   voivodeship: Voivodeship,
@@ -3004,7 +3175,7 @@ export function getLocationCoordinates(
   const normCommune = rawCommune?.toLowerCase();
   const cleanCommune = rawCommune ? normalizeText(rawCommune) : undefined;
 
-  const rawCounty = county?.replace(/^powiat\s+/i, '').trim();
+  const rawCounty = canonicalizeCounty(county);
   const normCounty = rawCounty?.toLowerCase();
   const cleanCounty = rawCounty ? normalizeText(rawCounty) : undefined;
 
@@ -3012,93 +3183,130 @@ export function getLocationCoordinates(
   const normStreet = rawStreet?.toLowerCase();
   const cleanStreet = rawStreet ? normalizeText(rawStreet) : undefined;
 
+  const pickIfInVoivodeship = (
+    c?: { lat: number; lng: number }
+  ): { lat: number; lng: number } | undefined => {
+    if (c && isWithinVoivodeship(voivodeship, c)) return c;
+    return undefined;
+  };
+
   let baseCoords: { lat: number; lng: number } | undefined = undefined;
 
   // 1. Sprawdzenie dzielnicy/ulicy (np. Poznań Pokrzywno, Rzeszów Budziwój, Lublin Sławinek)
-  if (cleanStreet && cleanCity && ['poznan', 'lublin', 'rzeszow', 'bialystok', 'warszawa', 'krakow', 'wroclaw', 'lodz', 'gdansk', 'szczecin', 'bydgoszcz', 'torun', 'katowice', 'gdynia', 'czestochowa', 'radom', 'sosnowiec', 'kielce', 'gliwice', 'zabrze', 'bielsko-biala', 'olsztyn', 'opole', 'gorzow wielkopolski', 'zielona gora'].includes(cleanCity)) {
-    if (CITY_COORDINATES[cleanStreet]) {
-      baseCoords = CITY_COORDINATES[cleanStreet];
-    } else if (normStreet && CITY_COORDINATES[normStreet]) {
-      baseCoords = CITY_COORDINATES[normStreet];
-    }
+  if (
+    cleanStreet &&
+    cleanCity &&
+    [
+      'poznan',
+      'lublin',
+      'rzeszow',
+      'bialystok',
+      'warszawa',
+      'krakow',
+      'wroclaw',
+      'lodz',
+      'gdansk',
+      'szczecin',
+      'bydgoszcz',
+      'torun',
+      'katowice',
+      'gdynia',
+      'czestochowa',
+      'radom',
+      'sosnowiec',
+      'kielce',
+      'gliwice',
+      'zabrze',
+      'bielsko-biala',
+      'olsztyn',
+      'opole',
+      'gorzow wielkopolski',
+      'zielona gora',
+    ].includes(cleanCity)
+  ) {
+    baseCoords =
+      pickIfInVoivodeship(CITY_COORDINATES[cleanStreet]) ||
+      (normStreet ? pickIfInVoivodeship(CITY_COORDINATES[normStreet]) : undefined);
   }
 
-  // 2. Bezpośrednie dopasowanie miejscowości w CITY_COORDINATES
-  if (!baseCoords && normCity && CITY_COORDINATES[normCity]) {
-    baseCoords = CITY_COORDINATES[normCity];
-  } else if (!baseCoords && cleanCity && CITY_COORDINATES[cleanCity]) {
-    baseCoords = CITY_COORDINATES[cleanCity];
+  // 2. Bezpośrednie dopasowanie miejscowości w CITY_COORDINATES (tylko w obrębie województwa)
+  if (!baseCoords && normCity) {
+    baseCoords = pickIfInVoivodeship(CITY_COORDINATES[normCity]);
+  }
+  if (!baseCoords && cleanCity) {
+    baseCoords = pickIfInVoivodeship(CITY_COORDINATES[cleanCity]);
   }
 
-  // 3. Dopasowanie gminy (commune)
+  // 3. Dopasowanie gminy (commune) w obrębie województwa
   if (!baseCoords && normCommune) {
-    if (CITY_COORDINATES[normCommune]) {
-      baseCoords = CITY_COORDINATES[normCommune];
-    } else if (cleanCommune && CITY_COORDINATES[cleanCommune]) {
-      baseCoords = CITY_COORDINATES[cleanCommune];
+    baseCoords = pickIfInVoivodeship(CITY_COORDINATES[normCommune]);
+  }
+  if (!baseCoords && cleanCommune) {
+    baseCoords = pickIfInVoivodeship(CITY_COORDINATES[cleanCommune]);
+  }
+
+  // 4. Obsługa zduplikowanych nazw powiatów (per województwo)
+  if (!baseCoords && cleanCounty) {
+    const amb = AMBIGUOUS_COUNTY_COORDINATES[voivodeship]?.[cleanCounty];
+    if (amb) {
+      baseCoords = pickIfInVoivodeship(amb);
     }
   }
 
-  // 3. Jeśli miejscowość nie jest znana, sprawdź czy mapuje się do znanego powiatu (inferCounty)
+  // 5. Dopasowanie powiatu przekazanego jako parametr (tylko w obrębie województwa)
+  if (!baseCoords && normCounty) {
+    baseCoords =
+      pickIfInVoivodeship(COUNTY_COORDINATES[normCounty]) ||
+      (cleanCounty ? pickIfInVoivodeship(COUNTY_COORDINATES[cleanCounty]) : undefined) ||
+      pickIfInVoivodeship(CITY_COORDINATES[normCounty]) ||
+      (cleanCounty ? pickIfInVoivodeship(CITY_COORDINATES[cleanCounty]) : undefined);
+  }
+
+  // 6. Jeśli miejscowość nie jest znana, sprawdź czy mapuje się do znanego powiatu (inferCounty)
   if (!baseCoords && rawCity) {
     const inferred = inferCounty(rawCity);
     if (inferred) {
       const cleanInf = normalizeText(inferred.replace(/^powiat\s+/i, ''));
-      if (COUNTY_COORDINATES[cleanInf]) {
-        baseCoords = COUNTY_COORDINATES[cleanInf];
-      } else if (COUNTY_COORDINATES[inferred.toLowerCase()]) {
-        baseCoords = COUNTY_COORDINATES[inferred.toLowerCase()];
-      } else if (CITY_COORDINATES[cleanInf]) {
-        baseCoords = CITY_COORDINATES[cleanInf];
-      }
+      const amb = AMBIGUOUS_COUNTY_COORDINATES[voivodeship]?.[cleanInf];
+      baseCoords =
+        pickIfInVoivodeship(amb) ||
+        pickIfInVoivodeship(COUNTY_COORDINATES[cleanInf]) ||
+        pickIfInVoivodeship(COUNTY_COORDINATES[inferred.toLowerCase()]) ||
+        pickIfInVoivodeship(CITY_COORDINATES[cleanInf]);
     }
   }
 
-  // Specjalna obsługa powiatu świdnickiego (dolnośląskie vs lubelskie)
-  if (!baseCoords && (cleanCounty === 'swidnicki' || normCounty === 'swidnicki')) {
-    if (voivodeship === 'dolnoslaskie') {
-      baseCoords = { lat: 50.8439, lng: 16.4878 };
-    } else {
-      baseCoords = { lat: 51.2189, lng: 22.6953 };
-    }
-  }
-
-  // 3. Dopasowanie powiatu przekazanego jako parametr
-  if (!baseCoords && normCounty) {
-    if (COUNTY_COORDINATES[normCounty]) {
-      baseCoords = COUNTY_COORDINATES[normCounty];
-    } else if (cleanCounty && COUNTY_COORDINATES[cleanCounty]) {
-      baseCoords = COUNTY_COORDINATES[cleanCounty];
-    } else if (CITY_COORDINATES[normCounty]) {
-      baseCoords = CITY_COORDINATES[normCounty];
-    } else if (cleanCounty && CITY_COORDINATES[cleanCounty]) {
-      baseCoords = CITY_COORDINATES[cleanCounty];
-    }
-  }
-
-  // 4. Dopasowanie częściowe (zawieranie) dla miejscowości
-  if (!baseCoords && cleanCity && cleanCity.length >= 3) {
+  // 7. Dopasowanie prefiksu miejscowości (np. "Wrocław Leśnica" -> "wroclaw") w obrębie województwa
+  if (!baseCoords && cleanCity && cleanCity.length >= 4) {
+    let bestLen = 0;
     for (const [knownCity, coords] of Object.entries(CITY_COORDINATES)) {
       const cleanKnown = normalizeText(knownCity);
-      if (cleanCity === cleanKnown || cleanCity.includes(cleanKnown) || cleanKnown.includes(cleanCity)) {
-        baseCoords = coords;
-        break;
+      if (cleanKnown.length < 3 || cleanKnown.length <= bestLen) continue;
+      if (cleanCity === cleanKnown || cleanCity.startsWith(`${cleanKnown} `) || cleanCity.startsWith(`${cleanKnown}-`)) {
+        const candidate = pickIfInVoivodeship(coords);
+        if (candidate) {
+          baseCoords = candidate;
+          bestLen = cleanKnown.length;
+        }
       }
     }
   }
 
-  // 5. Dopasowanie częściowe (zawieranie) dla powiatu
+  // 8. Dopasowanie częściowe dla powiatu w obrębie województwa
   if (!baseCoords && cleanCounty && cleanCounty.length >= 4) {
     for (const [knownCounty, coords] of Object.entries(COUNTY_COORDINATES)) {
       const cleanKnown = normalizeText(knownCounty);
       if (cleanCounty === cleanKnown || cleanCounty.includes(cleanKnown) || cleanKnown.includes(cleanCounty)) {
-        baseCoords = coords;
-        break;
+        const candidate = pickIfInVoivodeship(coords);
+        if (candidate) {
+          baseCoords = candidate;
+          break;
+        }
       }
     }
   }
 
-  // 6. Ostateczny fallback na centrum województwa
+  // 9. Ostateczny fallback na centrum województwa
   if (!baseCoords) {
     baseCoords = VOIVODESHIP_CENTERS[voivodeship] || POLAND_CENTER;
   }
@@ -3108,8 +3316,8 @@ export function getLocationCoordinates(
   const jitterLng = (Math.random() - 0.5) * 0.02;
 
   return {
-    lat: baseCoords.lat + jitterLat,
-    lng: baseCoords.lng + jitterLng,
+    lat: Math.round((baseCoords.lat + jitterLat) * 1e5) / 1e5,
+    lng: Math.round((baseCoords.lng + jitterLng) * 1e5) / 1e5,
   };
 }
 

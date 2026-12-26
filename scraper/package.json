@@ -6,6 +6,7 @@
   "scripts": {
     "scrape": "tsx src/index.ts",
     "fix:geo": "tsx src/scripts/recalculateGeo.ts",
+    "clean:data": "tsx src/scripts/cleanupData.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

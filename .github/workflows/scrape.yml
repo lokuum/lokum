@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       voivodeship:
-        description: 'Województwo do zeskrapowania (puste = wszystkie po kolei)'
+        description: 'Województwo do zeskrapowania (puste = wszystkie w 4 równoległych shardach)'
         required: false
         default: ''
       limit:
@@ -19,6 +19,65 @@ permissions:
 
 jobs:
   scrape:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: 1
+            voivodeships: 'dolnoslaskie kujawsko-pomorskie lubelskie lubuskie'
+          - shard: 2
+            voivodeships: 'lodzkie malopolskie mazowieckie opolskie'
+          - shard: 3
+            voivodeships: 'podkarpackie podlaskie pomorskie slaskie'
+          - shard: 4
+            voivodeships: 'swietokrzyskie warminsko-mazurskie wielkopolskie zachodniopomorskie'
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Scrape assigned voivodeships
+        env:
+          TARGET_VOIV: ${{ github.event.inputs.voivodeship }}
+          LIMIT: ${{ github.event.inputs.limit || '30' }}
+          SHARD_LIST: ${{ matrix.voivodeships }}
+        run: |
+          mkdir -p /tmp/scraped-data
+          ANY_RUN=false
+          for v in $SHARD_LIST; do
+            if [ -n "$TARGET_VOIV" ] && [ "$TARGET_VOIV" != "$v" ]; then
+              continue
+            fi
+            ANY_RUN=true
+            echo "=== Rozpoczynam scrapowanie woj. $v (limit: $LIMIT stron) ==="
+            npm run "scrape:$v" -- --limit "$LIMIT" || echo "::warning::Scrape failed for $v"
+            cp data/*-"$v".json /tmp/scraped-data/ 2>/dev/null || true
+          done
+          if [ "$ANY_RUN" = "false" ]; then
+            echo "Pominięto shard ${{ matrix.shard }} (wybrano inne województwo)."
+          fi
+
+      - name: Upload shard artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: scraped-shard-${{ matrix.shard }}
+          path: /tmp/scraped-data/*.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  aggregate-and-commit:
+    needs: scrape
+    if: always() && !cancelled()
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -38,163 +97,24 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Krok 1: Województwo Dolnośląskie (CZ / DE)
-      - name: Scrape Dolnośląskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'dolnoslaskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Dolnośląskiego (limit: $LIMIT stron) ==="
-          npm run scrape:dolnoslaskie -- --limit "$LIMIT"
+      - name: Download shard artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: scraped-shard-*
+          merge-multiple: true
+          path: data/
 
-      # Krok 2: Województwo Kujawsko-Pomorskie
-      - name: Scrape Kujawsko-Pomorskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'kujawsko-pomorskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Kujawsko-Pomorskiego (limit: $LIMIT stron) ==="
-          npm run scrape:kujawsko-pomorskie -- --limit "$LIMIT"
-
-      # Krok 3: Województwo Lubelskie (UA / BY)
-      - name: Scrape Lubelskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'lubelskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Lubelskiego (limit: $LIMIT stron) ==="
-          npm run scrape:lubelskie -- --limit "$LIMIT"
-
-      # Krok 4: Województwo Lubuskie (DE)
-      - name: Scrape Lubuskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'lubuskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Lubuskiego (limit: $LIMIT stron) ==="
-          npm run scrape:lubuskie -- --limit "$LIMIT"
-
-      # Krok 5: Województwo Łódzkie
-      - name: Scrape Łódzkie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'lodzkie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Łódzkiego (limit: $LIMIT stron) ==="
-          npm run scrape:lodzkie -- --limit "$LIMIT"
-
-      # Krok 6: Województwo Małopolskie (SK)
-      - name: Scrape Małopolskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'malopolskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Małopolskiego (limit: $LIMIT stron) ==="
-          npm run scrape:malopolskie -- --limit "$LIMIT"
-
-      # Krok 7: Województwo Mazowieckie
-      - name: Scrape Mazowieckie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'mazowieckie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Mazowieckiego (limit: $LIMIT stron) ==="
-          npm run scrape:mazowieckie -- --limit "$LIMIT"
-
-      # Krok 8: Województwo Opolskie (CZ)
-      - name: Scrape Opolskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'opolskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Opolskiego (limit: $LIMIT stron) ==="
-          npm run scrape:opolskie -- --limit "$LIMIT"
-
-      # Krok 9: Województwo Podkarpackie (UA / SK)
-      - name: Scrape Podkarpackie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'podkarpackie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Podkarpackiego (limit: $LIMIT stron) ==="
-          npm run scrape:podkarpackie -- --limit "$LIMIT"
-
-      # Krok 10: Województwo Podlaskie (BY / LT)
-      - name: Scrape Podlaskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'podlaskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Podlaskiego (limit: $LIMIT stron) ==="
-          npm run scrape:podlaskie -- --limit "$LIMIT"
-
-      # Krok 11: Województwo Pomorskie (Mierzeja / Morze)
-      - name: Scrape Pomorskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'pomorskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Pomorskiego (limit: $LIMIT stron) ==="
-          npm run scrape:pomorskie -- --limit "$LIMIT"
-
-      # Krok 12: Województwo Śląskie (CZ / SK)
-      - name: Scrape Śląskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'slaskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Śląskiego (limit: $LIMIT stron) ==="
-          npm run scrape:slaskie -- --limit "$LIMIT"
-
-      # Krok 13: Województwo Świętokrzyskie
-      - name: Scrape Świętokrzyskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'swietokrzyskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Świętokrzyskiego (limit: $LIMIT stron) ==="
-          npm run scrape:swietokrzyskie -- --limit "$LIMIT"
-
-      # Krok 14: Województwo Warmińsko-Mazurskie (RU)
-      - name: Scrape Warmińsko-Mazurskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'warminsko-mazurskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Warmińsko-Mazurskiego (limit: $LIMIT stron) ==="
-          npm run scrape:warminsko-mazurskie -- --limit "$LIMIT"
-
-      # Krok 15: Województwo Wielkopolskie
-      - name: Scrape Wielkopolskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'wielkopolskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Wielkopolskiego (limit: $LIMIT stron) ==="
-          npm run scrape:wielkopolskie -- --limit "$LIMIT"
-
-      # Krok 16: Województwo Zachodniopomorskie (DE)
-      - name: Scrape Zachodniopomorskie
-        if: ${{ github.event.inputs.voivodeship == '' || github.event.inputs.voivodeship == 'zachodniopomorskie' }}
-        continue-on-error: true
-        run: |
-          LIMIT="${{ github.event.inputs.limit || '30' }}"
-          echo "=== Rozpoczynam scrapowanie woj. Zachodniopomorskiego (limit: $LIMIT stron) ==="
-          npm run scrape:zachodniopomorskie -- --limit "$LIMIT"
-
-      # Krok 5: Generowanie globalnego podsumowania (summary.json) ze wszystkich partycji
       - name: Generate Summary and Global Stats
         run: |
           echo "=== Generowanie globalnego summary.json z aktualnych partycji ==="
           npm run scrape:summary
 
-      # Krok 6: Commit i push zmian do repozytorium
       - name: Commit and push changes
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ frontend/public/data/
+          git add data/
           if git diff --staged --quiet; then
             echo "Brak nowych zmian w cenach ani ofertach do skomitowania"
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -205,8 +125,8 @@ jobs:
           fi
 
   deploy:
-    needs: scrape
-    if: needs.scrape.outputs.changed == 'true'
+    needs: aggregate-and-commit
+    if: needs.aggregate-and-commit.outputs.changed == 'true'
     uses: ./.github/workflows/deploy.yml
     permissions:
       contents: read
