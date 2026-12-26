@@ -132,11 +132,23 @@ describe('parseAdresowoHtml', () => {
         </div>
         <img src="https://s2.adresowa.pl/oi/aa/bb/cover@2x-dom-dabrowa-gornicza.webp" />
       </div>
+      <div data-offer-card data-id="40406">
+        <a data-track="offer-link" href="/o/dom-dabrowa-gornicza-golonog-110-m2-ghi">
+          <span class="font-medium">Dąbrowa Górnicza Gołonóg</span>
+        </a>
+        <div class="isolate">
+          <div class="flex pb-1">
+            <p><span class="font-bold">520 000</span> <span class="text-xs text-neutral-700">zł</span></p>
+            <p><span class="font-bold">110</span> <span class="text-xs text-neutral-700">m²</span></p>
+          </div>
+        </div>
+      </div>
     `;
 
     const res1 = parseAdresowoHtml(mockHtml, 'lubelskie', 'house');
     expect(res1.items[0].county).toBe('bialski');
-    expect(res1.items[1].county).toBe('dąbrowski');
+    expect(res1.items[1].county).toBe('dąbrowa górnicza');
+    expect(res1.items[2].county).toBe('dąbrowa górnicza');
   });
 
   it('obsługuje polskie znaki w opisie działki (działką, działkę, arów)', () => {

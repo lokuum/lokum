@@ -424,6 +424,8 @@ export const COUNTY_COORDINATES: Record<string, { lat: number; lng: number }> = 
   "cieszynski": { lat: 49.7514, lng: 18.6331 },
   "częstochowski": { lat: 50.8119, lng: 19.1203 },
   "czestochowski": { lat: 50.8119, lng: 19.1203 },
+  "dąbrowa górnicza": { lat: 50.3208, lng: 19.1944 },
+  "dabrowa gornicza": { lat: 50.3208, lng: 19.1944 },
   "gliwicki": { lat: 50.2975, lng: 18.6766 },
   "kłobucki": { lat: 50.9022, lng: 18.9367 },
   "klobucki": { lat: 50.9022, lng: 18.9367 },
@@ -2629,8 +2631,8 @@ export const CITY_TO_COUNTY: Record<string, string> = {
   "ruda slaska": "rudzki",
   "rybnik": "rybnicki",
   "tychy": "tyski",
-  "dąbrowa górnicza": "dąbrowski",
-  "dabrowa gornicza": "dąbrowski",
+  "dąbrowa górnicza": "dąbrowa górnicza",
+  "dabrowa gornicza": "dąbrowa górnicza",
   "chorzów": "chorzowski",
   "chorzow": "chorzowski",
   "jaworzno": "jaworznicki",
@@ -3093,6 +3095,20 @@ export function inferCounty(city?: string, existingCounty?: string): string | un
     if (normalizeText(k) === cleanNorm) {
       return canonicalizeCounty(v);
     }
+  }
+
+  // Fallback prefiksowy dla miejscowości z dzielnicą (np. "Dąbrowa Górnicza Gołonóg")
+  let bestLen = 0;
+  let bestCounty: string | undefined;
+  for (const [k, v] of Object.entries(CITY_TO_COUNTY)) {
+    const normKey = normalizeText(k);
+    if (normKey.length >= 5 && normKey.length > bestLen && cleanNorm.startsWith(`${normKey} `)) {
+      bestLen = normKey.length;
+      bestCounty = v;
+    }
+  }
+  if (bestCounty) {
+    return canonicalizeCounty(bestCounty);
   }
 
   return undefined;

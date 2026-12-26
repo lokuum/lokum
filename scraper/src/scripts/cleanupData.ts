@@ -87,9 +87,16 @@ async function main() {
 
         const offer: PropertyOffer = { ...raw };
 
-        // 1. Normalizacja powiatu
+        // 1. Normalizacja powiatu (wraz z poprawką dla Dąbrowy Górniczej w woj. śląskim)
         const oldCounty = offer.county;
-        const canonCounty = canonicalizeCounty(offer.county) || inferCounty(offer.city);
+        let canonCounty = canonicalizeCounty(offer.county) || inferCounty(offer.city);
+        if (
+          offer.voivodeship === 'slaskie' &&
+          normalizeText(offer.city || '').startsWith('dabrowa gornicza') &&
+          (!canonCounty || canonCounty === 'dąbrowski')
+        ) {
+          canonCounty = 'dąbrowa górnicza';
+        }
         if (canonCounty !== oldCounty) {
           offer.county = canonCounty;
           countiesFixed++;
