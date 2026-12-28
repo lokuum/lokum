@@ -22,8 +22,12 @@ export async function loadPartition(voivodeship: Voivodeship, type: PropertyType
     if (Array.isArray(data)) {
       return data;
     }
-  } catch {
-    // file may not exist yet on first run
+    console.error(`[Storage] Partition ${filename} does not contain a JSON array`);
+  } catch (err) {
+    const code = (err as NodeJS.ErrnoException)?.code;
+    if (code !== 'ENOENT') {
+      console.error(`[Storage] Failed to load/parse partition ${filename}:`, err);
+    }
   }
 
   return [];

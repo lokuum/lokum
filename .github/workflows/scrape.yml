@@ -61,7 +61,11 @@ jobs:
             ANY_RUN=true
             echo "=== Rozpoczynam scrapowanie woj. $v (limit: $LIMIT stron) ==="
             npm run "scrape:$v" -- --limit "$LIMIT" || echo "::warning::Scrape failed for $v"
-            cp data/*-"$v".json /tmp/scraped-data/ 2>/dev/null || true
+            for cat in houses plots habitats; do
+              if [ -f "data/${cat}-${v}.json" ]; then
+                cp "data/${cat}-${v}.json" /tmp/scraped-data/
+              fi
+            done
           done
           if [ "$ANY_RUN" = "false" ]; then
             echo "Pominięto shard ${{ matrix.shard }} (wybrano inne województwo)."
@@ -101,8 +105,34 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           pattern: scraped-shard-*
-          merge-multiple: true
-          path: data/
+          path: /tmp/artifacts
+
+      - name: Validate and copy shard JSONs into data/
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const base = "/tmp/artifacts";
+            let copied = 0;
+            const seen = new Set();
+            for (const dir of fs.readdirSync(base)) {
+              const fullDir = path.join(base, dir);
+              if (!fs.statSync(fullDir).isDirectory()) continue;
+              for (const file of fs.readdirSync(fullDir)) {
+                if (!file.endsWith(".json")) continue;
+                if (seen.has(file)) {
+                  throw new Error("Duplicate partition file across shards: " + file);
+                }
+                seen.add(file);
+                const src = path.join(fullDir, file);
+                const parsed = JSON.parse(fs.readFileSync(src, "utf8"));
+                if (!Array.isArray(parsed)) throw new Error("Not an array: " + src);
+                fs.copyFileSync(src, path.join("data", file));
+                copied++;
+              }
+            }
+            console.log("Validated and copied " + copied + " partition JSON files into data/");
+          '
 
       - name: Generate Summary and Global Stats
         run: |

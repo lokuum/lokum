@@ -13,6 +13,8 @@ const CATEGORY_TO_TYPE: Record<CategoryKey, PropertyType> = {
 };
 
 const ALL_VOIVODESHIPS: Voivodeship[] = VOIVODESHIPS.map((v) => v.id);
+const DATA_BASE = `${import.meta.env.BASE_URL}data`;
+const FETCH_CONCURRENCY = 6;
 
 function getRequiredCategories(tab: FilterState['tab']): CategoryKey[] {
   if (tab === 'houses') return ['houses'];
@@ -21,11 +23,50 @@ function getRequiredCategories(tab: FilterState['tab']): CategoryKey[] {
   return ['houses', 'plots', 'habitats'];
 }
 
+async function runWithConcurrency<T, R>(
+  items: T[],
+  limit: number,
+  worker: (item: T) => Promise<R>
+): Promise<R[]> {
+  const results: R[] = new Array(items.length);
+  let nextIndex = 0;
+
+  async function runWorker() {
+    while (nextIndex < items.length) {
+      const idx = nextIndex++;
+      results[idx] = await worker(items[idx]);
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(limit, items.length) }, () => runWorker());
+  await Promise.all(workers);
+  return results;
+}
+
+async function fetchJsonWithRetry(url: string, retries = 1): Promise<unknown> {
+  let lastErr: unknown;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status} for ${url}`);
+      }
+      return await res.json();
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries) {
+        await new Promise((resolve) => setTimeout(resolve, 400));
+      }
+    }
+  }
+  throw lastErr;
+}
+
 async function loadSinglePartition(
   cat: CategoryKey,
   v: Voivodeship,
   lastUpdated: string | null
-): Promise<PropertyOffer[]> {
+): Promise<{ items: PropertyOffer[]; ok: boolean }> {
   const key = `${cat}-${v}`;
   const propType = CATEGORY_TO_TYPE[cat];
 
@@ -39,7 +80,7 @@ async function loadSinglePartition(
           .equals([propType, v])
           .toArray();
         if (cached.length > 0) {
-          return cached.filter((o) => o.status !== 'removed');
+          return { items: cached.filter((o) => o.status !== 'removed'), ok: true };
         }
       }
     } catch {
@@ -47,27 +88,33 @@ async function loadSinglePartition(
     }
   }
 
-  // 2. Pobierz z sieci i odśwież cache Dexie
-  const res = await fetch(`./data/${key}.json`);
-  if (!res.ok) return [];
-  const raw: PropertyOffer[] = await res.json();
-  const active = Array.isArray(raw) ? raw.filter((o) => o.status !== 'removed') : [];
-
-  if (lastUpdated) {
-    try {
-      await db.transaction('rw', db.offers, db.meta, async () => {
-        await db.offers.where('[propertyType+voivodeship]').equals([propType, v]).delete();
-        if (active.length > 0) {
-          await db.offers.bulkPut(active);
-        }
-        await db.meta.put({ key: `part:${key}`, value: lastUpdated });
-      });
-    } catch {
-      // Ignoruj błędy zapisu do cache
+  // 2. Pobierz z sieci (z 1 retry) i odśwież cache Dexie
+  try {
+    const raw = await fetchJsonWithRetry(`${DATA_BASE}/${key}.json`, 1);
+    if (!Array.isArray(raw)) {
+      throw new Error(`Partition ${key} is not a JSON array`);
     }
-  }
+    const active = (raw as PropertyOffer[]).filter((o) => o.status !== 'removed');
 
-  return active;
+    if (lastUpdated) {
+      try {
+        await db.transaction('rw', db.offers, db.meta, async () => {
+          await db.offers.where('[propertyType+voivodeship]').equals([propType, v]).delete();
+          if (active.length > 0) {
+            await db.offers.bulkPut(active);
+          }
+          await db.meta.put({ key: `part:${key}`, value: lastUpdated });
+        });
+      } catch {
+        // Ignoruj błędy zapisu do cache
+      }
+    }
+
+    return { items: active, ok: true };
+  } catch (err) {
+    console.error(`Błąd podczas ładowania partycji ${key}:`, err);
+    return { items: [], ok: false };
+  }
 }
 
 export function useProperties(favorites: Set<string> = new Set()) {
@@ -91,12 +138,9 @@ export function useProperties(favorites: Set<string> = new Set()) {
     let cancelled = false;
     async function loadSummary() {
       try {
-        const summaryRes = await fetch('./data/summary.json');
-        if (summaryRes.ok) {
-          const sumData: SummaryStats = await summaryRes.json();
-          if (!cancelled) {
-            setSummary(sumData);
-          }
+        const sumData = (await fetchJsonWithRetry(`${DATA_BASE}/summary.json`, 1)) as SummaryStats;
+        if (!cancelled && sumData && typeof sumData === 'object') {
+          setSummary(sumData);
         }
       } catch (err) {
         console.error('Błąd podczas ładowania summary.json:', err);
@@ -140,28 +184,33 @@ export function useProperties(favorites: Set<string> = new Set()) {
       try {
         setLoading(true);
         const lastUpdated = summary?.lastUpdated ?? null;
-        const results = await Promise.all(
-          missing.map(async ({ cat, v, key }) => {
-            const items = await loadSinglePartition(cat, v, lastUpdated);
-            return { key, items };
-          })
-        );
+        const results = await runWithConcurrency(missing, FETCH_CONCURRENCY, async ({ cat, v, key }) => {
+          const { items, ok } = await loadSinglePartition(cat, v, lastUpdated);
+          return { key, items, ok };
+        });
 
         if (cancelled) return;
 
-        setPartitionCache((prev) => {
-          const next = new Map(prev);
-          for (const { key, items } of results) {
-            next.set(key, items);
-            loadedKeysRef.current.add(key);
-          }
-          return next;
-        });
-        setError(null);
+        const succeeded = results.filter((r) => r.ok);
+        if (succeeded.length > 0) {
+          setPartitionCache((prev) => {
+            const next = new Map(prev);
+            for (const { key, items } of succeeded) {
+              next.set(key, items);
+              loadedKeysRef.current.add(key);
+            }
+            return next;
+          });
+          setError(null);
+        } else if (loadedKeysRef.current.size === 0) {
+          setError('Nie udało się załadować danych nieruchomości.');
+        }
       } catch (err) {
         if (!cancelled) {
           console.error('Błąd podczas ładowania danych nieruchomości:', err);
-          setError('Nie udało się załadować danych nieruchomości.');
+          if (loadedKeysRef.current.size === 0) {
+            setError('Nie udało się załadować danych nieruchomości.');
+          }
         }
       } finally {
         if (!cancelled) {
@@ -319,21 +368,22 @@ export function useProperties(favorites: Set<string> = new Set()) {
     let cancelled = false;
     (async () => {
       const lastUpdated = summary?.lastUpdated ?? null;
-      const results = await Promise.all(
-        remaining.map(async ({ cat, v, key }) => ({
-          key,
-          items: await loadSinglePartition(cat, v, lastUpdated),
-        }))
-      );
-      if (cancelled) return;
-      setPartitionCache((prev) => {
-        const next = new Map(prev);
-        for (const { key, items } of results) {
-          next.set(key, items);
-          loadedKeysRef.current.add(key);
-        }
-        return next;
+      const results = await runWithConcurrency(remaining, FETCH_CONCURRENCY, async ({ cat, v, key }) => {
+        const { items, ok } = await loadSinglePartition(cat, v, lastUpdated);
+        return { key, items, ok };
       });
+      if (cancelled) return;
+      const succeeded = results.filter((r) => r.ok);
+      if (succeeded.length > 0) {
+        setPartitionCache((prev) => {
+          const next = new Map(prev);
+          for (const { key, items } of succeeded) {
+            next.set(key, items);
+            loadedKeysRef.current.add(key);
+          }
+          return next;
+        });
+      }
     })();
 
     return () => {
